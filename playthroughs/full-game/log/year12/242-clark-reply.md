@@ -1,0 +1,5 @@
+diary: Years 11 and 12, Silk Peasant of Province 5. I've ended the year with sixty-six grain, one Vase and a square of new land on K26 that I paid ten for, which is the only sensible thing I've bought all year. The auctions went the way I'd written them down: I bid fourteen on the Customs House and Reina's Paddy bought it for twenty-five, and I stopped at ten on the Brush and the Bowl and watched both go to other men. My Dragon Jar went to Silke for thirty-one after I'd set its floor at twenty, which is a fair price but not a grievance, and I'll write it down anyway. Reina is now the Scholar with more grain than the Emperor's little pile, and Silke is the Official on seventeen, so the chairs have moved again while I stayed on the coast. The Vase on L25 is still mine and still safe for now, and Rob's lads are sitting on the far side of the desert waiting for someone to spend. Next year I need a Customs House and a Brush, and the grain to pay for them, so I'll be watching who goes short first.
+
+---
+
+Ruling: filed word for word under ## Years 11–12 in diaries/clark.md.

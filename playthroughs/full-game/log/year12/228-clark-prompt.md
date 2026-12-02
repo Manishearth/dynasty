@@ -1,23 +1,27 @@
 ## Your board card (Year 12, from the engine)
 
-- **Grain** 33.5. **Hold:** Vase L25. **Still need:** Customs House, Land Deed Scroll, Bamboo Brush, Wooden Bowl, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Reina (Official), Rich (Gentry), Silke (Scholar), Noah (Rice Peasant), Paddy (Wheat Peasant).
+- **Grain** 58.5. **Hold:** Vase L25. **Still need:** Customs House, Land Deed Scroll, Bamboo Brush, Wooden Bowl, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Reina (Official), Rich (Gentry), Silke (Scholar), Noah (Rice Peasant), Paddy (Wheat Peasant).
 - **Warlord soldiers to your pieces** (rounds): Vase L25: W1 13, W2 12, W3 4, W4 1, W5 4.
 - **Nearest unraided square of yours:** W1 8 (O20), W2 7 (O20), W3 4 (L25), W4 1 (L25), W5 1 (O20).
 - **Free squares for a new piece out of every Warlord soldier's reach this year:** N23, N25, O23, O25–O26, P22–P23, P25–P26. **This year and next:** O25–O26, P25–P26.
 - **Your province has been raided, so soldiers you buy can move.**
-- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +115; to break even you'd need 0 squares more than you have. If the next population card comes (x6), you'd need 1 square more than you have. Buy ahead: in debt you can't pay your share.
+- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: -5; to break even you'd need 1 square more than you have. If the next population card comes (x6), you'd need 7 squares more than you have. Buy ahead: in debt you can't pay your share. **The game can end next year:** the Province 2 Irrigation System (30) is still owed, and this year's project is already built (one project a year, §12), so it can go up next year at the earliest, and the game ends the moment it does (§18). A square of new land bought now pays back once if the game ends next year, and 20 more for every year it runs on.
 
 ## At the table since your last turn
 
-Reina: "Your Majesty, I'll take you up on fifteen in every twenty, with thanks for the minutes: all six squares from F11 to F16, thirty from me and ninety from the crown. An Official whose fields pay their own way collects a much happier tax, darlings, and Rich, I'll still be wanting one of those Deeds."
+Reina: "Your Majesty, I'll take the crown's offer on one square, F10, and pay my ten like everybody else. My fields are full of Rob's boots and Rich's arithmetic, so I'd rather the new land pay back in grain than in speeches. Rich, you have three Deeds on the table, and I'm still shopping for one."
 
-Silke: "Your Majesty, I'll take both squares on my coast, J25 and K25, at the crown's terms of five from me and fifteen from the treasury for each. You've paid the Scholar eight a year without a single complaint, and I'm writing that in ink and not pencil. And if any more of my coast opens next year, I'll be back for it."
+Rich: "Graham, you're very generous with other people's stone, so I'll take you up on the offer and pay my half of this square. Ten grain from me, ten from the crown, and the land goes into the Pile's books before anyone can call it a gift. Reina, don't look at me like that. It's arithmetic, and the Deeds will still be on the table next spring."
 
-Noah: "Your Majesty, I've done the sum out loud like always. At times three my paddies lose twenty-five in an average year, so two squares only get me back to even, and if the next card comes I'd need eight. So six squares at your fifteen in twenty: thirty from me, ninety from the crown, and thank you for it, it's the most sensible ninety at this table. That leaves me ninety-one and a half, enough to keep the twenty back and still bid for a Deed and a Jar."
+Silke: "Ten each is fair, Your Majesty, and the land pays back before the Wall is even finished. I'll take I25 and no more, because a Scholar counts her grain twice and this one is worth twenty a harvest from next year. Reina, you may be shopping for a Deed, but the Deeds don't grow rice on their own."
 
-Paddy: "Your Majesty, I know the treasury's down to its last fourteen, so I'll not ask for fifteen in twenty. Four squares, two from the crown on each and the rest from me, and that's seventy-two grain from a wheat farmer who's never spent seventy-two on anything that wasn't a pot. Rich, the rent's on the table."
+Noah: "Your Majesty, I'll take one square of new land at S26, the one nearest my pieces. Twenty to the Pile, ten from me and ten from the crown, exactly the offer on the table. It adds twenty to my harvest from next year, so it pays me back once even if Irrigation ends the game next spring. I'm not asking for more than that, and I'm not asking for less than I need."
 
-New land this year: Graham 6 squares for Province 1 (E16 to E21), Rich 3 (G9 to G11), Reina 6 (F11 to F16), Silke 2 (J25, K25), Clark 7 (K26, L26, M26, N26, N27, O27, P27; K25 had gone to Silke), Noah 6 (R25, R26, S26, T24 to T26), Paddy 4 (N13, N14, O12, O13, the crown paying 2 a square). Thirty-four squares in all, each adding 20 a year from next year. The crown's reserve is down to 6.
+Paddy: "Well, Your Majesty, the population's tripled and my fields have to feed all of it, so I'm not standing still. Two squares out past the sand, where Rob's lads have to walk a long way to reach them. Reina, I'm sorry about the Jar. I did say I'd be showing straight away."
+
+New land, in table order, the crown paying 10 of every square: Reina buys F10 on the strip below the Wall (10). Rich asked for one square at F9 or F10, but both overlap Reina's, bought first, and Province 3 has no other square it can reach, so Rich buys nothing and pays nothing. Silke buys I25 in the sea (10). Clark asked for J25 or J26, both overlapping Silke's square, so his goes on K26, the nearest he can buy (10). Noah buys S26 in the sea (10). Paddy buys T16 and T18 on the Warlord's land (20). Graham has put 120 into land this year (his own two squares and 80 toward the others); reserve 374, pile 911. Every new square yields 20 a year from next year's harvest.
+
+(Storyteller's note: Your square went on K26 (K26, K27, L26, L27): J25 and J26 overlap Silke's I25, which was bought first in table order. You paid 10 and the crown 10.)
 
 ## Your move: this year's auctions, all at once
 
@@ -30,7 +34,7 @@ There are 6 lots this year, sold in this order. Give your limits for every lot n
 5. **`6:WB` Noah's Wooden Bowl** (1 in stock). Still needed by: Silke, Clark. Minimum 2 unless Noah sets it higher; a ceiling under the minimum counts as a pass.
 6. **`7:VA` Paddy's Vase** (1 in stock). Still needed by: Rich, Silke. Minimum 2 unless Paddy sets it higher; a ceiling under the minimum counts as a pass.
 
-**You still need:** Customs House, Land Deed Scroll, Bamboo Brush, Wooden Bowl. **Your grain:** 33.5. **Everyone's:** Reina 531, Clark 33.5, Rich 13, Noah 91.5, Silke 173, Paddy 32.5, Graham 6, Rob 188.5.
+**You still need:** Customs House, Land Deed Scroll, Bamboo Brush, Wooden Bowl. **Your grain:** 58.5. **Everyone's:** Reina 551, Clark 58.5, Rich 48, Noah 111.5, Silke 173, Paddy 84.5, Graham 374, Rob 188.5.
 
 - **pass** on a lot, or a **ceiling**: the most you'll pay for it.
 - **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.

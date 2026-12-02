@@ -80,17 +80,35 @@ Each seat is one `dynasty-player` agent (`.claude/agents/dynasty-player.md`), la
 | 7 Wheat | Paddy | a5b595eb43b271cd5 | 209 (Year 11 auctions) |
 | 8 Warlord | Rob | af6be42bb51338522 | 210 (Year 11 auctions) |
 
-(Two stray launches by mistake, both unplayed: ab9788ec92e2e2b54, sent the word "noop" before 201, and aad2c5d4ae0b4a604, sent a "sent by mistake, reply ok" line before Paddy's 224.)
+(A stray launch by mistake, unplayed: ab9788ec92e2e2b54, sent the word "noop" before 201. These agents also played the first take of Year 12, set aside in `outtakes/year12-13-one-square-land/`.)
+
+## Chapter 6, Year 12 (replay)
+
+| Seat | Player | Agent id | Launched at |
+|---|---|---|---|
+| 4 Scholar | Silke | ad9b3e2e9949cbd17 | 216 (Year 12 I Ching); the Official from 232 |
+| 3 Gentry | Rich | a7739bed8433fb5f9 | 217 (Year 12 rent) |
+| 1 Emperor | Graham | a6e8a4f6e23a70aba | 218 (Year 12 crown) |
+| 2 Official | Reina | a74f4bf4b2bcbd04d | 219 (Year 12 land); the Scholar from 232 |
+| 5 Silk | Clark | a065a164c7f561e37 | 222 (Year 12 land) |
+| 6 Rice | Noah | a6700c82ccb03b788 | 223 (Year 12 land) |
+| 7 Wheat | Paddy | ab291f2e866df4435 | 224 (Year 12 land, second launch) |
+| 8 Warlord | Rob | a370ccdec8b5f7d4d | 231 (Year 12 auctions) |
+
+(From 218 on, launches and most follow-ups went through a relay agent that read the printed prompt file and sent it unchanged, to save the Storyteller's context. A first launch for Paddy at 224, ab2d287bf2544a19e, returned no reply, and its relay sent it an unscripted retry; it was set aside unplayed and a fresh agent launched with the same prompt.)
+
 
 ## Chapter 7 (Year 13)
 
 | Seat | Player | Agent id | Launched at |
 |---|---|---|---|
-| 4 Scholar | Silke | abd81774499b69a0c | 244 (Year 13 I Ching) |
-| 3 Gentry | Rich | af924b08107f00508 | 245 (Year 13 rent) |
-| 1 Emperor | Reina | a24be7f3108d06943 | 246 (Year 13 crown) |
-| 2 Official | Graham | a2e6ef603cb380275 | 247 (Year 13 collect) |
-| 5 Silk | Clark | a99a575065ac01c8a | 253 (Year 13 last words) |
-| 6 Rice | Noah | ad987b49a6a997270 | 254 (Year 13 last words) |
-| 7 Wheat | Paddy | aaf966e90142c09ca | 255 (Year 13 last words) |
-| 8 Warlord | Rob | a8aff7d8400d6466e | 256 (Year 13 last words) |
+| 4 Scholar | Reina | a23e9f74361ac133a | 246 (Year 13 I Ching) |
+| 3 Gentry | Rich | aa2a0c1778c388149 | 247 (Year 13 rent) |
+| 1 Emperor | Graham | a2f1c313a2bfad113 | 248 (Year 13 crown) |
+| 2 Official | Silke | a9f8dec891cec86f5 | 249 (Year 13 collect) |
+| 5 Silk | Clark | a3d6d6ce6d8a8a781 | 255 (last words) |
+| 6 Rice | Noah | a29139bb2b6d64242 | 256 (last words) |
+| 7 Wheat | Paddy | a605ae878db8e1194 | 257 (last words) |
+| 8 Warlord | Rob | a40a7c3f67fb54863 | 258 (last words) |
+
+(Launches went through a relay agent that read the printed prompt file and sent it unchanged; follow-ups were sent by relays with SendMessage, and the replies came straight back to the Storyteller.)

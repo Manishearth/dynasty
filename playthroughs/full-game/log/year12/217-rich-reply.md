@@ -1,7 +1,8 @@
 move: rent 5 from each peasant
-say: "Harvest's out of the Pile, friends: the fields come out even this year, and His Majesty, Reina and Rob pay in what the times-three row says they owe. Rent is five each from Clark, Noah and Paddy, as it was in my old minutes and in Reina's, because a promise made in Year Two is still a promise. Your Majesty, there are four links of Wall over Province 3 waiting to be built, and the Gentry would be very glad to discuss how we share them."
-aside: "I have thirty-three grain, a single Bowl and a province losing twenty-five a year, so the fifteen in rent and the price I charge Reina for a Deed are all that's keeping me afloat. Silke's right that there's one buyer who matters, and that buyer has five hundred and eighty grain and a very good memory for minimums."
+say: "The harvest is paid, my friends, exactly as the ledger says: sixty in from His Majesty, twenty from Reina, twenty from Rob's dunes, and nothing out to the fields, since a doubled table eats a good year. Rent stays at five, as it's written in the minutes, so Clark, Noah, Paddy, five each, please. And Reina, my dear, I'll have three Land Deeds on the table this spring. I'm told there's one particular lady who's shopping for exactly one of them."
+aside: "Thirty-three grain and a Bowl won't get me back to the throne, but fifteen in rent will, and so will the one Deed Reina needs, and I'm the only man at this table selling them. I keep my promises to the letter, and I never promised anyone that the Deed would be cheap."
 whisper: none
 
 ---
-Ruling: rent 5 from each peasant. (His "losing twenty-five a year" is the card's average-year figure; this good year Province 3 comes out at 0.)
+
+Ruling: rent 5 from each peasant, `rents(5)`. The harvest figures he states match the engine (Graham -60, Reina -20, Rob -20, the rest 0).

@@ -1,0 +1,94 @@
+# clark.md
+
+## Years 11–12
+
+Diary of Clark Grafton, Silk Peasant of Province 5, end of Year 12. In Year 11 I came into the auction with sixty-one grain and lost every lot I bid on: fifteen on the Customs House, twelve on the Deed, sixteen on the Brush, where Noah beat me at seventeen, and twelve on the Bowl. The Brush makes it "by one" again, and it goes on the old page. My Jar was the one bit of leverage I had, and it fetched seventy-one off Reina, so I collected my quarter and she took Rich's chair with it. A year later she took Graham's throne with a fifty-grain Deed, which means the Jar I sold her is part of a crown, and I've written that under "Reina, admired and owed" with "admired" underlined twice. When the population doubled I'd have been losing twenty-five grain a year, so I bought seven squares of sea at five grain apiece while the crown paid the other fifteen of each. That's the best bargain since the four-grain Vase, and Graham goes on a new page headed "Graham, generous", which I never expected to write. In Year 12 I won Silke's Brush for ten, her own opening price, and put it on P26, where no soldier can reach it this year or next. That's two pieces of five, thirty-three and a half grain, and a coast that pays a hundred and fifteen next harvest. Silke needs only a Deed now, so she's the one I'm watching, and I'm writing the lesson in my own hand before I forget it again: the man who buys land when it's cheap is the one still at the table when the cards turn.
+
+
+## Year 13
+
+Diary of Clark Grafton, Silk Peasant of Province 5, end of Year 13, and the last page. The Empress paid thirty grain for a canal on G12 and closed the book with it, before the auction ever opened, so my hundred and a half, my Vase on L25, my Brush on P26 and seven squares of sea that were supposed to pay a hundred and fifteen next harvest all stop counting at the same moment. I paid my eighteen in full, the way I have every year since I held the pen. Rob refused again, so page one closes on line thirteen and nobody is ever going to settle it. I drew the Official's chair and I'm leaving as a silk farmer, and the record shows that as a loss. I won't argue with it, because I sat in four seats and every one I lost went to a set somebody showed while I was still waiting on a last lot. The lesson I wrote three times turned out to be the whole game: Reina showed hers first, and in the end she showed the treasury too, and the one who decides when the game stops never has to wait on a lot. "Paddy, settled" holds, "Graham, generous" holds, and under "Reina, admired and owed" I've struck out "owed" and underlined "admired" a third time. The ledger is closed, but I'm keeping it, because next game I mean to read it before the first lot instead of after the last.
+
+
+# graham.md
+
+## Years 11–12
+
+Years 11 and 12. I held the throne for two years and three auctions. I taxed thirty percent both years and never docked a salary, I built a Pagoda on the quietest square I had, and Rob's lad walked onto my Winter Palace anyway and charged me twenty for the view. Then the population doubled, nobody had any income to tax, and I paid fifteen of every twenty on thirty-four squares of new land, because a crown that won't pay for land gets a revolt. That took the reserve from six hundred and thirty-four to six. I gave Rich a hundred and forty of Wall for twenty of his, and in return he promised that no Deed would open under fifty. He kept that to the letter. Fifty was exactly what Reina paid, and two lots later she was on the throne with my six grain. I asked for a price, and that was the price I asked for. She'd been planning it since Year Two, she said, and I believe her, the same way I believed Noah. I'm the Official in Province 2 now, with fifty-eight grain, an empty shelf, and two of Rob's men standing in the front room. Silke needs one Deed, and Rich is selling them. This year I learned that when you spend the whole treasury to be generous, you get thanked in the minutes, and then the minutes go to whoever has the most grain left. Next year I go back to small bids and honest figures, I count from zero again, and I don't make a promise that only covers the floor.
+
+
+## Year 13
+
+Year 13. Silke read a bad harvest, and I collected fifty for the crown at twenty percent, ten of it my own. Reina spent thirty on a canal for my province, I put it on G12 and G13, and the game ended before anyone could bid on anything. She gave me a gift and I paid for it with the last auction, which is the most expensive thing anyone's given me in thirteen years. I sat down a wheat farmer with nothing on my shelf, and I get up the Official with ninety-eight grain and a ditch with my name on it, and the minutes call that a win. I'll take it, quietly, because I know what each chair cost me: two lost by a grain at the auction, one to Noah's full purse, one to Reina's patience. I kept count of every grain anyone took from me, and she worked out that the count only matters until somebody stops the clock. Next time, I'll watch the clock as well as the count.
+
+
+# noah.md
+
+## Years 11–12
+
+Diary of Noah Tall, the Rice Peasant, the end of Year Twelve. In Year Eleven I finally did what I'd promised and wrote my figures a grain higher than felt honest. It worked three times: Rich's Customs House for twenty-nine, Silke's Brush for seventeen and Paddy's Vase for twenty-one, and all three are in the far corner on S23, S24 and S25, where no boot can reach them for years. Of course Rich still beat me to the Deed by a single grain, thirty-two to my thirty-one, because a grain over and never two is his whole religion. In Year Twelve the population doubled and my paddies would have lost twenty-five in an average year, so I bought six squares of new land at five grain apiece, with the crown paying the other ninety. That's the cheapest good sense I've bought all game. Then I lost the Jar to Silke at forty to my thirty-nine, one grain again, and Reina paid fifty for her Deed and took Graham's throne, exactly as everyone said she would. I end on ninety-four and a half grain with three pieces in hand, needing a Deed and a Jar, and for once my purse is thin and my chair isn't worth stealing. The trouble is that Silke now needs only the Deed I need, and she's a hundred and two to my ninety-four. So next spring the sum is simple: whatever Silke writes for that Deed, I write one more, and if I can't, I'd rather the Pile had my grain than watch her take my seat with it.
+
+
+## Year 13
+
+Diary of Noah Tall, the Rice Peasant, the end of Year Thirteen, and the end of the game. The harvest was bad, I paid fourteen in tax, and then Reina spent thirty grain on a canal for Graham and closed the book before the auction, so the Deed Silke and I were both waiting for never went on sale. I finish third in grain on a hundred and forty-five and a half, ninety-two more than I drew, but I drew the Scholar's chair and I'm getting up from a rice paddy, so the minutes call it a loss, and they're right. Thirteen years taught me the same thing three ways: lose a lot by one grain, lose a chair by not doing the sum for it, and lose a game by not counting the treasury. Reina counted thirty grain where the rest of us were counting Deeds. Paddy says we're square, and I'm glad I paid that favour, even if I paid far more than I meant to. If there's a next game I'll do the sum for my own chair first and the throne's last, and I'll write my figure one grain higher from the very first year.
+
+
+# paddy.md
+
+## Years 11–12
+
+Years 11–12. I went into Year Eleven with a hundred and four grain and three pieces to buy, and I came out of it with nothing new, second by a grain or a few on the Customs House, the Deed and the Jar all over again, while Reina put five hundred behind a Jar and took Rich's chair. Then the people doubled, and at times three my fields were losing twenty-five a year, so I put seventy-two grain into four new squares at N13, N14, O12 and O13, with the crown paying two a square because it had nearly nothing left to give. That's the most I've ever spent on anything that wasn't a pot, and it left me with thirty-two and a half. This year I lost the Customs House to Silke by one grain, twelve against her thirteen, and Reina bought her Deed and took the throne off Graham, so the woman who lost the crown to Rich in Year Two is sitting on it again. I've still only the Bowl and the Brush on S16 and S17, and thirty-three and a half grain, but the fields should come out at plus fifty-five a year now, and they'll be bringing in grain long after this auction's forgotten. Silke needs only a Deed and Noah's close behind her, so this time I'll be watching who's one piece short. Next year I'll have a purse again, and I'll spend it on a Customs House, a Deed or a Jar before I spend it on anything else.
+
+
+## Year 13
+
+Year 13. The seed rotted and the rains came late, so I paid six in tax and five to Rich and waited for the auction, and there wasn't one. Reina put thirty grain into a canal for Graham on G12, and that was the last work the country was owed, so the game stopped there with her on the throne and four hundred and ninety-four grain in her lap. I finish with fifty-two and a half, a Bowl and a Brush on S16 and S17, and four squares of land that'll never bring in a harvest now. I sat down in Noah's old chair as the Rice Peasant and I'm getting up as the Wheat Peasant, so the book calls it a loss, and I suppose it is. But for one year I was the Gentry with the whole set bar a Bowl, and I never thought to look at who was one piece short, and this year I never thought to look at the treasury. Reina did, and that's why she's sitting where she is. Next time I'll count the works still owed as hard as I count the pieces, and I'll still put my pots at the back, away from the sea.
+
+
+# reina.md
+
+## Years 11–12
+
+Years 11–12. Twelve years, darling, and I'm finally sitting in the chair. I paid seventy-one for a Jar and could have taken the throne that very afternoon, but I could see Rich's Bowl coming on the next lot and I'd learned in Year Five what one auction on a throne is worth. So I took Rich's seat instead, which sent his set back to stock before it was finished, and I built it all again in Province 2 out of his own filing system. The next spring I bought my Deed at Rich's fifty with nobody bidding against me and took the crown from Graham while no other set at the table could be finished, so it cost me nothing but patience. It's an empty treasury, mind: six grain, a times-three population and salaries to pay, and I'm on four hundred and sixty-four with Province 1's new fields only paying from next year. Silke has four pots in her garden and needs one Deed, and Rich sells the Deeds, so Rich darling, you and I are going to be very good friends this spring. And this time it's the Empress who's watching every cart.
+
+
+## Year 13
+
+Year 13. Thirteen years, darling, and in the end it came down to thirty grain and a shovel on G12. I sat down at this table as the Emperor and lost the chair in Year Two to a set I never saw coming. After that I spent eleven years learning what the throne really costs, and it isn't grain, it's one auction. So when Graham read the rule out loud for everyone, that the last work ends the game before the market opens, I'd already counted it. I paid for his canal myself, kept the tax at twenty in a rotten year, paid the salaries I'd promised, and shut the auction hall with Silke four pieces into her set and Rob's lads two marches from her garden. It cost me thirty grain and a little of Graham's goodwill, and I finish on the throne I drew with four hundred and ninety-four, the most at the table. Clark has me under "admired" with three underlines, and I'll let him keep his "owed". As for what comes next, nothing does, and that was the plan. This time the Empress watched every cart and made sure none of them ever reached the hall.
+
+
+# rich.md
+
+## Years 11–12
+
+Year Twelve, from Province 3, under four new links of Wall that cost me twenty grain and cost the crown a hundred and forty. In Year Ten I wrote that I'd be very polite to Reina this spring. I was, and she was polite back, and then she took my chair and my hundred and fourteen with a Jar she bought the very same afternoon. One Bowl short. I won the Deed by one grain and the Bowl a lot later, and the Bowl was one lot too late. A grain over and never two is a fine rule until the other side has five hundred grain and a memory as long as mine. So I'm the Gentry again, back in the fields where I started, with thirty-three grain and a province that lost money in every average year. I begged a Wall and three fields off Graham for thirty-five, and now the land pays its own way from next harvest. I promised him no Deed under fifty. Reina paid exactly fifty and walked off with his throne inside the same auction, so I kept my promise to the letter and it did him no good at all. I'll write that down as a lesson in how narrow a promise ought to be. Silke sits one Deed from any chair she likes, and I hold the Deeds. She's hoping the price comes down from fifty, and I can't think why it should. I have twenty-five and a half grain, one Bowl with two soldiers walking towards it, and fifteen a year in rent. I've started from the bottom before. The difference is that this time everyone at the table learned the trick from me.
+
+
+## Year 13
+
+Year Thirteen, the last entry, from Province 3, by a candle I'm told I needn't bother saving now. The harvest was bad, the tax was twenty, and Reina spent thirty grain on a canal nobody will drink from and closed the book on all of us before the auction hall could open its doors. I'd have done exactly the same, and I'd have smiled while I did it, and I suppose that's the cruellest compliment I can pay her. I drew the Gentry and I finish as the Gentry, last in grain with forty-eight and a half, but I'm back in the seat I drew, which is more than Clark, Noah or Paddy can say. In thirteen years I broke my word to nobody, and Silke says she'll remember the letter of it, which I take as a compliment too. I held three Deeds that everyone wanted and sold none of them, because fifty was the price and fifty was the promise. That cost me a sale and kept me my name, and on the last night I find that's a trade I don't regret. I taught the table the auction, the narrow promise and the sentence about arithmetic, and Reina learned the one lesson I never gave anyone, which is when to stop. If there's a next game, I'll sit down with sixty grain and a smile and remember that every trick I teach comes back to me with interest.
+
+
+# rob.md
+
+## Years 11–12
+
+Years Eleven and Twelve. Twelve years now, and I still haven't bid on a single lot. W3 walked into Graham's Winter Palace like a man coming home for supper and cost the crown twenty, and that stands in for one of my names. Then the throne changed hands twice in one spring. Reina took Rich's chair, then took Graham's, and every pot she'd lined up under the Wall went back into the box the moment my lads got there to dust them. I'll call that a draw and give her the point for timing. The cards doubled every mouth at the table and Graham paid for half of China's new fields, and now the crown has hardly a grain left while I've two hundred and eighteen and a half in the tent. Silke has put four shiny new pots in a row in her front garden. W3 and W5 are one step from them, and W1 and W2 are walking down the column to Rich's Bowl. I need two more names, and both of them are a step or a few away. The desert doesn't buy, it collects, and next year it closes the book.
+
+
+## Year 13
+
+Year Thirteen, and the last page. Graham wrote down my last refusal and then the Empress put thirty grain into a canal on G12 and closed the book before my lads could take another step. W3 and W5 were one march from Silke's pots and W2 was three from Rich's Bowl, so I finish two names short of my collection, still the Warlord, and holding a hundred and seventy-eight and a half grain, which is more than anyone else at the table except Reina. I never bought a single pot in thirteen years. The Deed, the Customs House and the Dragon Jar on my mantel were all taken on the march, and the Winter Palace paid the crown's twenty for having me round. It cost me nothing but the ending, and Reina earned that by reading the treasury when the rest of us were reading the shelves. Next time I march a round sooner. The desert doesn't buy, it collects, and it'll be back for the rest.
+
+
+# silke.md
+
+## Years 11–12
+
+Years 11–12. In Year 11 I read the card that made the villages noisier, and then I lost every lot I bid on again. I pushed Reina's Jar to seventy so she'd pay seventy-one for it, and she took Rich's chair the same afternoon. Then the population doubled, nobody's fields could feed them, and Graham emptied the treasury buying new land for the whole table, mine included. I took two squares on my coast for ten grain, and then I sat in the auction as the second-fattest purse at a table of paupers. Reina paid fifty for her Deed and took Graham's throne with six grain in it. Meanwhile I took a Customs House, a Jar, a Bowl and a Vase for seventy-one between them, and I beat Noah by one grain for the Jar and Clark by one grain for the Bowl, so the thread finally came round my way. Rob's lads came straight to my gate and charged me ten for it, but the pieces are tucked inland where his boots can't reach them, with the Jar on K19 where they can't reach it next year either. I have a hundred and two grain, and I'm one Land Deed short of a full set. Rich sells the Deeds and has twenty-five grain to his name, and Noah wants the same Deed I do. So next spring Rich and I are going to have a very polite conversation, and I mean to have Reina's chair before Noah has mine.
+
+
+## Year 13
+
+Year 13. I turned the card myself and read out a bad harvest, and I spent the whole morning thinking about Rich's Deeds. Reina spent it thinking about the treasury. Rich wanted fifty for a Deed in the cart, because he'd promised Graham that and keeps his word to the letter. I was getting myself ready to pay it when Reina put thirty grain into Graham's canal and closed the book before any of us reached the auction hall. So I finish one Land Deed short, with four pieces tucked inland and ninety-two and a half grain, and Rob's lads were close enough to read the price tags. When I was writing the minutes I nearly forgot one thing: I sat down as the Silk Peasant with thirty-seven grain and a single Vase, and I'm getting up as the Scholar, having been the Official and the Emperor along the way. Noah says neither of us ever got that Deed, and he's right. I've learned the thread you watch closest isn't always the one that gets cut. It's a win, a thin one, and I'll take it.

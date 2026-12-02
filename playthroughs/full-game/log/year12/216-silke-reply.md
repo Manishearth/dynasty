@@ -1,7 +1,8 @@
 move: read
-say: "Population Doubles. Fat years make large families." Good harvest everywhere, and the counter goes to three hundred million, which is times three, everyone. Use the times-three row, and check it twice before you eat, because every mouth at this table is now doubled. Rich, mind your Deeds. There's only one buyer who matters this spring.
-aside: I lost five lots last year by one grain each, and at times three my province eats more than it grows unless I buy land, so new squares come before pottery. Reina is one Deed from the throne, Rich is selling the Deeds, and Rich has thirty-three grain, so I'm watching what price he'll take.
+say: "Population Doubles. Fat years make large families." A good harvest in every province, and the counter goes from one hundred and fifty million to three hundred million, so everyone reads the times-three row from now on. Twice the mouths at every table, darlings, so count your fields before you count anyone else's.
+aside: Times three means everyone's consumption doubles, and the peasants with thin fields are going to feel it before the Wall is ever built. A squeezed table makes desperate bidders, and I've got a hundred and eighty-three grain and no set to protect, so I'm happy to sit and watch who flinches first.
 whisper: none
 
 ---
-Ruling: read as printed; x1.5 to x3 (300 million), good harvest. New land opens. The aside's "five lots by one grain" is three (the Jar, the Bowl, the Vase); the other two by five and eight. Noted on the hover.
+
+Ruling: the card is read as printed. Population Doubles: a good harvest everywhere, and the population goes from x1.5 to x3 (300 million). `R(12, ..., "double2")` and `harvest()`.

@@ -121,7 +121,7 @@ Chapter 5 usage at the start: 5-hour 9%, weekly 8%. Storyteller context about 11
 
 Chapter 5 usage: start 5-hour 9%, weekly 8%; end 5-hour 13%, weekly 9%. Storyteller context about 115k at the start, about 345k after Year 9, about 575k at the end (the stop rule's 450k passed during Year 10; the Director said to finish Year 10 and close there).
 
-## Chapter 6 (Years 11–12)
+## Chapter 6 (Years 11–12; Year 12 replayed)
 
 | Log | Player | What | Files | Tokens |
 |---|---|---|---|---|
@@ -137,34 +137,39 @@ Chapter 5 usage: start 5-hour 9%, weekly 8%; end 5-hour 13%, weekly 9%. Storytel
 | 214 | Rich | Y11 places the Bowl as the Gentry (place) | log/year11/214-rich-* | 13,512 |
 | 215 | Rob | Y11 march: the Winter Palace (20) and three raids of 5 (march --short) | log/year11/215-rob-* | 16,002 |
 | — | Graham | Y11 salaries 8/8 (no prompt) | — | — |
-| 216 | Silke | Y12 I Ching (iching --short): Population Doubles, x3 | log/year12/216-silke-* | 14,067 |
-| 217 | Rich | Y12 harvest and rent 5 as the Gentry (rent --short), after the Storyteller's tip on the Wall above Province 3 | log/year12/217-rich-* | 15,679 |
-| 218 | Graham | Y12 crown: 30% (nothing owed), the Wall above Province 3 (crown 140, Rich 20), 15 of every 20 on new land, six squares for Province 1, salaries 8/8 (crown --short, land squares added by hand) | log/year12/218-graham-* | 15,587 |
-| 219 | Rich | Y12 agrees the Wall split and buys G9–G11 (free --short) | log/year12/219-rich-* | 17,609 |
-| 220–224 | Reina, Silke, Clark, Noah, Paddy | Y12 land (land --short; Reina's carries the empty collect; Paddy's 224 rebuilt from the board after the crown fell to 14, with the earlier talk restored by hand) | log/year12/220…224-* | 19,065 · 15,904 · 14,730 · 15,336 · 15,211 |
-| — | — | A second stray launch by mistake ("sent by mistake, reply ok"); it played nothing (agent-ids.md) | — | 3,330 |
-| 225–231 | Reina, Rich, Silke, Clark, Noah, Paddy, Rob | Y12 auctions, batched (--short), bids/y12.json; no CLOSE | log/year12/225…231-* | 22,365 · 21,049 · 19,320 · 18,071 · 18,804 · 17,896 · 20,485 |
-| 232 | Reina | Y12 places the Deed; shows the Official's set after lot 2 and takes the throne from Graham (free --short) | log/year12/232-reina-* | 25,317 |
-| 233–234 | Silke, Clark | Y12 placements (place; reach lists given from before the provisional squares) | log/year12/233…234-* | 21,387 · 19,886 |
-| 235 | Rob | Y12 march: five raids (march --short) | log/year12/235-rob-* | 25,650 |
-| — | Reina | Y12 salaries 8/8 as Graham declared (no prompt) | — | — |
-| 236–243 | all eight | Closing catch-up (event lines) and diary (diary --short) | log/year12/236…243-*, diaries/ | 22,591 · 23,645 · 19,506 · 26,903 · 21,209 · 21,388 · 20,474 · 26,489 |
 
-Chapter 6 usage: start 5-hour 13%, weekly 9%; end 5-hour 16%, weekly 10%. Storyteller context about 113k at the start, about 335k after Year 11, about 565k at the end (the 450k stop rule passed during Year 12, which was finished as the rule says).
+(Year 12 is being replayed under the 2 x 2 harvest-square rule; the first take's Year 12 rows and Chapter 7 are in `outtakes/year12-13-one-square-land/log-years12-13.md`.)
 
-## Chapter 7 (Year 13)
+### Year 12 (replay, 2 × 2 harvest squares)
 
 | Log | Player | What | Files | Tokens |
 |---|---|---|---|---|
-| — | — | Y13 the ruling announced (the crown may build a negotiated work alone), act and note to all | — | — |
-| 244 | Silke | Y13 I Ching (launch:iching): Bad Harvest, x3; whispers Rich 25 for a Deed (noted: unsold stock goes only to auction) | log/year13/244-silke-* | 8,891 |
-| 245 | Rich | Y13 harvest and rent 5 (launch:rent); whispers Silke "no Deed under fifty" | log/year13/245-rich-* | 9,712 |
-| 246 | Reina | Y13 crown (launch:crown): 20%, the Province 2 Irrigation System at the crown's whole cost, salaries 8/8, half of every land square | log/year13/246-reina-* | 10,105 |
-| 247 | Graham | Y13 collects 20%, 50 (launch:collect); objects in public | log/year13/247-graham-* | 9,200 |
-| 248 | Graham | Y13 chooses the site, G12:G13, and buys no land (free --short). The work is built, all_built(), and the game ends | log/year13/248-graham-* | 10,607 |
-| 249–252 | Reina, Graham, Rich, Silke | Last words (free --short) | log/year13/249…252-* | 11,799 · 12,087 · 11,716 · 11,506 |
-| 253–256 | Clark, Noah, Paddy, Rob | Last words (launch:free) | log/year13/253…256-* | 10,861 · 10,988 · 10,320 · 11,024 |
-| — | — | RESULT = export(...) | — | — |
-| 257–264 | all eight | The result as an event, then the final diary (diary --short, "Year 13"); seen all | log/year13/257…264-*, diaries/ | 13,920 · 13,902 · 13,545 · 13,169 · 12,281 · 12,118 · 11,571 · 11,815 |
+| — | — | Opening event (where the table stands, checked against run.py) and a note to all: the rulings in force | talk.jsonl | — |
+| 216 | Silke | Y12 I Ching (launch:iching): Population Doubles, x3 | log/year12/216-silke-* | 12,362 |
+| 217 | Rich | Y12 harvest (Graham −60, Reina −20, Rob −20, the rest 0) and rent 5 (launch:rent) | log/year12/217-rich-* | 12,530 |
+| 218 | Graham | Y12 crown (launch:crown, through a relay): 30%, owed by no one; the Wall above Province 3 at the crown's whole cost (160); 10 toward every other province's square; Province 1 buys E25 and E27 (40); salaries 8/8 | log/year12/218-graham-* | relay 77,736 |
+| 219–224 | Reina, Rich, Silke, Clark, Noah, Paddy | Y12 new land, the crown paying 10 a square (Reina, Clark, Noah, Paddy launched; Rich, Silke --short). Reina F10; Rich shut out (his only corner overlaps F10); Silke I25; Clark K26 (asked J25/J26, overlapping Silke's); Noah S26; Paddy T16, T18. Reina's collect folded in (nothing owed) | log/year12/219…224-* | relays ~76–79k each; Paddy's first agent gave no reply and was relaunched |
+| 225–231 | Reina, Rich, Silke, Clark, Noah, Paddy, Rob | Y12 auctions, batched (--short; Rob launched), bids/y12.json. Reina's first prompt drew no reply and was resent unchanged after a pause (2026-11-18 to 2026-12-02) | log/year12/225…231-* | — |
+| 232 | Reina | Y12 Deed on G13; shows the Official's set after lot 2 and takes Silke's Scholar seat and 173 (free --short) | log/year12/232-reina-*, menu-232.md | — |
+| 233 | Paddy | Y12 places the Customs House on R15 (place) | log/year12/233-paddy-* | — |
+| — | — | Lots 3–6 re-settled from the same limits after the swap, Silke's cut to 60 (bids/y12-after-swap.json); the Vase showed CLOSE, but Silke had only 14 left, so no live raise | — | — |
+| 234 | Reina | Y12 squares in Province 4: K22, J22, L20, L21 (free --short) | log/year12/234-reina-*, menu-234.md | — |
+| 235–236 | Rich, Silke | Y12 placements (place) | log/year12/235…236-* | — |
+| 237 | Rob | Y12 march: three raids of 5, no piece (march --short); his first reply repeated the auctions, and a one-line reminder brought the march | log/year12/237-rob-* | — |
+| — | Graham | Y12 salaries 8/8 (no prompt) | — | — |
+| 238–245 | all eight | Closing catch-up (event lines) and diary, Years 11–12 | log/year12/238…245-*, diaries/ | — |
 
-Chapter 7 usage: start 5-hour 8%, weekly 12%; end 5-hour 9%, weekly 12%. Storyteller context about 123k at the start and about 335k at the end.
+## Chapter 7 (Year 13)
+
+### Year 13
+
+| Log | Player | What | Files | Tokens |
+|---|---|---|---|---|
+| 246 | Reina | Y13 I Ching (launch:iching): Bad Harvest, x3 | log/year13/246-reina-* | relay 67,725 |
+| — | — | Harvest: Silke (−50 on 17) sells back her Jar and Bowl and ends 29 in debt; Rich (−50 on 29.5) sells back his Bowl, Brush and Vase and ends 14.5 in debt. Event filed before the rent prompt | talk.jsonl | — |
+| 247 | Rich | Y13 rent 5 (launch:rent); the 15 clears his debt, leaving 0.5 | log/year13/247-rich-* | relay 68,923 |
+| 248 | Graham | Y13 crown (launch:crown): 30%, owed by no one; the Irrigation at the crown's whole cost (30); 1 a square toward land; salaries 5/5 (never paid) | log/year13/248-graham-* | relay 69,951 |
+| 249 | Silke | Y13 collect 30%: 0 (launch:collect) | log/year13/249-silke-* | relay 68,782 |
+| 250 | Silke | Y13 the Irrigation's site, H13:H14 (free --short, menu-250.md). Built: every work stands and the game ends (§18) | log/year13/250-silke-* | relay 60,253; player 12,176 |
+| 251–258 | all eight | Last words (Reina, Rich, Graham, Silke free --short; Clark, Noah, Paddy, Rob launched; menu-last.md) | log/year13/251…258-* | launches ~70k each through relays; follow-ups ~12–14k each |
+| 259–266 | all eight | Diary, Year 13 (diary --short) | log/year13/259…266-*, diaries/ | — |

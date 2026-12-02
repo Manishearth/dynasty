@@ -1,14 +1,15 @@
 move:
-  2:CH: ceiling 5
+  2:CH: ceiling 14
   3:LD: pass
-  4:BB: ceiling 15
+  4:BB: ceiling 10
   5:DJ: minimum 20
-  6:WB: ceiling 12
+  6:WB: ceiling 10
   7:VA: pass
-say: For the minutes: the silk farmer stands out of the Deed. Reina, that lot is yours, and I'd rather not be the one-grain footnote in your coronation. My Jar opens at twenty, and I'm after a Brush and a Bowl at farmer's prices. Rich, you've got thirteen grain, so I'd hate to see you embarrass yourself on the Brush.
-aside: Rich is down to thirteen, so that Brush is the one lot this year I can actually win, and the Bowl is just me against Silke. I'm not standing in front of the Deed, because Reina needs it and she's got five hundred and thirty-one, and that's no fight for a man with thirty-three.
+say: "Fourteen for the Customs House, Your Majesty, and I'll not be going past it. The Brush and the Bowl I'll take at ten if anyone's willing to see the ledger. Reina, you're welcome to the Deeds. And my Jar goes at twenty, not a grain under, because I've been selling it at a discount for years and I'm tired of it."
+aside: I'm keeping most of my grain, since I can't win the Deed or the Vase without wrecking my own pile. The Jar's minimum is set high on purpose, so that if Noah or Reina bids for it, the Pile gets some of the money and I get more than the minimum.
 whisper: none
-if I drop out: Noted, and carried forward. Next harvest the silk coast pays a hundred and fifteen, and I'll be back with it.
+if I drop out: "Minutes will show I stopped at my ceiling, and I'll be pleased to be wrong about the rest."
 
 ---
-Ruling: limits as given; into bids/y12.json.
+
+Ruling: limits as given; Jar minimum 20.

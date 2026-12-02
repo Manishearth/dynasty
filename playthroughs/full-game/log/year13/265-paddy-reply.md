@@ -1,0 +1,4 @@
+diary: Year 13. The game ended before the market opened. Graham dug Silke's last ditch and the country was finished, so there was no land, no auction and no salaries. I finish on forty-eight grain with a Bowl, a Brush and a Customs House, and no Deed or Jar to show for thirteen years. It's fifteen grain fewer than I started the year with, because the bad harvest and Rich's rent took it. I'm still a wheat farmer in the seat I drew, though, and I never once went into debt. Reina's pile is bigger than any of us could have dreamed of, and I'm happy to have watched her earn it. I'd have liked one more year to find a Deed, but I'll settle for a tidy cart and good company. If there's a next time, I'll bid on the Jar early and I'll keep my pieces well back from Rob's sand.
+
+---
+Ruling: filed word for word under ## Year 13 in diaries/paddy.md.

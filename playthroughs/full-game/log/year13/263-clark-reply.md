@@ -1,0 +1,4 @@
+diary: Year 13, and the game ended before the auction I had been saving my grain for. Graham built Silke's Irrigation, the last ditch in the country, and the books closed on me at 31 grain and one Vase on L25. I never got the Customs House, the Brush, the Bowl or the Deed. The year's bad harvest and Rich's five-grain rent ate most of what I had left. I did finish out of debt, which Silke can't say, and the ledger is complete: "Reina, admired and owed" is the longest page in it, and I put the Vase down as the only thing on the coast nobody ever managed to take. The lesson I wrote in Years 4 and 10 stands: a set is worth nothing until it's shown, and the man waiting for the last lot gets eaten. Next game I buy the land early, show the set the moment it's whole, and bid one grain over, as Rich says he will. Nobody watches the silk farmer, and that's where I start being dangerous.
+
+---
+Ruling: filed word for word under ## Year 13 in diaries/clark.md.

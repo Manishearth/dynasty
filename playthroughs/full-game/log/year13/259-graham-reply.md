@@ -1,0 +1,4 @@
+diary: Year 13. The harvest failed everywhere, so the tax came to nothing and I had no one to collect from. I built Silke's Irrigation at the crown's whole cost, thirty grain, and that was the last work owed. The game ended where I sat, on the throne, with two hundred and fifty-eight in the reserve. Reina finished with six hundred and seventy-four and was one Deed short of my chair, and I'll remember that. I spent thirteen years counting what people took from me, and the last year I counted who could take the throne. I paid the price once and I didn't pay it again. Silke dug the last ditch herself, and I'm still a little sorry about the years before that. If there's a next game, I'll sit somewhere I can't be tied out of a lot.
+
+---
+Ruling: filed word for word under ## Year 13 in diaries/graham.md.

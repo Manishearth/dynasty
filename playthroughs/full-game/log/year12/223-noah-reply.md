@@ -1,7 +1,8 @@
-move: land R25, R26, S26, T24, T25, T26; I pay 30, asking the crown for 90
-say: "Your Majesty, I've done the sum out loud like always. At times three my paddies lose twenty-five in an average year, so two squares only get me back to even, and if the next card comes I'd need eight. So six squares at your fifteen in twenty: thirty from me, ninety from the crown, and thank you for it, it's the most sensible ninety at this table. That leaves me ninety-one and a half, enough to keep the twenty back and still bid for a Deed and a Jar."
-aside: "Six squares at five grain each is the cheapest land I'll ever buy, and next year it keeps my family fed. I've kept them all round the far corner beside my three pieces, and I've kept enough grain back that I don't have to sit out the Deed when Reina comes for it."
+move: land S26; I pay 10, asking the crown for 10
+say: Your Majesty, I'll take one square of new land at S26, the one nearest my pieces. Twenty to the Pile, ten from me and ten from the crown, exactly the offer on the table. It adds twenty to my harvest from next year, so it pays me back once even if Irrigation ends the game next spring. I'm not asking for more than that, and I'm not asking for less than I need.
+aside: With the population at times three, my income is short, and one square at half price is the cheapest fix on the board. I'm not buying two, because I want my purse thick enough to win a Deed and a Jar without borrowing from anybody.
 whisper: none
 
 ---
-Ruling: Legal: R25, R26, S26, T24–T26, Noah 30, the crown 90.
+
+Ruling: Province 6 buys the harvest square at S26 (S26, S27, T26, T27 in the sea), Noah 10 and the crown 10. (Launched through a relay, unchanged.)

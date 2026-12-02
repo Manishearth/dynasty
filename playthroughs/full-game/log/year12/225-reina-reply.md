@@ -1,14 +1,15 @@
 move:
   2:CH: minimum 2
-  3:LD: ceiling 250
+  3:LD: ceiling 60; keep from Silke up to 70, Clark up to 60, Noah up to 60, Paddy up to 60 (optional)
   4:BB: pass
   5:DJ: pass
   6:WB: pass
   7:VA: pass
-say: The Official's Customs House goes up at two, darlings, the cheapest it's been all game, because I'm not here to squeeze anyone. And Rich, you know exactly why I'm here: one Deed, and I'll pay a proper price for it, so nobody needs to empty their purse trying to stop me.
-aside: Silke has the most grain of anyone else who needs a Deed, and she's on 173, so a ceiling of 250 makes the scroll mine and leaves me far more than the 20 my set needs. Every other lot I'm leaving to the rest of the table, because a bidding war would only feed the Pile.
+say: Rich, darling, the Deed is the last thing standing between me and a full set, and I'll pay for it in public. Everyone else can have their Jars and Bowls, I'm only shopping for paper. Bid as hard as you like on the Deed, Silke, the minutes will remember what each of you paid.
+aside: The Deed is the only piece I need, so I'm putting my money behind it and letting the Jars and Bowls go to whoever wants to pay Rich's prices. I'd rather lose grain at a Deed auction than give Silke a second reason to bid against me.
 whisper: none
-if I drop out: Then someone wanted it more than I did, darling, and the minutes can say so.
+if I drop out: The Deed was never really for sale, darling, and the minutes will say I paid for it.
 
 ---
-Ruling: limits as given; into bids/y12.json.
+
+Ruling: limits as given; Customs House minimum 2. (Her first auctions prompt drew no reply; the same printed prompt was sent again, unchanged, and this is the reply.)

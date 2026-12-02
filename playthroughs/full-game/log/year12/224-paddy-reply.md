@@ -1,7 +1,8 @@
-move: land N13, N14, O12, O13; I pay 72, asking the crown for 8 (2 a square)
-say: "Your Majesty, I know the treasury's down to its last fourteen, so I'll not ask for fifteen in twenty. Four squares, two from the crown on each and the rest from me, and that's seventy-two grain from a wheat farmer who's never spent seventy-two on anything that wasn't a pot. Rich, the rent's on the table."
-aside: "At times three my fields lose twenty-five a year, so four squares get me past even with something over, and they're up the north side by the safe ground, well away from Rob's lads at N21 and L24. The set can wait a year; you can't show a set from a debtor's chair."
+move: land T16, T18; I pay 20, asking the crown for 20
+say: Well, Your Majesty, the population's tripled and my fields have to feed all of it, so I'm not standing still. Two squares out past the sand, where Rob's lads have to walk a long way to reach them. Reina, I'm sorry about the Jar. I did say I'd be showing straight away.
+aside: My income is minus twenty-five and the game could end next year, so I need the harvest turned around now. Two squares at the crown's share pays me back once even if it ends next year, and twenty more a year after that. I'm asking the Emperor for the ten-and-ten he offered, since he's been generous with the minutes.
 whisper: none
 
 ---
-Ruling: legal: N13, N14, O12, O13; Paddy 72, the crown 8, less than the crown's standing offer of 15 a square, so within what Graham declared. (The prompt sent was the rebuilt 224 with the earlier table talk restored by hand from the first draft, plus a line on the crown's 14.)
+
+Ruling: Province 7 buys two harvest squares on the Warlord's land at T16 and T18 (T16–U19), Paddy 20 and the crown 20. (The first agent launched for this prompt, ab2d287bf2544a19e, returned no reply, and its relay sent it an unscripted retry; it was set aside and a fresh agent, ab291f2e866df4435, was launched with the same printed prompt.)

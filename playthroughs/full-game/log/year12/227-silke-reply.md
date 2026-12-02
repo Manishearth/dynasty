@@ -1,14 +1,15 @@
 move:
-  2:CH: ceiling 36
-  3:LD: ceiling 30
-  4:BB: minimum 10
-  5:DJ: ceiling 50
-  6:WB: ceiling 36
-  7:VA: ceiling 16
-say: I lost five lots by one grain last year, so this year I counted my purse twice before I sat down. Reina, the Deed is yours to buy, and I won't make you bleed the Pile dry for it a second time. The rest of this auction is mine to win.
-aside: Everyone but Reina is down to pocket change after the land rush, so for once the Scholar is the second-fattest purse at the table and can win the pots for honest prices. Noah's the one to watch: he's two pieces short, and if the Jar goes his way I'll know who's next for a chair.
+  2:CH: ceiling 24
+  3:LD: ceiling 26
+  4:BB: minimum 4
+  5:DJ: ceiling 30; keep from Noah up to 32
+  6:WB: ceiling 26; keep from Clark up to 28
+  7:VA: ceiling 20
+say: "Customs House at twenty-four, Your Majesty, and not a grain over, because I've paid my share of every Jar I ever wanted. My Brush opens at four, and I'd like someone to pay me for the one piece I've sold. Noah, if you want the Jar, you'll have to pay for it like a Scholar and not like a Gentry."
+aside: I'm setting honest ceilings, a bit under what I paid last year, because every grain I spend goes three-quarters into the Pile and I'm still the poorest of the seats that matter. Noah and Clark are the ones who'll push me on the Jar and the Bowl, so I'm willing to pay a little more to keep them from my pieces.
+if I drop out: "That's my limit, and I'll keep my word to it."
 whisper: none
-if I drop out: Fine, take it, and the Pile thanks you for it.
 
 ---
-Ruling: limits as given; into bids/y12.json.
+
+Ruling: limits as given; Brush minimum 4.

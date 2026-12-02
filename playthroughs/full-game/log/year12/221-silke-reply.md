@@ -1,7 +1,8 @@
-move: land J25, K25; I pay 10, asking the crown for 30
-say: Your Majesty, I'll take both squares on my coast, J25 and K25, at the crown's terms of five from me and fifteen from the treasury for each. You've paid the Scholar eight a year without a single complaint, and I'm writing that in ink and not pencil. And if any more of my coast opens next year, I'll be back for it.
-aside: At times three my province eats more than it grows, and two squares for ten of my own grain is the cheapest way to stop being squeezed. I'm keeping the rest of my purse for the day Rich prices a Deed and Reina has to bid past me to get it.
+move: land I25; I pay 10, asking the crown for 10
+say: "Ten each is fair, Your Majesty, and the land pays back before the Wall is even finished. I'll take I25 and no more, because a Scholar counts her grain twice and this one is worth twenty a harvest from next year. Reina, you may be shopping for a Deed, but the Deeds don't grow rice on their own."
+aside: A square at ten is the cheapest income I can get, and if the game ends next year it has already paid me back once. I'm taking only one, because the throne is watching how fast the poorest seat fills its purse.
 whisper: none
 
 ---
-Ruling: Legal: J25 and K25, Silke 10, the crown 30.
+
+Ruling: Province 4 buys the harvest square at I25 (I25, I26, J25, J26 in the sea), Silke 10 and the crown 10. (Sent through a relay, unchanged.)

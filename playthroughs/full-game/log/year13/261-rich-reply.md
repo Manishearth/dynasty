@@ -1,0 +1,4 @@
+diary: Year Thirteen, from Province 3, by the same candle, which I've now paid for twice. The harvest came in at minus fifty, so I sold back a Bowl, a Brush and a Vase at two grain apiece and sat in debt for about a minute. Fifteen grain of rent at the minimum cleared it and left me half a grain, so the kindness I never raised finally paid. Graham built Silke's Irrigation with the crown's own thirty, and the game ended before the land, the auction or the salaries. I finish on half a grain, which is still not a loss at the same table where I started with sixty. Reina ends with six hundred and seventy-four, and I taught her the arithmetic myself, so I can't complain about the lesson. I kept every promise exactly as I made it and no wider, and the ledger balances. Next time I'll bid a grain over and never two, and I'll be much politer to whoever sits nearest the throne.
+
+---
+Ruling: filed word for word under ## Year 13 in diaries/rich.md.

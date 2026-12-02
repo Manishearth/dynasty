@@ -1,0 +1,4 @@
+diary: Year Thirteen, and the game ended before my lads even got their boots on. Graham dug Silke's ditch on the last turn, the country was finished, and I went home with a hundred and fifty-eight grain and four names crossed off out of six. I never did get to Rich, Reina or Silke. That's two short, and I'll admit it stings a little. Reina walked off with six hundred and seventy-four grain and every treasure on my doorstep, and I never once got to knock. Still, I paid for no pots, I took a palace off the Emperor, and I finished third in grain. I made the desert a threat at a table that kept putting its treasures two steps from my sand. Next time I march a year earlier and I don't leave Reina's row for last. The desert doesn't buy, it collects, and it will be back.
+
+---
+Ruling: filed word for word under ## Year 13 in diaries/rob.md.

@@ -85,19 +85,20 @@ The narrator's lines, chapter by chapter: the chapter title, each year's opening
 - **(202)** Twenty grain for a Pagoda on G18. The works owed fall to 190, in two projects, and both of them sit over somebody else's fields.
 - **(211)** Reina completes her set with the throne in reach and takes the Official's chair instead, one lot before Rich would have completed his. It is the third time she has declined the throne, and the first time she has done it to the man who took it from her.
 - **(215)** W3 walks into the Winter Palace for twenty, and the desert counts a palace among its trophies. Two names left on the Warlord's list.
-- **(Year 12, before 216)** The twelfth year, the third of Graham's reign. The counter doubles to 300 million and the fields stop feeding the table; new land opens, and every province but the Warlord's is offered it.
-- **(219)** A hundred and sixty for the last Wall, and the works owed fall to 30: one Irrigation System stands between the table and the end of the game.
-- **(224)** Thirty-four squares of new land in one season, and the crown pays for most of them. The reserve that stood at 694 a year ago is down to 6.
-- **(232)** Fifty for a Deed, the price Rich named, and Reina takes the throne she drew in Year One and lost in Year Two. She inherits a crown of six grain and the duty to pay sixteen in salaries.
-- **(235)** Five more raids, and Reina, a day into her reign, pays the first of them.
+- **(Year 12, before 216)** The twelfth year, the third of Graham's reign. The counter turns to 300 million and a good harvest feeds nobody: every field in the empire comes out level or short. New land opens, two squares of map at a time, and there is not much of it.
+- **(218)** A hundred and sixty for the Wall over Rich's fields, every grain of it the crown's. The works owed fall to 30, one irrigation ditch, and the strip under the Wall opens to whoever can pay for it.
+- **(224)** Five provinces buy six squares, the crown paying half of each, and the crown takes two of its own. Province 3's strip, opened that morning by the Wall, is closed again by lunch: Reina's one square covers the only corner Rich could reach.
+- **(232)** Thirty-one for a Deed, and Reina holds a set that reaches the throne, now holding 374. She takes the Scholar's chair and Silke's 173 instead. It is the fourth time she has declined the crown.
+- **(237)** The Warlord walks five lads toward the year's new pieces and takes tea on the way, from Silke once and Reina twice. Nothing is carried off. The desert is patient, and the last work owed is a ditch.
 
-**Chapter Six: Fifty, to the Letter.**
+**Chapter Six: A Single Brush.**
 
 ## Chapter 7
 
-- **(Year 13, before 244)** The thirteenth year, the first of Reina's reign. The seed has rotted and the ox is lame, and thirty grain of ditch-digging in Province 2 is all that stands between the table and the end of the game.
-- **(246)** The Empress declares the last work at the crown's whole cost, thirty grain, and the auction hall stays shut behind it.
-- **(248)** Graham names two squares at the back of his province, the ditch goes in, and every work the country owed is standing: 1,030 in thirteen years. The book closes with Silke one Deed short and two soldiers a step from her garden.
-- **(256)** Eight last words, and the Warlord's is the only one that mentions a march. Reina keeps the throne she drew in Year One, and the reign is, by the rules, a glorious one.
+- **(Year 13, before 246)** The thirteenth year, the fourth of Graham's reign. The seed rots, the ox goes lame, and three hundred million mouths sit down to a bad harvest. One ditch is still owed, and the Scholar is one Customs House from the throne.
+- **(Harvest, before 247)** The harvest goes out, and two purses come up short: Silke sells back a Jar and a Bowl, Rich a Bowl, a Brush and a Vase, two grain apiece. The pile has five pieces of its own to sell, if there is ever another auction.
+- **(248)** Thirty percent of nothing, and thirty from the crown for the ditch. The Emperor names the last work in the same breath as the tax.
+- **(250)** The Irrigation goes in on H13 and H14, down the middle of Silke's province. A thousand and thirty million of works stand finished, and the auction where a Customs House might have changed everything is never held.
+- **(258)** Eight last words, and not one of them asks for a recount. The wheat farmer from Year One keeps the chair; the Empress from Year One keeps the grain.
 
-**Chapter Seven: Thirty Grain and a Shovel.**
+**Chapter Seven: Thirty Percent of Nothing.**

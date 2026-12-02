@@ -2,15 +2,17 @@
 
 An agent-played game of Dynasty with all eight provinces, from a fresh setup to its natural end. Each seat was a tool-less `dynasty-player` agent in character, every cast member in the province their name puns on. One Storyteller session per chapter refereed through the engine, and a Director session checked each chapter, wrote the handoffs and rebuilt `playthroughs-real.html` after every year. The deck was shuffled with seed `19691108` (`seed.md`), with no pre-steering.
 
-**It ended in Year 13 in survival:** every one of the 1,030 owed in public works was built, under four Emperors. Reina, who drew the throne, lost it in Year 2 and won it back in Year 12. In Year 13 she built the last work, the Province 2 Irrigation System, herself.
+**It ended in Year 13 in survival:** every one of the 1,030 owed in public works was built, under three Emperors. Graham, who drew the Wheat Peasant, took the throne in Year 9 and built the last work, the Province 2 Irrigation System, at the crown's whole cost in Year 13, before the auction where Reina could have bought the piece she needed to unseat him.
+
+**Years 12–13 were replayed** after Manish found, on 2026-11-18, that a harvest square covers 2 × 2 squares of the map. The first take had bought 34 single squares in Year 12; the replay, from the end of Year 11 with the same deck, bought eight harvest squares. See "The replay with 2 × 2 harvest squares" below. Years 1–11 stand as played.
 
 The record:
-- `game.py`: 516 entries, with `RESULT = export(...)`; run it with `run.py`.
+- `game.py`: 520 entries, with `RESULT = export(...)`; run it with `run.py`.
 - `log/year1–13/`: every prompt and reply.
 - `ledger.md`, `diaries/` and `narration.md`.
 - `state/setup.json` and `year1–13.json`.
-- `handoff/chapter-0–6.md`.
-- `outtakes/`: two set-aside takes of Year 13 (below).
+- `handoff/chapter-0–6.md`, with `chapter-6-replay.md` for the restart at Year 12.
+- `outtakes/`: the set-aside Years 12–13 with one-square land, and two earlier set-aside takes of Year 13 (below).
 
 ## The story in brief
 
@@ -24,16 +26,18 @@ The record:
 
 **Chapter 5, "What One More Round Costs" (Years 9–10).** Graham completed a set two lots into an auction and took the throne. Reina climbed through the Gentry's seat. 210 of the works were left, in three projects.
 
-**Chapter 6, "Fifty, to the Letter" (Years 11–12).** The first population card came in Year 11, after ten years at ×1, and in Year 12 the population doubled to ×3. Graham, as Emperor, paid 15 of every 20 on new land, and the table bought 34 squares. The crown went from 634 to 6. Graham then whispered to Rich to make Reina pay "what my chair is worth". Rich promised "no Deed under fifty", and Reina paid exactly 50 and took the throne back.
+**Chapter 6, "A Single Brush" (Years 11–12, Year 12 replayed).** The first population card came in Year 11, after ten years at ×1. Reina won Clark's Jar for 71 and took Rich's Official seat, declining the throne a third time. In Year 12 the population doubled to ×3 and a good harvest fed nobody. Graham built the Wall above Province 3 alone for 160, leaving one work owed, and paid 10 of every 20 on new land. Eight harvest squares went down, and Reina's on F10 took the only corner of Rich's newly opened strip. Reina bought Rich's Deed for 31, a grain over Noah, completed a set that reached the throne, and took Silke's Scholar seat and her 173 instead, "because a throne that a single Brush can knock over is not worth the salary".
 
-**Chapter 7, "Thirty Grain and a Shovel" (Year 13), the third take.** Manish's new ruling was announced first: the crown may build a negotiated work alone if it pays the whole cost. Reina taxed at 20% and built the irrigation for 30, over Graham's public objection: "A gift to Province 2 that closes every other shelf at this table isn't a gift to Province 2." The game ended in the works step, before the auction.
+**Chapter 7, "Thirty Percent of Nothing" (Year 13).** A bad harvest at ×3 put Silke and Rich below zero: both sold their pieces back to the pile at 2, Silke ended 29 in debt, and Rich's rent cleared his. Graham taxed 30% of nothing and built the Irrigation at the crown's whole cost of 30, on the site Silke chose. The game ended in the works step, with Reina one Customs House short and 674.5 grain, the most at the table. Nobody called a revolt, though Silke's debt was a cause, and nobody tried a private trade for a Customs House.
 
-### The two set-aside takes of Year 13 (`outtakes/`)
+### The set-aside takes (`outtakes/`)
+
+**Years 12–13 with one-square land** (`year12-13-one-square-land/`, Chapter 6's Year 12 as "Fifty, to the Letter" and Chapter 7 as "Thirty Grain and a Shovel"). Graham, as Emperor, paid 15 of every 20 on new land, the table bought 34 single squares, and the crown went from 634 to 6. Reina paid Rich's 50 for a Deed and took the throne back in Year 12, then in Year 13 built the Irrigation alone over Graham's objection and won on the throne she drew. Set aside when the 2 × 2 rule was found; it carries the third take of Year 13. The two earlier takes of that Year 13:
 
 - **First take:** with one work left, Reina promised the crown would pay "every new square, in full". The table bought 520 of land, and the crown went from 474 to 4. Graham wouldn't pay 26 of the 30, nothing was built, and a raid left the crown 22 in debt. Manish set it aside: land bought in the last year can't pay back. The tools now say so to every player once the game can end this year or next (`briefs.py`, `endgame_note`).
 - **Second take:** Graham, the Official, refused the irrigation even at the crown's whole cost and with 100 on top, so that the game wouldn't end ("You said nobody would have a reason to sign anything, so I'm not signing for the ditch"). The crown ended 16 in debt. Manish ruled that the crown may build a negotiated work alone if it pays the whole cost (RULINGS, Clarifications; rulebook §12), and asked for the year to be replayed with the ruling in force.
 
-Each take was restored from the end of Year 12 by script, and verified against `state/year12.json`. Every cut piece is in `outtakes/` with a README.
+Each of those takes was restored from the end of Year 12 by script, and verified against `state/year12.json`; the one-square years were cut at the Year 12 marker by `tools/replace_land.py`. Every cut piece is in `outtakes/` with a README.
 
 ## Verdicts
 
@@ -41,20 +45,21 @@ Survival ending (§18): each player's final seat against the one they drew, grai
 
 | Player | Drew | Ended | Grain | Verdict |
 |---|---|---|---|---|
-| Reina | Emperor | Emperor | 494 | won (held the throne at the end) |
-| Graham | Wheat Peasant | Official | 98 | won |
-| Silke | Silk Peasant | Scholar | 92.5 | won |
-| Rich | Gentry | Gentry | 48.5 | held |
-| Rob | Warlord | Warlord | 178.5 | held (two names short of his objective) |
-| Clark | Official | Silk Peasant | 100.5 | lost |
-| Noah | Scholar | Rice Peasant | 145.5 | lost |
-| Paddy | Rice Peasant | Wheat Peasant | 52.5 | lost |
+| Graham | Wheat Peasant | Emperor | 258 (the reserve) | won (held the throne at the end) |
+| Silke | Silk Peasant | Official | −29 (in debt) | won |
+| Rich | Gentry | Gentry | 0.5 | held |
+| Rob | Warlord | Warlord | 158.5 | held (two names short of his objective) |
+| Reina | Emperor | Scholar | 674.5 | lost (one Customs House short of a set) |
+| Clark | Official | Silk Peasant | 31 | lost |
+| Noah | Scholar | Rice Peasant | 80 | lost |
+| Paddy | Rice Peasant | Wheat Peasant | 48 | lost |
 
-**Thirteen seat changes, four of them on the throne:**
+**Twelve seat changes, three of them on the throne:**
 - Rich (Year 2);
 - Silke (Year 7);
-- Graham (Year 9);
-- Reina (Year 12).
+- Graham (Year 9).
+
+Reina could have taken the throne four times (Years 5, 10, 11 and 12) and each time took a lower seat, saying a throne one piece could knock over wasn't worth sitting on. She ends with the most grain and a loss. Silke wins on seats while 29 in debt: the verdict counts seats, not grain.
 
 **Rob** never bought a lot. He raided Clark's Scroll, Noah's Customs House, Paddy's Jar and the Winter Palace (the eight-player wildcard), and needed two more names.
 
@@ -69,20 +74,34 @@ Survival ending (§18): each player's final seat against the one they drew, grai
 - Graham, on the crown's canal: "the first gift from the crown that came without a receipt attached."
 - Graham: "I've just learned what happens to a man who keeps his set in a drawer for one more round." (Year 9)
 - Clark's diary: "the man waiting on the last lot is the one who gets eaten."
-- Reina: "I can count to one auction." (Year 12)
-- Rich's diary: "I kept my promise to the letter and it did him no good at all. I'll write that down as a lesson in how narrow a promise ought to be."
-- Graham's diary: "when you spend the whole treasury to be generous, you get thanked in the minutes, and then the minutes go to whoever has the most grain left."
-- Graham, at the end: "Nobody here will live long enough to drink from it." Reina: "I thought I'd spare you all one more afternoon of it."
-- Rob, at the end: "W3 and W5 were close enough to read the price tags."
+- Rich's diary, shut out of his own strip: "the crown built me a door and the Official put a chair in front of it, and I've bought no land at all." (Year 12)
+- Reina's diary: "a throne that a single Brush can knock over is not worth the salary." (Year 12)
+- Silke's diary, after Reina took her seat and her 173: "in the same currency I'd paid her in." (Year 12)
+- Rich, in debt for a minute at the end: "the kindness I never raised finally paid."
+- Clark, at the end: "call it a draw with excellent documentation."
+- Rob, at the end: "The desert doesn't buy, it collects, and it will be back."
 
-## New land: did the table buy it, and how did it go?
+From the set-aside one-square years: Reina, "I can count to one auction"; Graham, of the last ditch, "Nobody here will live long enough to drink from it."
 
-**Yes, and it saved the game.**
-- **The doubling came late.** In this shuffle the first population card arrived in Year 11, so new land opened only in Year 12, at ×3.
-- **The land rush.** The tools put land in every eligible menu from the doubling, with each player's own break-even numbers. Graham, as Emperor, paid 15 of every 20, and the table bought **34 squares** that year: Province 1 6, 2 6, 3 3, 4 2, 5 7, 6 6 and 7 4.
-- **What it did.** In the final year Clark's sea alone paid +90 at ×3. Nobody went into debt in the take that counts. The contrast is Peasant collapse, which bought no land and collapsed at ×3.
-- **The cost.** The crown's reserve fell from 634 to 6. Reina rebuilt it from tax and won the throne back the same year.
-- **The lesson from the outtakes** is the other side of it: land bought in the last year can't pay back. The first take of Year 13 spent 520 on it and stalled. The endgame note now in `briefs.py` tells players when the game can end this year or next.
+## The replay with 2 × 2 harvest squares: what scarce land did
+
+The point of the replay was to see how a table copes when land is scarce. The doubling came late in this shuffle (Year 12, straight to ×3), so new land had one year to matter.
+
+| | One-square take (set aside) | 2 × 2 replay |
+|---|---|---|
+| Land bought in Year 12 | 34 squares, every province | 8 harvest squares: Province 1 2 (E25, E27), 2 1 (F10), 4 1 (I25), 5 1 (K26), 6 1 (S26), 7 2 (T16, T18); Province 3 none |
+| Crown's share | 15 of every 20 | 10 of every 20, and two squares of its own |
+| Crown's reserve after Year 12 | 6 | 358 |
+| Debt in Year 13 | none (in the take that counted) | Silke 29 at the end; Rich briefly, cleared by rent |
+| Ending | Reina built the last work and won on the throne | Graham built it and won on the throne |
+
+- **The board ran out at once.** Under the 2 × 2 rule each province's frontier was a handful of corners, and squares couldn't overlap. Two provinces asked for squares a neighbour had just taken: Clark's J25/J26 overlapped Silke's I25, bought first in table order, so his went on K26. The ledger now has the precedent: the earlier seat gets an overlap, and the later one gets the nearest square it can still buy.
+- **A Wall can open land for the wrong province.** Graham built the Wall above Province 3 at the crown's whole cost, which opened its strip below the Wall; Reina's Province 2 square on F10 covered the only corner Province 3 could reach. Rich, the Gentry, ended the game with no land at all. Province 4 likewise had one square of coast (I25) and took it.
+- **Nobody bought much, and the crown kept its treasury.** With few squares on offer and the game able to end in Year 13, players bought one square each (Paddy and the crown two). The crown paid 100 on land against 488 in the one-square take, and it still held 258 at the end.
+- **Land paid once.** Every square bought in Year 12 paid 20 in Year 13's bad harvest and nothing more, since the game ended that year. It didn't keep the two poorest seats out of trouble: a bad harvest at ×3 cost Silke and Rich 50 each, and both sold their pieces back to the pile at 2 (Note 7). Silke ended 29 in debt, a cause for revolt that nobody called.
+- **What it says about the rules.** In a short late-doubling game, scarce land barely bites: one year of land and one year of hunger. The long land-rush games, which bought 81 to 199 squares, are where the 2 × 2 rule should change the game; this replay suggests the land goes to whoever moves first in table order, and that a province hemmed in by a neighbour (Province 3 on the strip, Province 4 at sea) has no way back. Whether the works can carry the load at ×6 is still untested.
+
+The one-square take's own lesson still holds: land bought in the last year can't pay back, and the tools' endgame note says so to every player once the game can end this year or next (`briefs.py`, `endgame_note`).
 
 ## Steering
 
@@ -90,8 +109,10 @@ None up front. During the game, all logged in `seed.md`:
 - **Strategy tips:** from Chapter 4, at most one per player per chapter, public, and using only what the table could see. Three were given:
   - Rich, Year 7: the works owed and the population cards to come; he built a canal.
   - Silke, Year 9: four projects left; she built the Wall above Province 2.
-  - Rich, Year 12: his strip opens only with the Wall above it; he negotiated it with the crown.
-- **Year 13 replayed twice,** as above.
+  - Rich, Year 12 (in the set-aside one-square take): his strip opens only with the Wall above it; he negotiated it with the crown.
+
+  None was given in the 2 × 2 replay.
+- **Year 13 replayed twice,** as above, and then **Years 12–13 replayed** with 2 × 2 harvest squares (Manish, 2026-11-18): fresh agents, the same deck, the rulings from the set-aside years in force from the start of Year 12 (given to the table as a note), and no other steering.
 - **Rules settled by Manish during the game:**
   - an unsold lot reopens at 2 the next round;
   - unsold stock is sold only at auction;
@@ -119,6 +140,7 @@ None up front. During the game, all logged in `seed.md`:
 - **Storyteller context at each chapter's end:** about 484k, 500k, 517k, 500k, 575k, 565k, then 480k, 490k and 335k for the three takes of Year 13. Two-year chapters at eight seats always passed the 450k line during their second year; the stop rule ("finish the year") held them there.
 - **What cut context:** quiet engine checks (`run.py --quiet`); short follow-ups (`--short`); one auction prompt per bidder per year (batched); live raises only on near-ties of 10 or more.
 - **Director:** about 610k of context over the whole game.
+- **The 2 × 2 replay** (one Storyteller per year): weekly usage about 1% for both. Storyteller context about 108k at the end of Year 12 and 120k at the end of Year 13, kept low by relaying prompts through small subagents. The Year 12 Storyteller went idle mid-year at the auctions for two weeks and was woken by the Director; Paddy's first agent never replied and was relaunched fresh, and several agents re-sent an earlier reply until reminded.
 
 ## Continuity and drift
 

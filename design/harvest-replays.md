@@ -21,7 +21,6 @@ So in a long game land runs out. At ×6, breaking even in an average year takes 
 | Peasant draw | 12 | 22 | **Re-placed**, play unchanged | Done |
 | Peasant collapse | 8 | none | Unaffected | Done |
 | Scripted: game6 | 10 | 23, from Year 7 | Old rule | Rewrite Years 7–10 by hand |
-| Full game | 13 | 34, all in Year 12 | Old rule | Replay Years 12–13 |
 | Peasant thrive | 9 | 38, from Year 5 | Old rule | Replay Years 7–9 (Years 1–6 re-place cleanly) |
 | Highway Rob-bery | 12 | 81, from Year 6 | Old rule | Replay Years 7–12 (Years 1–6 re-place cleanly) |
 | Protection Money | 12 | 93, from Year 3 | Old rule | Replay Years 7–12 (Years 1–6 re-place cleanly) |

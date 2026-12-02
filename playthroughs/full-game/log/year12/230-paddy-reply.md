@@ -1,14 +1,15 @@
 move:
-  2:CH: ceiling 12
-  3:LD: pass
+  2:CH: ceiling 30
+  3:LD: ceiling 28
   4:BB: pass
-  5:DJ: ceiling 10
+  5:DJ: pass
   6:WB: pass
   7:VA: minimum 2
-say: I put my grain in the ground this year, so I'm bidding like a man with thirty-two and a half and four new fields: small, and only on what I need. Reina, you'll have your Deed, I'd say, and I'll not be the one making you pay through the nose for it. The Vase goes up at two again.
-aside: No point fighting five hundred grain for a Deed, so I'm hoping for a cheap Customs House or Jar while everyone's watching Reina, and keeping enough back that I'm not in debt when the fields come in next year.
+say: Customs House and a Deed, Your Majesty, and I'll stop there. I'm not fool enough to chase a Jar at seventy with eighty-four grain in my purse. Reina, that Jar's all yours, darling, and you may keep the polish.
+aside: I've got about eighty-four grain, so I'm after the Customs House and the Deed and leaving the Jar to Reina, whose price I can't match. If I lose the Deed above twenty-eight, I'm happy to wait till next spring. Once the new land starts paying, I can afford a proper bid.
 whisper: none
-if I drop out: Too rich for a wheat farmer this spring. It's yours, and good luck to you.
+if I drop out: Thirty's my limit, and I'll be on the Deed at twenty-eight, no more.
 
 ---
-Ruling: limits as given; into bids/y12.json.
+
+Ruling: limits as given; Vase minimum 2. Reina already holds a Jar and needs only a Deed: covered by the note to all.

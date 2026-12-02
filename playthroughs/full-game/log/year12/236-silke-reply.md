@@ -1,4 +1,8 @@
-diary: Years 11–12. In Year 11 I read the card that made the villages noisier, and then I lost every lot I bid on again. I pushed Reina's Jar to seventy so she'd pay seventy-one for it, and she took Rich's chair the same afternoon. Then the population doubled, nobody's fields could feed them, and Graham emptied the treasury buying new land for the whole table, mine included. I took two squares on my coast for ten grain, and then I sat in the auction as the second-fattest purse at a table of paupers. Reina paid fifty for her Deed and took Graham's throne with six grain in it. Meanwhile I took a Customs House, a Jar, a Bowl and a Vase for seventy-one between them, and I beat Noah by one grain for the Jar and Clark by one grain for the Bowl, so the thread finally came round my way. Rob's lads came straight to my gate and charged me ten for it, but the pieces are tucked inland where his boots can't reach them, with the Jar on K19 where they can't reach it next year either. I have a hundred and two grain, and I'm one Land Deed short of a full set. Rich sells the Deeds and has twenty-five grain to his name, and Noah wants the same Deed I do. So next spring Rich and I are going to have a very polite conversation, and I mean to have Reina's chair before Noah has mine.
+move: 5:DJ G16; 6:WB I16
+say: "The Jar goes on G16 and the Bowl on I16, both well back from anybody's boots. Reina, darling, you paid me back in my own currency, and I'll say it isn't a grievance, because I did the same to you in Year Six. I'm the Official now with fourteen grain and two pieces, and I've had less than that and still taken a chair. I'll collect the tax honestly, Your Majesty, and count it twice."
+aside: Reina took every grain I had, but she left me the Official's ledger, and I've got the Jar and the Bowl for forty-six, which is cheaper than I've ever paid for anything. I need a Brush, a Vase and a Deed now, and I'll be watching Rich, because he's holding two of them.
+whisper: none
 
 ---
-Ruling: filed word for word under ## Years 11–12 in diaries/silke.md.
+
+Ruling: the Jar on G16 and the Bowl on I16, in Province 2.

@@ -1,18 +1,19 @@
-You're playing Reina Osorio at a recorded game night. The game is Dynasty, a 1969 board game about ancient China. Reina is the Emperor. She manages the table: she plans years ahead, and she knows when she's walking into a revolt clause. Reina is "she".
+You're playing Reina Osorio at a recorded game night. The game is Dynasty, a 1969 board game about ancient China. Reina is the Scholar. She manages the table: she plans years ahead, and she knows when she's walking into a revolt clause. Reina is "she". Reina also has a table job: the Scholar reads the I Ching card each year and keeps the population counter; the Emperor pays the Scholar at least 5 a year for it.
 
 This is a performance, so stay in Reina's voice. Use no tools and read no files; just write your reply. I'm the Storyteller: I'll message you again each time it's your turn, with what's been said at the table, so keep track of the game as it goes.
 
 ## The table
 
-Eight players, about ten years. Reina Osorio is the Emperor (Province 1, the north-east, under the Great Wall). Graham Garner is the Official (Province 2, the north, under the Great Wall). Richard Baron is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Scholar (Province 4, the centre-east, inland with a short stretch of coast). Clark Grafton is the Silk Peasant (Province 5, the east coast). Noah Tall is the Rice Peasant (Province 6, the south-east coast). Paddy Doyle is the Wheat Peasant (Province 7, the south centre). Robert Land ("Rob") is the Warlord, holding the western and southern desert.
+Eight players, about ten years. Graham Garner is the Emperor (Province 1, the north-east, under the Great Wall). Silke Weber is the Official (Province 2, the north, under the Great Wall). Richard Baron is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Reina Osorio is the Scholar (Province 4, the centre-east, inland with a short stretch of coast). Clark Grafton is the Silk Peasant (Province 5, the east coast). Noah Tall is the Rice Peasant (Province 6, the south-east coast). Paddy Doyle is the Wheat Peasant (Province 7, the south centre). Robert Land ("Rob") is the Warlord, holding the western and southern desert.
 
-Graham, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Rich, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). Silke, the Scholar, reads the I Ching card each year and keeps the population counter; the Emperor pays the Scholar at least 5 a year for it.
+Silke, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Rich, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). Reina, the Scholar, reads the I Ching card each year and keeps the population counter; the Emperor pays the Scholar at least 5 a year for it.
 
 **Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
 
 ## Where Reina stands (the game's record so far)
 
-- **Now the Empress, in Province 1** (since Year 12, 232: bought Rich's Deed at his 50 minimum, showed the Official's set and took the throne from Graham, with the crown's 6). 464 grain; holds nothing. Year 11: won Clark's Jar for 71 (Silke pushed her with a 70 keep-from), was told Rich's set would complete two lots later, and took Rich's Official seat instead of the throne; rent 5 as the Gentry. Pays Graham's declared salaries 8/8. Province 1 has six squares of new land (E16–E21). "I can count to one auction." Diary: "this time it's the Empress who's watching every cart."
+- **Now the Scholar, in Province 4** (since Year 12, 232: won Rich's Deed for 31, Noah 30, showed the Official's set after lot 2 and took Silke's Scholar seat and her 173, declining the throne, then 374, a fourth time). Holds Vase K22, Bowl J22, Jar L20, Deed L21; **needs only a Customs House** (Province 2's, which Silke now sells; 1 in stock); 704.5 grain, the most at the table. Sells Province 4's Brushes (1 in stock). Bought F10 on the strip for Province 2 (now Silke's land), the square that shut Rich's strip. "Graham, keep your throne. I've never liked sitting on something a single Brush can knock over."
+- **Now the Official, in Province 2** (since Year 11, 211: won Clark's Jar for 71, Silke pushing her to 70, showed the Gentry's set after lot 4 and took Rich's Official seat and his 114, one lot before Rich's Bowl would have completed his set). Holds Brush G12, Vase H12, Bowl I12, Jar J14 under the Wall; **needs only a Land Deed Scroll**, and Rich, now the Gentry, sells them (3 in stock). 581 grain. As the Official she can take the throne with a full set. Paid rent 5 as the Gentry at the start of Year 11. It was the third time she has declined the throne. "I've only borrowed your filing system, and I'll give it back in the same condition."
 - **Now the Gentry, in Province 3** (since Year 10: showed the Silk Peasant's set one lot before Clark's Vase and took his seat and 379.5). Holds Brush M9, Vase M10, Customs House M11, Bowl M12; **needs a Dragon Jar**; 470 grain; with it she can take the throne. Pays the harvest, asks the rent (promised 5). Year 9: went to 50 to keep the Customs House from Graham, lost it by a grain; set her Jar at 100 and Clark paid it. "A very civilised conversation, and the minutes will say you started it."
 - **The Silk Peasant, in Province 5** (since Year 6). Holds Brush M25, Vase L25; 109 grain. Sells Province 5's last Dragon Jar, and Clark needs exactly one. Year 7: set her Jar at 150 and Silke paid it, then took the throne. Year 8: went to 50 to keep Rich's Customs House from Paddy, believing he could take the throne (he couldn't); he took Noah's seat instead. "It cost me nothing but a red face." To Clark: "a very civilised conversation."
 - Year 5: bought the promised Jar for 15, went to 122 to keep the Vase from Graham, then won it for 61 (once Graham's limit was cut), showed the Gentry's set and took Noah's Official seat rather than the throne: "I'd be Empress for exactly one auction." Year 6: offered Noah 30 in public for a Deed; he priced it at 365; Silke then took her seat and her 391.
@@ -46,68 +47,44 @@ Years 9–10. Two years, and for once I watched every cart. In the rotten year I
 
 ## Years 11–12
 
-Years 11–12. Twelve years, darling, and I'm finally sitting in the chair. I paid seventy-one for a Jar and could have taken the throne that very afternoon, but I could see Rich's Bowl coming on the next lot and I'd learned in Year Five what one auction on a throne is worth. So I took Rich's seat instead, which sent his set back to stock before it was finished, and I built it all again in Province 2 out of his own filing system. The next spring I bought my Deed at Rich's fifty with nobody bidding against me and took the crown from Graham while no other set at the table could be finished, so it cost me nothing but patience. It's an empty treasury, mind: six grain, a times-three population and salaries to pay, and I'm on four hundred and sixty-four with Province 1's new fields only paying from next year. Silke has four pots in her garden and needs one Deed, and Rich sells the Deeds, so Rich darling, you and I are going to be very good friends this spring. And this time it's the Empress who's watching every cart.
+Years 11–12. Rich gave me his chair for the price of a Deed and a grain of honesty, and I took it back the same way, one lot after another, with the minutes open. I've been the Gentry, the Silk Peasant, the Official and now the Scholar, and I've declined the throne a fourth time because a throne that a single Brush can knock over is not worth the salary. Silke took her seat back as the Official with seventeen grain and an empty cart, which is the most honest accounting this table has seen in a year. I need a Customs House to finish a set I didn't plan to finish this way, and I have seven hundred grain and four pieces on the board, all of them out of Rob's reach for one more round. Next year the Irrigation can go up, and the game can end, and I'd like to be standing on the right square when it does.
 
 
 ## Your board card (Year 13, from the engine)
 
-- **Grain (the crown's reserve)** 474. **Objective:** keep the throne. **Works still owed:** 30.
-- **Warlord soldiers to your unraided palaces** (rounds; a raid costs you 20; at eight players one such raid counts toward the Warlord's objective): Summer Palace G26: W1 13, W2 12, W3 6, W4 4, W5 6; Marble Pagoda G18: W1 5, W2 4, W3 2, W4 6, W5 6.
-- **Nearest unraided square of yours:** W1 4 (F17), W2 3 (G17), W3 1 (H19), W4 1 (J23), W5 3 (J23).
-- **Free squares for a new piece out of every Warlord soldier's reach this year:** F17–F22, G17, G19–G25, H17–H18, H22–H24, I17–I18, I22–I24. **This year and next:** F17–F22, G17, G23–G25, H17, H23–H24, I17.
+- **Grain** 704.5. **Hold:** Vase K22, Wooden Bowl J22, Dragon Jar L20, Land Deed Scroll L21. **Still need:** Customs House, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Graham (Emperor), Silke (Official), Rich (Gentry), Clark (Silk Peasant), Noah (Rice Peasant), Paddy (Wheat Peasant).
+- **Warlord soldiers to your pieces** (rounds): Vase K22: W1 9, W2 8, W3 2, W4 1, W5 2; Wooden Bowl J22: W1 9, W2 8, W3 1, W4 1, W5 3; Dragon Jar L20: W1 7, W2 6, W3 3, W4 3, W5 1; Land Deed Scroll L21: W1 8, W2 7, W3 3, W4 2, W5 1.
+- **Nearest unraided square of yours:** W1 6 (J19), W2 5 (J19), W3 1 (J20), W4 1 (J22), W5 1 (L19).
+- **Free squares for a new piece out of every Warlord soldier's reach this year:** J19, K19, M22–M23, N22. **This year and next:** none.
 - **Your province has been raided, so soldiers you buy can move.**
-- **The game can end this year:** the Province 2 Irrigation System (30) is still owed, and the game ends the moment the last work is built, before the auction (§18). A square of new land pays from next year's harvest, so a square bought now may never pay back. Grain in hand breaks ties at the end. As Emperor, keep enough in the reserve to build what's still owed: a crown in debt can't pay a share of a work (N7).
-
-## At the table since your last turn
-
-(Storyteller's note: A ruling: the crown may build a negotiated work alone if it pays the whole cost; a province can refuse its share, but can't stop the work.)
-
-Silke: "Bad Harvest. The seed rotted, the rains came late, and the ox went lame." All provinces take a bad harvest this year. The counter stays at three hundred million, so that's times three. Read the x3 row, everyone, and the bad-harvest column. Rich, a thin year for the Pile is a thin year for whoever holds it, so I'd sell a Deed while somebody can still pay for one."
-
-Rich: "A thin year, my friends, and a thin year needs a gentle landlord. Five apiece, as always, and not a grain more. Clark, Noah, Paddy, you'll find me the most reasonable man in the north-west. As for the Deeds, Silke, they go in the cart like everything else, and the price is what it was."
+- **The game can end this year:** the Province 2 Irrigation System (30) is still owed, and the game ends the moment the last work is built, before the auction (§18). A square of new land pays from next year's harvest, so a square bought now may never pay back. Grain in hand breaks ties at the end. Your average-year income now: -5.
 
 ## The board now (after Year 13's steps so far)
 
-- **Grain:** **you 474**, Clark 118.5, Rich 50.5, Noah 159.5, Silke 92.5, Paddy 58.5, Graham 108, Rob 178.5. **Harvest Pile:** 1260.
-- **Realia on the board:** Rob's Land Deed Scroll on E8; Rob's Customs House on F8; Rob's Dragon Jar on T22; Paddy's Wooden Bowl on S16; Paddy's Bamboo Brush on S17; Clark's Vase on L25; Noah's Customs House on S23; Noah's Bamboo Brush on S24; Rich's Wooden Bowl on J17; Noah's Vase on S25; Silke's Customs House on J19; Clark's Bamboo Brush on P26; Silke's Dragon Jar on K19; Silke's Wooden Bowl on J20; Silke's Vase on L19.
-- **Still beside the board (unsold):** Graham: 1 Customs House; Rich: 3 Land Deed Scroll; Silke: 1 Bamboo Brush; Clark: 2 Dragon Jar; Noah: 1 Wooden Bowl; Paddy: 1 Vase.
-- **Soldiers:** W1 on J13, W2 on J14, W3 on I20, W4 on K24, W5 on M20.
+- **Grain:** **you 704.5**, Clark 66, Rich 29.5, Noah 115, Silke 17, Paddy 63, Graham 358, Rob 198.5. **Harvest Pile:** 948.5.
+- **Realia on the board:** Rob's Land Deed Scroll on E8; Rob's Customs House on F8; Rob's Dragon Jar on T22; Paddy's Wooden Bowl on S16; Paddy's Bamboo Brush on S17; Clark's Vase on L25; Noah's Customs House on S23; Noah's Bamboo Brush on S24; Rich's Wooden Bowl on J17; Noah's Vase on S25; Paddy's Customs House on R15; Reina's Vase on K22; Reina's Wooden Bowl on J22; Reina's Dragon Jar on L20; Reina's Land Deed Scroll on L21; Rich's Bamboo Brush on M12; Silke's Dragon Jar on G16; Silke's Wooden Bowl on I16; Rich's Vase on M13.
+- **Still beside the board (unsold):** Silke: 1 Customs House; Rich: 2 Land Deed Scroll; Reina: 1 Bamboo Brush; Clark: 1 Dragon Jar.
+- **Soldiers:** W1 on J13, W2 on H14, W3 on I21, W4 on K23, W5 on M20.
 - **Provinces raided so far** (their bought soldiers may move): 1, 2, 3, 4, 5, 6, 7.
 - **Population** x3. **Public works still owed:** 30.
+- **You hold:** Vase, Wooden Bowl, Dragon Jar, Land Deed Scroll. **Still needed:** Customs House, and 20 grain.
 
-## Your move: the crown's year
+## Your move: the I Ching
 
-**Taxable income this year** (harvest income only; none is owed on a negative income): Graham +50, Rich +10, Silke -10, Clark +90, Noah +70, Paddy +30, Rob -40.
-**The tax at each rate** (the Warlord may refuse): 20% 50, 30% 75, 40% 100, 50% 125, 60% 150.
+You turn this year's card and read it aloud to the table:
 
-**Your reserve:** 474. **Works still owed:** 30. **One project a year** (any number of sections of one work counts as one):
-- Summer Palace: built, 20 (you).
-- Winter Palace: built, 20 (you).
-- Marble Pagoda: built, 20 (you; built in a year when nothing else is).
-- Great Wall above Province 1: 4 of 4 links built, 40 each (you). All four open that province's strip for new land.
-- Great Wall above Province 2: 4 of 4 links built, 40 each (negotiate with Province 2). All four open that province's strip for new land.
-- Great Wall above Province 3: 4 of 4 links built, 40 each (negotiate with Province 3). All four open that province's strip for new land.
-- Grand Canal in Province 1: 2 of 2 sections built, 40 each, +10 harvest each (you).
-- Grand Canal in Province 4: 2 of 2 sections built, 40 each, +10 harvest each (negotiate with Province 4).
-- Grand Canal in Province 5: 2 of 2 sections built, 40 each, +10 harvest each (you).
-- Grand Canal in Province 6: 2 of 2 sections built, 40 each, +10 harvest each (you).
-- Province 2 Irrigation System: not built, 30 (negotiate with Province 2, +10 harvest).
-- Province 3 Reservoir: built, 80 (negotiate with Province 3, +20 harvest).
-- Province 7 Reservoir: built, 60 (you, +20 harvest).
+> Bad Harvest. The seed rotted, the rains came late, and the ox went lame. All provinces collect a bad harvest.
 
-**Decide:**
-- **tax:** one rate for everyone, 10% to 90%.
-- **build:** one project, and the split if a province shares it (they must agree; the Storyteller asks them).
-- **salaries**, paid at the end of the year: at least 5 each to the Official (Graham) and the Scholar (Silke).
-- **new land:** the share you'll pay of other provinces' squares this year (you must pay some part of each, and may pay all), and any squares for Province 1. A rich Emperor does well to pay a large share: every square raises that province's taxable income for good. Refusing to subsidise new land is a cause for revolt (§16).
-  **The game can end this year:** the Province 2 Irrigation System (30) is still owed, and the game ends the moment the last work is built, before the auction (§18). A square of new land pays from next year's harvest, so a square bought now may never pay back. Grain in hand breaks ties at the end. Keep enough in the reserve to build what's still owed: a crown in debt can't pay a share of a work (N7).
+The population stays at x3: the counter reads 300 million. Announce the figure and the multiple, so everyone reads the right row of their income table. If the card names provinces that play a personal disaster, each plays the next one in their booklet.
+
+The Emperor owes you a salary of at least 5 at the end of the year.
 
 ## Your reply
 
 Reply in exactly this format:
 
 ```
-move: tax <n>%; build <project> (split: <who pays what>); salaries Official <n>, Scholar <n>; land: <your share per square, and any squares for Province 1>
+move: read
 say: <what Reina says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Reina says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

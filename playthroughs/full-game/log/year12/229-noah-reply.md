@@ -1,14 +1,15 @@
 move:
   2:CH: pass
-  3:LD: ceiling 32
+  3:LD: ceiling 30
   4:BB: pass
-  5:DJ: ceiling 39
-  6:WB: minimum 2
+  5:DJ: ceiling 30
+  6:WB: minimum 15
   7:VA: pass
-say: Sum out loud, same as always. Ninety-one and a half, twenty kept back for the set, so seventy-one between the Deed and the Jar and not a grain more. Reina, you've five hundred and thirty against my seventy-one, so if you want that Deed you'll have it, but I'll make you pay for it. Bowl's up at two, nobody needs it, so it might as well go to somebody's shelf.
-aside: I can't outbid Reina's purse on the one Deed, so what I'm really after is the Jar. If I win that, next spring I only need a Deed. Thirty-two and thirty-nine, which is a grain higher than honest on both, like I promised myself.
+say: Rich, I'll go to thirty for the Deed and not a grain past it. I'm bidding the figure I'd have written last year, one grain above what feels honest, and I'm staying out of the Customs House and the Brush because I've already got them. The Jar goes to thirty as well, and if Silke or Paddy wants it past that, the Pile can have the rest.
+aside: I'm short of exactly two pieces, and Reina has five hundred and fifty grain, so I'll take the Deed and the Jar only if they come in under thirty. I'm putting my own Bowl at fifteen because I want the grain now, and I'm not chasing Silke's purse.
 whisper: none
-if I drop out: One grain short again, I expect. I'll write it in the diary.
+if I drop out: Thirty was my limit, and I'm out with my grain still in my cart.
 
 ---
-Ruling: limits as given; into bids/y12.json.
+
+Ruling: limits as given; Bowl minimum 15. (The reply came wrapped in a code fence, removed here.)
