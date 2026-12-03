@@ -1,15 +1,17 @@
 ## Your board card (Year 7, from the engine)
 
-- **Grain** 153. **Hold:** Bamboo Brush O22, Customs House O21, Land Deed Scroll O23. **Still need:** Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Paddy (Scholar), Rich (Rice Peasant), Noah (Wheat Peasant).
-- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +395; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
+- **Grain** 230. **Hold:** Bamboo Brush O22, Customs House O21, Land Deed Scroll O23. **Still need:** Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Paddy (Scholar), Rich (Rice Peasant), Noah (Wheat Peasant).
+- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +195; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
 
 ## At the table since your last turn
 
-Rich: "Your Majesty, you said three-quarters and that you'd be counting, so here's four for your book: five a square from me, fifteen from the crown, eighty into the pile, and the south-east coast never comes begging again. And Reina, my dear landlord, thank you for the lean rate. I said once that rent rises with the land, and I meant it from either side of the table, so when these fields come in, we'll talk again, as friends."
+Graham: "Seven squares, a hundred and forty, and none of it billed to anyone at this table. Clark, your roof is next on my list, and the Province 2 links get talked about when we talk about what you'll put toward them. Silke, C29 sits on my side of the line. You have plenty of coast to plant."
 
-Noah: "Reina, ten it is, and thank you for the lean column. It still doesn't settle what I owe you, and I'll keep saying so until it does. Graham, here are six for your count: V13 to V17 and U17. That's thirty from me, ninety from the crown, a hundred and twenty into the pile. Add up what's been asked of you today: Reina sixty, Silke a hundred and fifty, Rich sixty, me ninety. That's three hundred and sixty out of the crown, so tell us now if the treasury can't cover it, before the stone needs paying for."
+Reina: "Your Majesty, I'll take you at your word, fifteen of twenty, on E13. My five goes on the table now. Four links in one year was a builder's decision, and I know what those cost, because I built a palace and two canals from that chair. And when the Province 3 Reservoir comes up, remember whose land it waters."
 
-The crown has paid 360 toward this year's new land (Reina 60, Silke 150, Rich 60, Noah 90) on top of the Wall's 160 and its own two squares, and the reserve stands at 3.5. Salaries of 10 to the Official and 5 to the Scholar are declared for the end of the year. Rent: Silke pays Reina 10, Rich 5 and Noah 10.
+Noah: "Four squares at five apiece from me is twenty grain, and each one puts twenty back in my harvest every year, so I'd be a fool not to. Thank you, Your Majesty, that's sixty from the crown, and I'll say it out loud so nobody has to count it for you. Reina, here's your ten. You asked for ten and you've been fair with me, so I won't argue it down to five. I'll say it again, though: rent isn't the debt. That one's still open."
+
+New land: Graham buys seven squares for Province 1 (A29, C29 and five on the new strip), 140 from the crown. Reina buys E13 (5, crown 15). C29 was asked for by both Graham and Silke; the earlier seat, Province 1, gets it, so Silke buys none (C29 was the last square Province 5 could reach). Noah buys M15, N11, P9, R9 (20, crown 60). Rents: Silke 5, Rich 5, Noah 10 to Reina. Provinces 2, 4 and 6 have no square they can buy.
 
 ## Your move: this year's auctions, all at once
 
@@ -22,7 +24,7 @@ There are 6 lots this year, sold in this order. Give your limits for every lot n
 5. **`6:WB` Rich's Wooden Bowl** (4 in stock). Still needed by: Clark, Reina, Paddy, Silke, Noah. Minimum 2 unless Rich sets it higher; a ceiling under the minimum counts as a pass.
 6. **`7:VA` Noah's Vase** (4 in stock). Still needed by: Clark, Reina, Paddy, Silke, Rich. Minimum 2 unless Noah sets it higher; a ceiling under the minimum counts as a pass.
 
-**You still need:** Wooden Bowl, Vase. **Your grain:** 153. **Everyone's:** Reina 54.5, Clark 82, Rich 94.5, Noah 138, Silke 153, Paddy 77, Graham 3.5.
+**You still need:** Wooden Bowl, Vase. **Your grain:** 230. **Everyone's:** Reina 65.5, Clark 84, Rich 123.5, Noah 163, Silke 230, Paddy 79, Graham 137.5.
 
 - **pass** on a lot, or a **ceiling**: the most you'll pay for it.
 - **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.

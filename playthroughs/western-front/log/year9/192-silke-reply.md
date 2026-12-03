@@ -1,7 +1,7 @@
-move: land E13; I pay 10, asking the crown for 10
-say: "Graham, I'll take you at your word: half of E13 is on you. Ten from me, ten from the crown, and that field pays for itself before the next card turns over. Thirty percent on a lame ox was decent of you, and I'll remember that."
-aside: "The engine says a times-six card leaves me one square short, so I'm buying that square now at half price while I've still got grain to spare. I'm keeping every other grain for the Jar."
+move: place the Reservoir at H9:I11
+say: "The Reservoir goes at H9, under the Wall and beside the fields I farmed for Province 3. Graham, the water's yours from next year, and it hasn't cost you a grain."
+aside: "I put it up in the north-west corner, next to the old fields and clear of the K column where the Gentry's pieces stand, so it doesn't box in anyone's realia and nobody can say I built it to suit myself."
 whisper: none
 
 ---
-Ruling: E13 was asked for by Clark in the same step and goes to the earlier seat, Clark; E13 was Silke's only square, so she buys none this year. Aside's "the engine says" is her board card.
+Ruling: legal; the engine accepts H9:I11. The aside's "the K column where the Gentry's pieces stand" is off: Graham, the Gentry, holds no pieces; the pieces at K20 and K21 are Noah's, in Province 4. Stated plainly in Silke's next prompt.

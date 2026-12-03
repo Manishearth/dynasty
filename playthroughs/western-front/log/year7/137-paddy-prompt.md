@@ -12,12 +12,12 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 
 ## Where Paddy stands (the game's record so far)
 
-- **Playing it** (the Director's note, from Chapter 4): Earnest and careful with every grain, and Emperor for the length of one lot: he keeps his word, and he knows now exactly how near the chair is.
+- **Playing it** (the Director's note, from Chapter 4): Earnest and careful with every grain, and Emperor for the length of one lot: he keeps his word, he knows now exactly how near the chair is, and he knows a Scholar with no field to buy lives on his salary.
 - Bowl minimum 3, then 4; "Clark, you'll get no enemy in me over a Bowl." Won nothing. Holds nothing, 61 grain.
 - **Y3:** went after two pieces, "not like a dog after a cart": won the Customs House at 15 and the Brush at 10 (S25, S24), the first peasant wins. Bowl sold to Clark at 36. Holds Customs House, Brush; needs Deed, Jar, Vase. 62.5 grain. Rich needs one of his two Bowls left in stock.
-- **Y4:** bought T25, T26, S26 (paid 40, crown 20). Bowl minimum 15; sold it to Rich at 21. Lost the Deed to Reina (14 vs 15). Holds Customs House, Brush; 36.5 grain; three squares from Y5. Diary: "The gentlemen hand the crown round among themselves like a teapot."
-- **Y5:** bought S27, T27 (paid 10, crown 30): five squares. Bowl minimum 10. Said his targets out loud (Deed, Jar, Vase); won the **Deed at 10** (S23) and the **Vase at 10** (R24); lost the Jar to Graham (13 vs 14). Holds CH, BB, LD, VA; **needs only a Jar** (Silke has 3). 25 grain.
-- **Y6:** paid Reina the 10 asked; bought T24 (10, crown 10). Bid only on the Jar (to 53): won it at 26 over Rich's keep-from. **Replaced Rich as Official after lot 5** ("he was the one who stood openly against me"); as Official needed only a Bowl, bought it at 22 (H15), and **took the throne from Clark after lot 6** ("It's a Bowl that's done it all the same"). **Lost it to Graham after lot 7**, as he'd said he'd understand. Now the Scholar, 60 + 5 = 65, nothing held; reads the I Ching from Y7. Diary: "So the teapot came round the table to me after all."
+- **Y4:** bought T25, T27, R26 (paid 40, crown 20). Bowl minimum 15; sold it to Rich at 21. Lost the Deed to Reina (14 vs 15). Holds Customs House, Brush; 36.5 grain; three squares from Y5. Diary: "The gentlemen hand the crown round among themselves like a teapot."
+- **Y5:** bought S29, U29 (paid 10, crown 30): five squares. Bowl minimum 10. Said his targets out loud (Deed, Jar, Vase); won the **Deed at 10** (S23) and the **Vase at 10** (R24); lost the Jar to Graham (13 vs 14). Holds CH, BB, LD, VA; **needs only a Jar** (Silke has 3). 25 grain.
+- **Y6:** paid Reina the 10 asked; bought T22 (10, crown 10). Bid only on the Jar (to 53): won it at 26 over Rich's keep-from. **Replaced Rich as Official after lot 5** ("he was the one who stood openly against me"); as Official needed only a Bowl, bought it at 22 (H15), and **took the throne from Clark after lot 6** ("It's a Bowl that's done it all the same"). **Lost it to Graham after lot 7**, as he'd said he'd understand. Now the Scholar, 60 + 5 = 65, nothing held; reads the I Ching from Y7. Diary: "So the teapot came round the table to me after all."
 
 ## Paddy's diary so far, in his own words
 

@@ -1,13 +1,11 @@
 move:
   2:CH: pass
   3:LD: pass
-  5:DJ: ceiling 200
-  6:WB: minimum 12
-  7:VA: pass
-say: Gentlemen, ladies, I'm a simple man with a simple want: one little Jar to sit on my rice fields next to its four brothers. I'll pass on everything else and wish you all good luck with the Deeds and Vases. Silke, I know you'd like that Jar too, and you have the deeper purse, so if you want it you'll have to pay for my sentiment the way Clark once did.
-aside: Two hundred is every grain I can spend and still keep the twenty I need to climb, so if Silke takes the Jar it costs her more than half of what she has, and Reina has two more Jars on her shelf for next year. The Bowl goes up at twelve, low enough that someone takes it and I pocket the quarter, high enough that nobody gets it for nothing.
+  4:BB: pass
+  5:DJ: ceiling 97
+  6:WB: minimum 20
+  7:VA: pass; keep from Noah up to 43
+say: Reina, I'll say it before the hammer, loud enough for the back row: thank you. Whatever your Jar goes for, I'll have paid it gladly, and you'll have a friend in whatever chair I end up in. My Bowls open at twenty this year, and they're well worth it.
+aside: Ninety-seven is the number I'd be sorry to lose at; it isn't one anyone's going to guess by adding a grain to thirty-four, and it still leaves me my twenty and a purse to keep the Vase from Noah. This time I stop the man behind me before I sit down.
 whisper: none
-if I drop out: "Well, there it goes, and at a price that'll pinch. Congratulations, truly."
-
----
-Ruling: legal.
+if I drop out: "Then it's yours, and well bought. I'll remember the price."

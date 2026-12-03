@@ -2,7 +2,9 @@
 
 An agent-played game of Dynasty for seven players, the one table with no Warlord. Each seat was a `dynasty-player` agent in character, every cast member in the province their name puns on. Seven chapter Storytellers refereed through the engine. A Director chose the deck, wrote the actor's notes and the handoffs, and checked each year. Four games ran in this checkout overnight, so the page wasn't rebuilt during play.
 
-**It ended in Year 13 in survival:** every one of the 1,030 owed in public works was built. Rich, who drew the Gentry, ends on the throne: he built the Marble Pagoda, the last work, in the works step. That came before the auction where Graham and Reina were each one Jar short of a set.
+**Years 7–13 were replayed with 2 × 2 harvest squares** (2026-12-02; the last section, "The replay of Years 7–13"). The game on the page is the replay: **it ended in Year 12 in survival**, every work built, with Paddy, who drew the Rice Peasant, on the throne. He paid off the table's debts from the reserve and laid the Marble Pagoda in the works step, before the auction where Rich and Reina were each one Jar short. The sections from "The story in brief" to "Engine and tool gaps" describe the first take, whose Years 7–13 are now in `outtakes/years7-13-one-square-land/`.
+
+**The first take ended in Year 13 in survival:** every one of the 1,030 owed in public works was built. Rich, who drew the Gentry, ends on the throne: he built the Marble Pagoda, the last work, in the works step. That came before the auction where Graham and Reina were each one Jar short of a set.
 
 **The target arc happened, three times over.** The arc was a peasant who climbs twice, to the throne, through grain politics alone. Graham went from Wheat to Scholar to Emperor (Years 5–6). Paddy went from Rice to Official to Emperor in one auction (Year 6). Silke went from Silk to Gentry to Emperor (Years 7 and 9). **The throne changed hands nine times, and all seven players sat on it.**
 
@@ -112,3 +114,37 @@ All of it is logged in `seed.md`, chapter by chapter.
 - **`swap()`'s draw** is capped at `max(0, pile)` (above).
 - **Bash on Windows:** heredocs or command lines with non-ASCII text (en dashes, middle dots) or backticks fail with exit 127. Every Storyteller wrote files with the Write tool and ran small Python scripts.
 - **Still not applied by the engine** (scripted as `act()`s): minimum bids and the unsold-lot rule; the one-project rule and prerequisites; the Utility card; the Wall breach; disasters for the Good and Evil and breach cards.
+
+## The replay of Years 7–13 (2 × 2 harvest squares)
+
+**Why.** On 2026-11-18 Manish found that a harvest square in the box covers 2 × 2 squares of the map. This table had bought 199 one-square squares, the most of any game and far more than the board holds, and its ×6 years rested on that land. The 34 squares bought by Year 6 re-placed cleanly (`tools/replace_land.py --until 7`, play unchanged; 27 of them moved), so the game was cut at Year 7, a chapter boundary, and Years 7 on were replayed from the end of Year 6 with fresh agents, the same deck and the same cast. The first take is in `outtakes/years7-13-one-square-land/`.
+
+**What happened.** The arc held. The throne changed hands three more times, each a climb at the auction table: Silke (Silk → Gentry in Year 7, → Emperor in Year 8), Noah (Wheat → Scholar in Year 8, → Emperor in Year 9) and Paddy (Wheat → Gentry → Emperor in one auction, Year 10), so again all seven players sat on the throne, nine changes in all. Reina's Jar, priced at 150 in Year 9, went unsold and opened at 2 in Year 10: the unsold-lot rule's test, though the Jar still sold at 118 under real bids. **Survival came a year earlier, in Year 12**, with no revolt ever called. Verdicts: Paddy, Noah, Silke and Graham won; Clark held; Rich and Reina lost, each one Jar short of a set.
+
+**What scarce land changed:**
+
+| | First take | Replay |
+|---|---|---|
+| Land bought from Year 7 | 165 one-square squares | 41 harvest squares (33 of them Province 7's) |
+| Land held at the end, by province (1 / 2 / 3 / 5 / 6 / 7) | 18 / 20 / 8 / 76 / 31 / 46 squares | 15 / 0 / 3 / 10 / 6 / 41 harvest squares |
+| Tax, Year 7 on | 40, 40, 30, 20, 20, 30, 20% | 30, 30, 20, 20, 20, 20% |
+| Crown's reserve, end of Year 8 / 10 | 0.5 / 130 | 540.5 / 647 |
+| Harvest Pile at the end | −4,836.5 | +827.5 |
+| Grain at the end, richest / poorest | Rich 1,985 / Silke −150.5 (in debt) | Reina 1,125.5 / Silke 5 |
+| The game ended | Year 13 | Year 12 |
+
+- **The land ran out in Year 7.** Graham's crown bought the last two squares in the sea and five on the strip, so the Wall above Province 2, built in Year 8, opened nothing: Province 2 never owned a square. Provinces 4 and 6 had nothing to buy from the restart, since Province 1's squares already covered Province 4's only coast. After Year 7 only Province 7 could buy, on Province 8's land, and its seat went from 8 squares to 41.
+- **The crown grew rich instead of the provinces.** In the first take each Emperor emptied the reserve subsidising land (Graham to 0.5 in Years 7 and 8). With nothing left to subsidise but Province 7's squares, the crown paid all 20 on those and still built: the Province 3 Reservoir in Year 9, all six canal sections at once in Year 10, the Irrigation in Year 11, the Pagoda in Year 12. The tax was *lower* than in the first take, not higher. Province 1's 15 squares, bought before the land ran out, carried the crown.
+- **Debt came to the seats with no land, every year from ×6.** Clark (Official, Province 2) and Silke (Scholar, Province 4) went 60–140 into debt at each harvest of Years 10–12 and sat out every auction. Each year's Emperor declared salaries big enough to clear it (95 and 70, 140 and 125, 125 and 115), and in Year 12 Paddy paid them early, as grants, so the game didn't end with anyone in debt. Debt is a cause for revolt, but nobody called one: the indebted were the Official and the Scholar, who were paid out of it, not the peasants.
+- **The Harvest Pile stayed above zero.** Less land meant far smaller harvests at ×6, and the Pile ended at +827.5 where the first take ended at −4,836.5.
+- **Fortunes flattened.** Seven players ended between 5 and 1,125.5 grain, where the first take ran from −150.5 to 1,985. The richest was Reina, who inherited Province 7's 41 squares when she climbed into the Wheat seat in Year 11.
+
+**The steering it took** (all in `seed.md`): actor's notes rewritten each year for whoever had changed seats (the replay's Emperors were told, in stance only, that the land was gone and that a crown letting anyone sink into debt invites a revolt); one public works tip to each new Emperor (Graham, Silke, Noah, Paddy), the same arithmetic tip the first take gave; no actor's brief, no mid-chapter notes, no rewind. Nothing leaked: no say, aside, whisper or diary mentioned a director, a brief or an earlier take.
+
+**Not steering, but…** In Year 12 the Storyteller wrote Paddy's works menu by hand (`log/year12/menu-267.md`). It stated two legal options correctly: the crown may pay grants from its reserve before the works, and the Pagoda may wait a year. Clark had just pointed out in public that the declared salaries would never be paid if the game ended first. Paddy then paid the three debts as grants and built the Pagoda. Without the menu's line he might have ended the game with Clark and Silke in debt, as Rich did with Silke in the first take.
+
+**Found in the replay:**
+- **The restore set `seen.json` one too high** (202 for a talk log ending at index 201), the same slip as the Dark Ages replay: `seen` is the last index already seen. It dropped Paddy's Year 7 card reading (talk 202) from every other player's next prompt. The harvest event filed right after it told them the card's effect, so play was unaffected.
+- **Stale board cards in mid-auction prompts** (Year 11): a follow-up prompt built before the lot or the swap is scripted shows the old holdings and grain. The Storyteller corrected one card by hand (252) and sent one prompt without its card (255). Worth a fix in `briefs.py`.
+- **Two errors in the Director's handoffs**, both caught by the Storytellers against the engine and the card: three players' grain swapped in the Year 10 handoff, and Year 10's card called an average harvest (it's a good one).
+- **Six Storytellers** played six years: at seven seats a Storyteller's context fits about one year and its diaries, so each year became its own chapter (Chapters 4–9). 138 player prompts against the first take's 164 for Years 7–13.

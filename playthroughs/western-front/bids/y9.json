@@ -2,36 +2,42 @@
  "step": 1,
  "lots": [
   {"lot": "2:CH", "min": 3},
-  {"lot": "3:LD", "min": 21},
-  {"lot": "5:DJ", "min": 2},
-  {"lot": "6:WB", "min": 12},
+  {"lot": "3:LD", "min": 10},
+  {"lot": "4:BB", "min": 2},
+  {"lot": "5:DJ", "min": 150},
+  {"lot": "6:WB", "min": 20},
   {"lot": "7:VA", "min": 10}
  ],
  "bids": {
   "Clark": {
    "3:LD": {"ceiling": 8},
-   "5:DJ": {"ceiling": 6},
-   "6:WB": {"ceiling": 8},
-   "7:VA": {"ceiling": 7}
+   "4:BB": {"ceiling": 8}
   },
-  "Silke": {
-   "5:DJ": {"ceiling": 301, "keep": {"Rich": 301}}
-  },
-  "Paddy": {
-   "2:CH": {"ceiling": 2}
-  },
-  "Reina": {
-   "2:CH": {"ceiling": 20},
-   "3:LD": {"ceiling": 20},
-   "6:WB": {"ceiling": 2, "keep": {"Noah": 150}},
-   "7:VA": {"ceiling": 20}
-  },
-  "Rich": {
-   "5:DJ": {"ceiling": 200}
+  "Graham": {
+   "2:CH": {"ceiling": 12},
+   "4:BB": {"ceiling": 12},
+   "6:WB": {"ceiling": 12},
+   "7:VA": {"ceiling": 10}
   },
   "Noah": {
-   "6:WB": {"ceiling": 329}
+   "7:VA": {"ceiling": 120}
+  },
+  "Reina": {
+   "2:CH": {"ceiling": 30},
+   "3:LD": {"ceiling": 30},
+   "6:WB": {"ceiling": 30},
+   "7:VA": {"ceiling": 30}
+  },
+  "Rich": {
+   "5:DJ": {"ceiling": 97},
+   "7:VA": {"ceiling": 0, "keep": {"Noah": 43}}
+  },
+  "Paddy": {
+   "2:CH": {"ceiling": 30},
+   "3:LD": {"ceiling": 30},
+   "4:BB": {"ceiling": 32},
+   "5:DJ": {"ceiling": 28},
+   "6:WB": {"ceiling": 30}
   }
- },
- "note": "Year 9, log 197-202. 5:DJ reopens at 2 (unsold in Year 8)."
+ }
 }

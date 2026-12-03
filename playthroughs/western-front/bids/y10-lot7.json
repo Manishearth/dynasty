@@ -1,3 +1,14 @@
-{"step":1,"lots":[{"lot":"7:VA","min":10}],
-"bids":{"Clark":{"7:VA":{"ceiling":12}},"Reina":{"7:VA":{"ceiling":15}},"Graham":{"7:VA":{"ceiling":20}}},
-"note":"Year 10, lot 7 after Rich replaced Graham (238, 239)."}
+{
+ "step": 1,
+ "lots": [
+  {"lot": "7:VA", "min": 10}
+ ],
+ "bids": {
+  "Reina": {
+   "7:VA": {"ceiling": 100}
+  },
+  "Paddy": {
+   "7:VA": {"ceiling": 245}
+  }
+ }
+}

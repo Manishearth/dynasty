@@ -1,14 +1,14 @@
 move:
   2:CH: ceiling 14
-  3:LD: ceiling 12
-  4:BB: minimum 5
-  5:DJ: pass
+  3:LD: ceiling 14
+  4:BB: minimum 8
+  5:DJ: ceiling 10
   6:WB: pass
-  7:VA: ceiling 8
-say: I'm starting from an empty shelf again, so I'll do it the way that worked last time: two pieces, chosen early, and I'll not chase a cart down the road. The Brush starts at five. It's a good Brush, and you've all seen what it led to the last time I sold one.
-aside: Seventy-seven grain and no fields means I can't afford a war. I'm after the Customs House and the Deed while there's stock, I'll have a cheap go at the Vase, and I'm keeping a good forty back so I don't go hungry.
+  7:VA: pass
+say: I'll say plainly what I'm after, same as I did in Year 5: a Customs House and a Deed, and maybe a Jar if it goes cheap. I've no field to my name now, so I'm bidding out of a Scholar's salary and I'll not go mad. My Brush starts at eight. There are only two left, so anyone who still wants one shouldn't wait.
+aside: I've no land and nowhere I'm allowed to buy any, so every grain I spend tonight has to last me. I'm starting a new set from the bottom with the two pieces fewest people are chasing, and I'm leaving the Bowl and Vase fight to Silke, who's sitting on two hundred and thirty.
 whisper: none
-if I drop out: Fair enough, it's yours. I said I'd not chase it.
+if I drop out: Fair enough, that one's yours. I'll not empty my purse to stop you.
 
 ---
-Ruling: legal. Limits filed in bids/y7.json.
+Ruling: legal limits.

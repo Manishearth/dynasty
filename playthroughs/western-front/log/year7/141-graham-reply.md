@@ -1,7 +1,7 @@
-move: land D22, D23; I pay 40, asking the crown for 0
-say: "Two squares for Province 1, paid in full, and the crown isn't asking itself for a discount. Clark, write it down in pencil, by all means. The links above your province are in the book too, and when the stone goes up there we'll talk about who pays for it, at your table and not just mine."
-aside: "Forty grain now gets me forty more every harvest from next year, and that's simple arithmetic. Clark wants his Wall. I'll let him want it for one more year, because a collector who's waiting on a promise from the crown doesn't go looking for a Vase."
+move: land A29, C29, C21, C23, D15, D17, D19; I pay 140, asking the crown for 0
+say: "Seven squares, a hundred and forty, and none of it billed to anyone at this table. Clark, your roof is next on my list, and the Province 2 links get talked about when we talk about what you'll put toward them. Silke, C29 sits on my side of the line. You have plenty of coast to plant."
+aside: "I picked seven squares that don't overlap, and that's a hundred and forty more grain a year for the province that holds the throne, so the reserve pays for itself from now on. Taking C29 before Silke gets it is a small thing, but she's the one with three pieces and the deepest pocket, so she gets nothing for free from me."
 whisper: none
 
 ---
-Ruling: legal. buy_land(1, D22, D23), crown 40.
+Ruling: legal; seven non-overlapping squares for Province 1, 140 from the crown. Silke also asked for C29 in the same step; it goes to the earlier seat, Province 1 (first time this came up; logged in the rulings).

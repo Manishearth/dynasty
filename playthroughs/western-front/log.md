@@ -84,129 +84,109 @@ Chapter 3 usage: start 5-hour 20%, weekly 21%, context 80k. End of Year 5: 5-hou
 
 Chapter 3 usage: start 5-hour 20%, weekly 21%, context 80k; end 5-hour 25%, weekly 22%, context 561k (past the 450k stop rule during Year 6, the chapter's last year, finished as the rule allows).
 
-Chapter 4 usage: start 5-hour 26%, weekly 22%, context 117k.
+**Chapter 4 (the replay, Years 7–8; closed at Year 7)**
 
-| 137 | Paddy | Y7 I Ching: Heaven Has Favourites (launch:iching) | log/year7/137-paddy-* | 7,819 |
-| 138 | Reina | Y7 harvest; rent asked Silke 20, Rich 5, Noah 10 (launch:rent) | log/year7/138-reina-* | 8,571 |
-| 139 | Graham | Y7 crown: 40%, four Wall links above Province 1 (160), salaries 10/5, crown pays 15 a square; Storyteller's tip filed first (launch:crown) | log/year7/139-graham-* | 9,481 |
-| 140 | Clark | Y7 collect 40% (launch:collect) | log/year7/140-clark-* | 8,644 |
-| 141 | Graham | Province 1 land: D22, D23 (land) | log/year7/141-graham-* | 10,732 |
-| 142 | Reina | Land F9, F10, F11, G11 (land) | log/year7/142-reina-* | 10,090 |
-| 143 | Silke | Rent 10; ten squares (launch, free) | log/year7/143-silke-*, menu-143.md | 9,179 |
-| 144 | Rich | Land T22, T23, U23, U24 (launch:land) | log/year7/144-rich-* | 9,388 |
-| 145 | Noah | Rent 10; six squares (launch, free) | log/year7/145-noah-*, menu-145.md | 9,455 |
-| 146–151 | Clark, Reina, Paddy, Silke, Rich, Noah | Y7 auctions, batched (--short); no CLOSE | log/year7/146…151-*, bids/y7.json | 12,000 · 13,097 · 11,242 · 12,187 · 12,164 · 12,018 |
-| 152–153 | Noah, Rich | Placements (CH, LD, DJ; BB) | log/year7/152…153-* | 13,636 · 13,648 |
-| 154 | Silke | Places the Bowl and Vase; replaces Reina as Gentry (free) | log/year7/154-silke-*, menu-154.md | 15,441 |
-| 155 | Silke | As Gentry: pieces to K10–K13 (free; the automatic land line removed) | log/year7/155-silke-*, menu-155.md | 16,944 |
-| 156 | Graham | Salaries 10/5 as declared, asks the table for a 12 loan (free) | log/year7/156-graham-*, menu-156.md | 14,496 |
-| 157 | Clark | Lends the crown 12 on his own terms (free) | log/year7/157-clark-*, menu-loan.md | 15,001 |
+| 137 | Paddy | Y7 I Ching: Heaven Has Favourites (launch:kind) | log/year7/137-paddy-* | 8,195 |
+| 138 | Reina | Y7 harvest and rent: asks Silke 20, Rich 5, Noah 10 (launch:kind) | log/year7/138-reina-* | 8,738 |
+| 139 | Graham | Y7 crown, with the Storyteller's tip: tax 30%, the Wall above Province 1 (4 links, 160), salaries 10/5, crown pays 15 of 20 on land; asks A29, B29, C29 (overlap) | log/year7/139-graham-* | 9,869 |
+| 140 | Clark | Y7 collect: 153 at 30% (launch:collect) | log/year7/140-clark-* | 8,977 |
+| 141 | Graham | Y7 land, asked again with the menu: seven squares (140); C29 to Province 1 as the earlier seat | log/year7/141-graham-* | 11,757 |
+| 142 | Reina | Y7 land: E13 (5, crown 15) | log/year7/142-reina-* | 10,456 |
+| 143 | Silke | Y7 land: asks C29, lost to Province 1; buys none (launch:land) | log/year7/143-silke-* | 9,214 |
+| 144 | Noah | Y7 land: M15, N11, P9, R9 (20, crown 60) (launch:land) | log/year7/144-noah-* | 9,619 |
+| 145–150 | Rich, Reina, Clark, Paddy, Silke, Noah | Y7 auctions, batched (Rich launch:auctions); no CLOSE | log/year7/145…150-*, bids/y7.json | 11,203 · 13,733 · 11,960 · 11,960 · 12,168 · 12,587 |
+| 151 | Noah | Places CH, LD, DJ (P15, Q16, R15) (free) | log/year7/151-noah-* | 14,252 |
+| 152 | Rich | Places the Brush (R22) (free) | log/year7/152-rich-* | 12,805 |
+| 153 | Silke | Places the Bowl and Vase (O24, O20) (free) | log/year7/153-silke-*, menu-153.md | 14,947 |
+| 154 | Silke | Replaces Reina as Gentry after the last lot: K12–K15 (free) | log/year7/154-silke-*, menu-154.md | 15,955 |
+| 155–161 | Paddy, Reina, Graham, Clark, Silke, Noah, Rich | Diaries, Year 7 | log/year7/155…161-*, diaries/ | 14,420 · 16,343 · 15,180 · 14,514 · 17,088 · 15,699 · 14,299 |
 
-End of Year 7: 5-hour 28%, weekly 23%, context 337k.
-| 158 | Paddy | Y8 I Ching: Population Grows by Half (x3) | log/year8/158-paddy-* | 14,354 |
-| 159 | Silke | Y8 harvest as Gentry; rent asked Reina 40, Rich 20, Noah 30 | log/year8/159-silke-* | 18,640 |
-| 160 | Graham | Y8 crown: 40%, Clark's 14 repaid, four Wall links above Province 2 (160), salaries 10/5, crown pays 10 a square | log/year8/160-graham-* | 17,065 |
-| 161 | Clark | Y8 collect 40%, 14 off the top | log/year8/161-clark-* | 16,440 |
-| 162–167 | Graham, Clark, Silke, Reina, Rich, Noah | Y8 land, sent together (rent answers in 165–167); F12 to Clark over Silke | log/year8/162…167-*, menu-165…167.md | 18,270 · 17,758 · 20,111 · 17,436 · 16,794 · 16,811 |
-| 168–173 | Clark, Silke, Paddy, Reina, Rich, Noah | Y8 auctions, batched (--short); Jar unsold at 300; no CLOSE | log/year8/168…173-*, bids/y8.json | 20,644 · 23,381 · 17,986 · 20,969 · 20,134 · 19,899 |
-| 174–176 | Clark, Reina, Rich | Placements (BB; WB; CH, LD, VA) | log/year8/174…176-* | 22,328 · 22,564 · 21,767 |
-| 177 | Graham | Salaries 10/5 as declared, asks Noah for 3 (free) | log/year8/177-graham-*, menu-177.md | 21,801 |
-| 178 | Noah | Lends the crown 3, settles Reina's old debt (free) | log/year8/178-noah-*, menu-178.md | 22,612 |
-| 179–185 | Graham, Clark, Silke, Paddy, Reina, Rich, Noah | Diaries, Years 7–8 | log/year8/179…185-*, diaries/ | 22,800 · 23,828 · 25,821 · 20,465 · 24,001 · 23,265 · 23,451 |
+Chapter 4 usage: start weekly 7%, context 149k; end context about 375k of a 400k window, so the chapter closed at Year 7 and a parked Storyteller plays Year 8.
 
-Chapter 4 usage: start 5-hour 26%, weekly 22%, context 117k; end 5-hour 29%, weekly 23%, context 514k (past the 450k stop rule during Year 8, the chapter's last year, finished as the rule allows). Prompts from 146 on were sent as SendMessage text copied from the generated files; where a file's talk block matched another's, the text was assembled from the same lines.
+**Chapter 5 (the replay, Year 8): Three Chairs in One Evening**
 
-## Chapter 5 (Years 9–10)
+| 162 | Paddy | Y8 I Ching: Population Grows by Half, ×3, a good harvest (launch:kind) | log/year8/162-paddy-* | 8,768 |
+| 163 | Silke | Y8 harvest and rent: asks Reina 5, Rich 10, Noah 20 (launch:kind) | log/year8/163-silke-* | 9,286 |
+| 164 | Graham | Y8 crown: tax 30%, all four Wall links above Province 2 (160, crown alone), salaries 10/5, crown pays 15 of 20 on land (launch:kind) | log/year8/164-graham-* | 10,570 |
+| 165 | Clark | Y8 collect: 168 at 30% (launch:collect) | log/year8/165-clark-* | 9,649 |
+| 166 | Noah | Y8 land: M17, N7, P7, R7, P11 (25, crown 75); pays rent 20 (launch:land) | log/year8/166-noah-*, menu-166.md | 10,434 |
+| 167 | Rich | Y8 rent answer: pays 10 (launch, free) | log/year8/167-rich-* | 10,006 |
+| 168–173 | Clark, Silke, Paddy, Rich, Noah, Reina | Y8 auctions, batched (Reina launch:auctions) | log/year8/168…173-*, bids/y8.json | 13,410 · 13,227 · 12,741 · 13,366 · 13,724 · 12,666 |
+| 174 | Rich | Places CH, LD (R21, R23) (free) | log/year8/174-rich-* | 15,030 |
+| 175 | Reina | Places the Brush (O22) (free) | log/year8/175-reina-* | 14,315 |
+| 176 | Silke | Places the Jar (K16); replaces Graham as Emperor after lot 5 (free) | log/year8/176-silke-*, menu-176.md | 15,561 |
+| 177 | Graham | As Gentry: limits on lots 6–7 (free) | log/year8/177-graham-*, bids/y8-lots67.json | 15,323 |
+| 178 | Noah | Places the Bowl (R16); replaces Paddy as Scholar after lot 6 (free) | log/year8/178-noah-*, menu-178.md | 16,871 |
+| 179 | Noah | Places CH, LD, DJ, WB (K20, K21, L20, L21); Vase limit 30 (free) | log/year8/179-noah-*, menu-179.md, bids/y8-lot7.json | 18,588 |
+| 180 | Rich | Places the Vase (R24) (free) | log/year8/180-rich-* | 17,063 |
+| 181 | Silke | Salaries as Emperor: Official 15, Scholar 10 (free) | log/year8/181-silke-*, menu-181.md | 17,717 |
+| 182–188 | Paddy, Silke, Graham, Clark, Noah, Reina, Rich | Diaries, Year 8 | log/year8/182…188-*, diaries/ | 16,520 · 18,898 · 17,351 · 17,243 · 19,925 · 16,986 · 18,265 |
 
-Chapter 5 usage at start: 5-hour 29%, weekly 23%, context 128k.
+Chapter 5 usage: one year at seven seats; the Storyteller's context was compacted once during closing.
 
-| Log | Who | What | Files | Tokens |
-|---|---|---|---|---|
-| 186 | Paddy | Y9 I Ching: Bad Harvest (x3) (launch) | log/year9/186-paddy-* | 8,608 |
-| 187 | Silke | Y9 harvest; rent asked Reina 60, Rich 30, Noah 50; whispers Reina a Jar-for-rent offer (launch) | log/year9/187-silke-* | 9,341 |
-| 188 | Graham | Y9 crown: 30%, both Province 6 canal sections (80), salaries 10/5, crown pays 10 of 20 on land (launch) | log/year9/188-graham-* | 10,501 |
-| 189 | Clark | Y9 collect 30% (351) (launch) | log/year9/189-clark-* | 9,608 |
-| 190–195 | Graham, Clark, Silke, Reina, Rich, Noah | Y9 land, sent together (rent answers in 193–195; Reina, Rich, Noah launched); E13 to Clark over Silke | log/year9/190…195-*, menu-193…195.md | 12,254 · 11,383 · 11,263 · 10,923 · 10,272 · 9,783 |
-| 196 | Graham | Clark's 15-a-square ask: granted (free) | log/year9/196-graham-*, menu-196.md | 14,109 |
-| 197–202 | Clark, Silke, Paddy, Reina, Rich, Noah | Y9 auctions, batched (--short); Deed unsold at 21; no CLOSE | log/year9/197…202-*, bids/y9.json | 14,062 · 14,271 · 12,086 · 14,520 · 13,290 · 12,529 |
-| 203 | Silke | Places the Jar (K14); takes the throne from Graham after lot 5 (free) | log/year9/203-silke-*, menu-203.md | 16,540 |
-| 204 | Reina | Places the Customs House (O21) | log/year9/204-reina-* | 15,890 |
-| 205 | Graham | Now the Gentry: limits on lots 6–7 (free) | log/year9/205-graham-*, menu-205.md, bids/y9-lots67.json | 16,815 |
-| 206 | Noah | Places the Bowl (Q17); replaces Paddy as Scholar after lot 6 (free) | log/year9/206-noah-*, menu-206.md | 15,575 |
-| 207 | Noah | Squares in Province 4 (K20–K23); Vase limit 180 (free) | log/year9/207-noah-*, menu-207.md, bids/y9-lot7.json | 17,250 |
-| 208 | Noah | Places the Vase (L20); takes the throne from Silke after the last lot (free) | log/year9/208-noah-*, menu-208.md | 18,874 |
-| 209 | Noah | Salaries 10/10 (free; the completion notice showed two tool uses) | log/year9/209-noah-*, menu-209.md | 19,984 |
+**Chapter 6 (the replay, Year 9): The One Chair I Won't Take**
 
-End of Year 9: 5-hour 31%, weekly 24%, context 366k.
-| — | Silke | Y10 I Ching (210) and the Year 10 harvest were started, then rolled back on the Director's word (close at Year 9): game.py restored to the end of Year 9, the talk line removed, log/year10 moved out of the folder | — | 18,619 |
-| 211–217 | Noah, Clark, Graham, Silke, Reina, Rich, Paddy | Diaries, Year 9 | log/year9/211…217-*, diaries/ | 21,424 · 17,203 · 18,943 · 20,077 · 18,300 · 16,412 · 15,300 |
+| 189 | Noah | Y9 I Ching: a bad harvest (launch:kind) | log/year9/189-noah-* | 9,534 |
+| 190 | Graham | Y9 harvest and rent: asks every peasant 10 (launch:kind) | log/year9/190-graham-* | 10,118 |
+| 191 | Silke | Y9 crown: tax 20%, Province 3 Reservoir (80, crown alone), salaries 20/10, crown pays all 20 on land; Storyteller's tip given before it (launch:kind) | log/year9/191-silke-* | 11,265 |
+| 192 | Silke | Places the Reservoir (H9:I11) (free) | log/year9/192-silke-*, menu-192.md | 12,360 |
+| 193 | Clark | Y9 collect: 94 at 20% (launch:collect) | log/year9/193-clark-* | 10,659 |
+| 194 | Paddy | Y9 land: L5, L7, N5, P5, R5, T5, N9 (crown 140); pays rent 10 (launch:land) | log/year9/194-paddy-* | 11,097 |
+| 195 | Reina | Y9 rent answer: pays 10 (launch, free) | log/year9/195-reina-*, menu-rent.md | 11,153 |
+| 196 | Rich | Y9 rent answer: pays 10 (launch, free) | log/year9/196-rich-*, menu-rent.md | 10,963 |
+| 197–202 | Clark, Graham, Noah, Reina, Rich, Paddy | Y9 auctions, batched (no launches) | log/year9/197…202-*, bids/y9.json | 14,117 · 14,233 · 13,985 · 15,996 · 14,370 · 14,595 |
+| 203 | Reina | Live raise on CH, LD, WB: 36 each (free) | log/year9/203-reina-*, menu-raise.md, bids/y9-raise.json | 18,085 |
+| 204 | Paddy | Live raise: stands at 30 on all three (free) | log/year9/204-paddy-*, menu-raise.md | 16,763 |
+| 205 | Reina | Places CH, LD, WB (O21, O23, O24) (free) | log/year9/205-reina-* | 19,095 |
+| 206 | Paddy | Places the Brush (P15) (free) | log/year9/206-paddy-* | 17,559 |
+| 207 | Noah | Places the Vase (K22); replaces Silke as Emperor after the last lot (free) | log/year9/207-noah-*, menu-207.md | 17,389 |
+| 208 | Noah | Salaries as Emperor: Official 20, Scholar 20 (free) | log/year9/208-noah-*, menu-208.md | 18,572 |
+| 209–215 | Noah, Clark, Graham, Silke, Reina, Rich, Paddy | Diaries, Year 9 | log/year9/209…215-*, diaries/ | 19,282 · 16,854 · 16,970 · 16,041 · 20,445 · 17,181 · 18,904 |
 
-Chapter 5 usage: start 5-hour 29%, weekly 23%, context 128k; end 5-hour 31%, weekly 24%, context 426k. Closed at the end of Year 9 on the Director's instruction; Year 10 goes to the next Storyteller.
+Chapter 6 usage: one year at seven seats, all launched fresh; the Storyteller's context was compacted once during closing.
 
-Chapter 6 usage at the start: 5-hour 31%, weekly 24%, context 139k.
+**Chapter 7 (the replay, Year 10): The Teapot Comes Round Twice**
 
-| 218 | Silke | Y10 I Ching: Population Doubles (x6, good) (launch); harvest: the Pile pays 1,180 from 1,100 and goes to -80 (provisional reading); Silke 70 in debt | log/year10/218-silke-* | 9,464 |
-| 219 | Graham | Y10 rent asked Reina 40, Rich 20, Paddy 20 (launch) | log/year10/219-graham-* | 10,048 |
-| 220 | Noah | Y10 crown (tip filed before it): 20%, all four canal sections in 4 and 5 (160, crown alone), salaries 10/80, crown pays the whole 20 on land (launch) | log/year10/220-noah-* | 11,696 |
-| 221 | Clark | Y10 collect 20% (240) (launch) | log/year10/221-clark-* | 10,611 |
-| 222 | Clark | Land D15–D17, E17 (crown 80) | log/year10/222-clark-* | 12,210 |
-| 223–225 | Reina, Rich, Paddy | Y10 rent and land, in seat order (launched; 224–225 regenerated after 223's purchase): Reina 19 squares paying half, Rich 9 (crown all), Paddy 8 paying half; rents paid in full | log/year10/223…225-*, menu-223…225.md | 11,996 · 11,773 · 11,425 |
-| 226–231 | Clark, Graham, Silke, Reina, Rich, Paddy | Y10 auctions, batched (--short; --floor 3:LD); Silke in debt, minimum only; no CLOSE | log/year10/226…231-*, bids/y10.json | 15,209 · 14,069 · 13,752 · 15,551 · 14,554 · 13,900 |
-| 232 | Paddy | Places the Customs House (Q15) | log/year10/232-paddy-* | 15,275 |
-| 233 | Reina | Places the Deed and Brush (O22, O23) | log/year10/233-reina-* | 17,024 |
-| 234 | Rich | Places the Jar (R20); replaces Reina as the Silk Peasant after lot 5 (free) | log/year10/234-rich-*, menu-234.md | 17,697 |
-| 235 | Rich | Squares in Province 5 (O20–O23); Bowl limit 200 (free) | log/year10/235-rich-*, menu-235.md | 19,153 |
-| 236 | Reina | Now the Rice Peasant: Vase limit 15 (free) | log/year10/236-reina-*, menu-236.md, bids/y10-lots67.json | 18,915 |
-| 237 | Rich | Places the Bowl (O24); replaces Graham as the Gentry after lot 6 (free) | log/year10/237-rich-*, menu-237.md | 21,964 |
-| 238 | Rich | Squares in Province 3 (K12–K15) (free) | log/year10/238-rich-*, menu-238.md | 23,091 |
-| 239 | Graham | Now the Silk Peasant: Vase limit 20 (free) | log/year10/239-graham-*, menu-239.md, bids/y10-lot7.json | 17,448 |
-| 240 | Graham | Places the Vase (O22); salaries 10/80 as declared (the completion notice showed two tool uses) | log/year10/240-graham-* | 17,977 |
+| 216 | Silke | Y10 I Ching: Population Doubles, a good harvest, x3 to x6 (launch:kind) | log/year10/216-silke-* | 10,155 |
+| 217 | Graham | Y10 harvest and rent: asks Reina 15, Rich 10, Paddy 40 (launch:kind) | log/year10/217-graham-* | 10,695 |
+| 218 | Noah | Y10 crown: tax 20%, the Grand Canal in Provinces 4, 5 and 6 (240, crown alone), salaries 95/70, crown pays all 20 on land; Storyteller's tip given before it (launch:kind) | log/year10/218-noah-* | 12,022 |
+| 219 | Clark | Y10 collect: 84 at 20% (launch:collect) | log/year10/219-clark-* | 11,585 |
+| 220 | Paddy | Y10 land: J3, J5, J7, L3, N3, P3, R3, T3 (crown 160); pays rent 40 (launch:land) | log/year10/220-paddy-*, menu-220.md | 11,727 |
+| 221 | Reina | Y10 rent answer: pays 15 (launch, free) | log/year10/221-reina-*, menu-rent-reina.md | 11,722 |
+| 222 | Rich | Y10 rent answer: pays 10 (launch, free) | log/year10/222-rich-*, menu-rent-rich.md | 11,667 |
+| 223–228 | Clark, Graham, Silke, Reina, Rich, Paddy | Y10 auctions, batched (no launches); Clark and Silke in debt, pass every lot | log/year10/223…228-*, bids/y10.json | 14,391 · 14,565 · 14,238 · 14,732 · 14,470 · 14,633 |
+| 229 | Paddy | Places CH, LD, DJ, WB (Q13 to Q16); replaces Graham as Gentry after lot 6 (free) | log/year10/229-paddy-*, menu-229.md | 17,295 |
+| 230 | Graham | Places the Brush (K14) (free) | log/year10/230-graham-* | 15,994 |
+| 231 | Paddy | As Gentry, places CH, BB, DJ, WB (K10 to K16); Vase ceiling 245, wins lot 7 at 101 (free) | log/year10/231-paddy-*, menu-231.md, bids/y10-lot7.json | 19,281 |
+| 232 | Paddy | Places the Vase (K18); replaces Noah as Emperor after the last lot; pays Noah's salaries 95/70 (free) | log/year10/232-paddy-*, menu-232.md | 20,769 |
+| 233–239 | Paddy, Clark, Noah, Silke, Reina, Rich, Graham | Diaries, Year 10 | log/year10/233…239-*, diaries/ | 21,868 · 17,080 · 15,860 · 17,102 · 17,369 · 17,184 · 17,950 |
 
-End of Year 10: 5-hour 33%, weekly 24%, context 388k.
+Chapter 7 usage: one year at seven seats, all launched fresh; the Storyteller's context was compacted once during closing.
 
-| 241 | Silke | Y11 I Ching: The Wall Is Breached (good, x6); repairs 5 each from 1-3; disasters 4-7; harvest: Pile 1,082.5 to -937.5; Silke 113.5 in debt | log/year11/241-silke-* | 17,329 |
-| 242 | Rich | Y11 rent asked Graham 60, Reina 25, Paddy 25 | log/year11/242-rich-* | 25,533 |
-| 243 | Noah | Y11 crown: 20%, Province 3 Reservoir (80, crown alone), salaries 10/123.5, crown 15 of 20 on land | log/year11/243-noah-* | 19,128 |
-| 244 | Clark | Y11 collect 20% (404) (board card's land line left out as sent) | log/year11/244-clark-* | 19,814 |
-| 245 | Noah | Reservoir on L9:M11 (free) | log/year11/245-noah-*, menu-245.md | 20,286 |
-| 246–249 | Clark, Graham, Paddy, Reina | Y11 land (and rent answers); endgame note removed by hand (wrong: two projects need two years); Reina after Graham (T29) | log/year11/246…249-*, menu-247…249.md, notes.md | 21,069 · 20,945 · 19,421 · 23,025 |
-| 250–255 | Clark, Rich, Silke, Graham, Reina, Paddy | Y11 auctions, batched (--short); Silke in debt, minimum only; no CLOSE | log/year11/250…255-*, bids/y11.json | 24,164 · 29,742 · 21,661 · 24,930 · 25,613 · 22,522 |
-| 256 | Graham | Places CH, LD, BB (O21, O23, P22) | log/year11/256-graham-* | 26,622 |
-| 257 | Rich | Places the Jar (K16); asks to revise his Bowl limit and hold (free) | log/year11/257-rich-*, menu-257.md | 33,561 |
-| 258 | Rich | Ruling: sealed limits stand; takes the throne from Noah after lot 5 (free) | log/year11/258-rich-*, menu-258.md | 35,051 |
-| 259 | Noah | Now the Gentry: limits on lots 6-7 (free) | log/year11/259-noah-*, menu-259.md, bids/y11-lots67.json | 24,409 |
-| 260 | Graham | Places the Bowl (P23); complete Silk set, holds (free) | log/year11/260-graham-*, menu-260.md | 29,432 |
-| 261 | Reina | Places the Vase (S25) | log/year11/261-reina-* | 28,064 |
-| 262 | Rich | Salaries as Emperor: 10/113.5 (free) | log/year11/262-rich-*, menu-262.md | 36,929 |
-| 263–269 | Noah, Clark, Graham, Silke, Reina, Rich, Paddy | Diaries, Years 10–11 | log/year11/263…269-*, diaries/ | 25,859 · 27,176 · 30,784 · 24,663 · 29,086 · 37,908 · 25,473 |
+**Chapter 8 (the replay, Year 11): Standing on the Rung**
 
-Chapter 6 usage: start 5-hour 31%, weekly 24%, context 139k; end 5-hour 35%, weekly 25%, context 610k. Closed at the end of Year 11.
+| 240 | Silke | Y11 I Ching: The Wall Is Breached, a good harvest; repairs 5 each for Provinces 1-3, disasters for 4-7 (launch:iching) | log/year11/240-silke-* | 11,129 |
+| 241 | Noah | Y11 harvest and rent: asks Reina 5, Rich 5, Graham 30 (launch:rent) | log/year11/241-noah-* | 12,009 |
+| 242 | Paddy | Y11 crown: tax 20%, the Province 2 Irrigation System (30, crown alone), salaries 140/125, crown pays all 20 on land; Storyteller's tip given before it (launch:crown) | log/year11/242-paddy-* | 13,446 |
+| 243 | Paddy | Places the Irrigation (H13:H14) (free) | log/year11/243-paddy-*, menu-243.md | 14,466 |
+| 244 | Clark | Y11 collect: 120 at 20% (launch:collect) | log/year11/244-clark-* | 12,707 |
+| 245 | Graham | Y11 land: H1, H3, H5, J1, L1, N1, P1, R1, T1 (crown 180); pays rent 30 (launch, free) | log/year11/245-graham-*, menu-245.md | 13,309 |
+| 246-251 | Clark, Noah, Silke, Reina, Rich, Graham | Y11 auctions, batched (Reina and Rich launched here); Clark and Silke in debt, minimums only | log/year11/246…251-*, bids/y11.json | 15,897 · 16,316 · 15,753 · 15,178 · 15,518 · 16,650 |
+| 252 | Graham | Places CH, LD, BB, DJ, WB (P14, P15, Q14, Q15, P16); keeps the set (free) | log/year11/252-graham-*, menu-252.md | 20,084 |
+| 253 | Reina | Places the Vase (O25), won at 100 (place) | log/year11/253-reina-* | 17,062 |
+| 254 | Reina | Replaces Graham as the Wheat Peasant after the last lot (free) | log/year11/254-reina-*, menu-254.md | 19,919 |
+| 255 | Reina | Places CH, LD, BB, WB in Province 7 (P14, P15, Q14, Q15) (free) | log/year11/255-reina-*, menu-255.md | 20,729 |
+| 256-262 | Paddy, Clark, Noah, Silke, Reina, Rich, Graham | Diaries, Year 11 | log/year11/256…262-*, diaries/ | 17,930 · 18,611 · 18,928 · 18,431 · 21,622 · 18,291 · 21,605 |
 
-## Chapter 7 (Years 12–13)
+Chapter 8 usage: one year at seven seats, all launched fresh; the Storyteller's context was compacted once, during the auctions.
 
-Chapter 7 usage at the start: 5-hour 35%, weekly 25%, context 132k.
+**Chapter 9 (the replay, Year 12): The Grain Before the Stone**
 
-| Log | Who | What | Files | Tokens |
-|---|---|---|---|---|
-| 270 | Silke | I Ching: double1, capped at x6 (launch) | log/year12/270-silke-* | 10,115 |
-| 271 | Noah | Harvest paid; rent asked 50 each (launch) | log/year12/271-noah-* | 11,573 |
-| 272 | Rich | Crown: tax 30%, Irrigation alone, salaries 20/115, land 10 of 20 (launch) | log/year12/272-rich-* | 13,368 |
-| 273 | Clark | Collects 774 (launch) | log/year12/273-clark-* | 11,524 |
-| 274 | Rich | Places the Irrigation System, H13:I13 (free) | log/year12/274-rich-*, menu-274.md | 15,097 |
-| 275 | Clark | Land C19, D19, E19 | log/year12/275-clark-* | 12,876 |
-| 276 | Graham | Rent 50; land E26–E30, U30 (launch) | log/year12/276-graham-*, menu-graham.md | 11,832 |
-| 277 | Reina | Rent 50; land V30 (U30 to Graham by seat) (launch) | log/year12/277-reina-*, menu-reina.md | 12,467 |
-| 278 | Paddy | Rent 50; eleven squares (launch) | log/year12/278-paddy-*, menu-paddy.md | 11,694 |
-| 279 | Graham | Auctions: Jar minimum 800, passes | log/year12/279-graham-* | 14,668 |
-| 280–284 | Clark, Noah, Silke, Reina, Paddy | Auctions (batched) | log/year12/280…284-*, bids/y12.json | 15,670 · 15,490 · 14,257 · 15,798 · 14,741 |
-| 285–287 | Reina, Paddy, Clark | Place CH/LD/BB, WB, VA | log/year12/285…287-* | 17,207 · 16,013 · 16,936 |
-| 288 | Graham | Year's end: replaces Noah as Gentry (free) | log/year12/288-graham-*, menu-288.md | 20,163 |
-| 289 | Graham | Places CH, BB, WB, VA in Province 3 (free) | log/year12/289-graham-*, menu-289.md | 21,185 |
-| 290 | Silke | Y13 I Ching: Spring Floods | log/year13/290-silke-* | 17,077 |
-| 291 | Graham | Y13 harvest (Pile to -4,856.5; Silke 150.5 in debt); rent asked 100 each, minimum 5 paid | log/year13/291-graham-* | 23,467 |
-| 292 | Rich | Y13 crown: 20%, the Marble Pagoda alone, salaries 20/115, land 10 of 20 | log/year13/292-rich-* | 20,417 |
-| 293 | Clark | Collects 582 | log/year13/293-clark-* | 20,017 |
-| 294 | Rich | Places the Pagoda on G20: the last work; the game ends in survival (free) | log/year13/294-rich-*, menu-293.md | 21,546 |
-| 295–301 | Rich, Clark, Graham, Silke, Noah, Reina, Paddy | Diaries, Years 12–13 | log/year13/295…301-*, diaries/ | 22,794 · 21,261 · 25,449 · 19,235 · 19,658 · 20,485 · 19,442 |
+| 263 | Silke | Y12 I Ching: Population Doubles, ignored but for the good harvest; x6 stays (launch:iching) | log/year12/263-silke-* | 11,442 |
+| 264 | Noah | Y12 harvest and rent: Rich 5, Graham 10, Reina 15 (launch:rent) | log/year12/264-noah-* | 12,568 |
+| 265 | Paddy | Y12 crown: tax 20%, the Marble Pagoda (crown alone), salaries 125/115, crown pays all of any land (launch:crown) | log/year12/265-paddy-* | 13,196 |
+| 266 | Clark | Y12 collect: 156 at 20%; reads the salary rule back to Paddy (launch:collect) | log/year12/266-clark-* | 12,792 |
+| 267 | Paddy | Grants Clark 125, Silke 115, Noah 25; the Pagoda on I23; the game ends in survival (free) | log/year12/267-paddy-*, menu-267.md | 14,854 |
+| 268-274 | Paddy, Clark, Noah, Silke, Graham, Rich, Reina | Diaries, Year 12 (Graham, Rich and Reina launched here) | log/year12/268…274-*, diaries/ | 15,825 · 13,871 · 14,350 · 13,528 · 12,429 · 12,578 · 12,755 |
 
-Chapter 7 usage: start 5-hour 35%, weekly 25%, context 132k; end 5-hour 0% (the window reset during the chapter), weekly 25%, context 452k. The game ended in survival in Year 13's works step. Prompts were sent as SendMessage text copied from the generated files (launches by Agent); log/year12/notes.md lists the endgame and land lines cut.
+Chapter 9 usage: one year, ended in the works step; seven seats, all launched fresh (Graham, Rich and Reina only for their diaries). No compaction.

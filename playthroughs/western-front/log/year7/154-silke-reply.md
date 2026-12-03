@@ -1,7 +1,7 @@
-move: 6:WB O24; 7:VA O20; replace Reina
-say: Five pieces in a line down the coast, and every one of them cost me an odd number. Reina, I told this table back in the third year that your seat was the one I could take, and you charged me rent every year while I counted my way to it. The coast is yours now, all seventeen squares of it, so look after it, and I'll be asking you for rent.
-aside: I've traded the best harvest any peasant has for the Gentry's chair, the Harvest Pile and the rent from four peasants, and the first step is up. Noah is one Bowl from a chair, so he's the one I'm watching now.
+move: CH K12; BB K13; WB K14; VA K15
+say: "Four pieces in a row down the middle of Province 3, the same as they stood on the coast, so nobody has to count them twice. Reina, the Deed goes back in your stock, and it's yours to sell me again whenever you like. Bring your best price."
+aside: "I'm one Deed short in my new chair, and that's the one piece the woman I just unseated has three of. She'll name her price on it next year, and I'll have to watch her as closely as she used to watch me."
 whisper: none
 
 ---
-Ruling: legal. Lots 6 and 7 placed (O24, O20). Silke replaces Reina as the Gentry after the last lot: takes Reina's 57.5 (153 in all); the Land Deed, native to Province 3, returns to its stock; the Customs House, Brush, Bowl and Vase move to Province 3 (squares asked in 155). Reina draws 60 and plays the Silk Peasant. Corrections: Province 5 has 20 squares of new land, not 17 (public: note filed). Aside: three peasants pay the Gentry rent, not four (her next prompt's table text says so).
+Ruling: legal squares. The say and aside misstate the set: the Deed is Province 3's own type, so the Deeds in its stock are now Silke's to sell, and the Gentry needs no Deed. As Gentry, Silke needs a Dragon Jar (she never held one), and the Jars are now Reina's to sell as the Silk Peasant. Corrected by public note.

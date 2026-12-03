@@ -1,8 +1,7 @@
-move: CH K20, LD K21, DJ K22, WB K23; 7:VA: ceiling 180
-say: Well, there's a turn I didn't see coming. The Scholar collects the Vase, not the Brush, so the Brush goes home and I need the very piece I set at ten a minute ago, and Paddy gets the price now. Two hundred and a half in my purse, twenty kept back for the set, so you can all do the subtraction. I'm bidding on it, and Paddy, I hope it fetches you a good price.
-aside: Win the Vase and I'm sitting in Silke's chair before the year is out, so Reina's the one to watch, with three hundred and fifty-seven and a habit of outbidding me by one. All I've told the table is my purse, and I've kept my top to myself.
+move: VA K22; then: replace Silke
+say: Silke, I promised you last year I wouldn't take the throne that night, and I didn't. This is a new year, though, and I'm not going to pretend that promise covers it. You paid me ten every year and paid every grain on the land, so I'm sorry, and I'm saying it to your face. Here's the arithmetic, so the whole table can hold me to it. The crown has 604 and a half plus my 158, which makes 762 and a half. The works still owed come to 290, and that's the canals in 4, 5 and 6, the Province 2 Irrigation System and the Pagoda. The canals come first, all three together next year, and Reina, Province 5's canal is the first real payment on what I owe you, paid by the crown in full.
+aside: Rich gets his Jar for two next year, and if I sat on this set he could take the Scholar's stool and everything on it, so I take the throne now, while I still can. A crown with seven hundred and sixty-two grain can finish the works and finally pay Reina properly. I've said every number out loud, so they can hold me to every one.
 whisper: none
-if I drop out: Then it's yours, and I'll read next year's card as straight as I read the last one.
 
 ---
-Ruling: legal. Pieces to K20-K23 in Province 4. Vase limit 180; lot 7 re-resolved (bids/y9-lot7.json).
+Ruling: legal. Vase on K22; Noah's set (CH, LD, DJ, WB, VA, 158 grain) is complete after the last lot, and he replaces Silke as Emperor: every piece back to stock, the reserve (604.5) added to his 158, Silke draws 60 and becomes the Scholar. Sent with the board card's heading noting it predates the settled auctions (the engine hadn't scripted them yet). His sums are right. As the last Emperor of the year he sets the salaries (precedent Y4, Y6): asked next (208).

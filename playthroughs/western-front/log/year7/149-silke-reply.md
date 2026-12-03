@@ -2,13 +2,13 @@ move:
   2:CH: pass
   3:LD: pass
   4:BB: pass
-  5:DJ: minimum 15
-  6:WB: ceiling 69
-  7:VA: ceiling 63
-say: I'll save you all the guessing: I'm after the Bowl and the Vase and nothing else, and every grain I've got is for those two. Anyone who wants to make me pay for them can go ahead, three-quarters of it lands in the pile either way. The Jar starts at fifteen, because every set at this table needs one and mine doesn't.
-aside: The ceilings add up to a hundred and thirty-two, which leaves me twenty-one, one over the twenty I need to stand up and take a seat. Noah's the only one with the grain to fight me for the Bowl, and he's a long way from finishing a set, so the question is how much he wants to spend just to stop me.
+  5:DJ: minimum 23
+  6:WB: ceiling 97
+  7:VA: ceiling 111
+say: "Fine, Your Majesty, keep C29. You've counted every square you ever bought, so count that one too. As for the rest of you: every set at this table needs one of my Jars and mine doesn't need any of yours, so the Jar opens at twenty-three. I'm bidding on the Bowl and the Vase and nothing else. Anyone who wants them had better have counted their grain before they came to the table."
+aside: "Two hundred and thirty in hand. I hold back twenty for the set and put everything else on the Bowl and the Vase, odd numbers, more than Rich or Noah can follow. If both fall tonight, I'm going after Reina's chair."
 whisper: none
-if I drop out: Take it, then. The coast's still harvesting next year, and I'll have the grain to come back for it.
+if I drop out: "Take it, then. You've paid my price for it, and the Pile thanks you."
 
 ---
-Ruling: legal. Limits filed in bids/y7.json. (Her Jar's quarter would add to her grain before the Bowl.)
+Ruling: legal limits.

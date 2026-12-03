@@ -17,8 +17,8 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 - **Y2:** announced he wanted the Bowl and Vase ("you know where I sit"); bid 14; lost both to Reina at 15. Diary: a grudge against Reina ("the Bowl, the Vase, and that smile").
 - **Y3:** stayed silent on his targets, bid 36 on the Bowl and Vase, then 40 in the live raise; took the Bowl at 36 (J15), lost the Vase to Rich at 41. Holds Deed, Brush, Jar, Bowl; **needs only a Vase** (Graham has 2). 74 grain. Put Rich "in the other book, right under Reina".
 - **Y4:** asked in public for the first Wall link in Province 2 (058). Bid only on the Vase (60), "no secret left to keep". Won it at 23 (J16) and **took the throne from Rich after the last lot** (075): "the man who collected the crown's tax now keeps the crown." Salaries: Noah 10 ("in the good book"), Rich 5 ("the going rate for a man who was terribly sorry over forty-one grain of Vase"). Reserve 280; 850 owed. Diary: buy land for provinces that will pay tax on it; "keep both books open".
-- **Y5:** tax 30% (27, only the peasants had positive income). Two Wall links above Province 3 (crown 70, Reina 10, after her counter). Paid 15 of every 20 on new land for anyone (60 Silke, 30 Paddy, 45 Graham) and bought four squares for Province 1 (E23, F23, F24, F25). **Reserve from 297 to 12 in one step;** salaries cut to the minimum, Rich 5 and Graham 5 ("the chair's rate until you've earned the book's rate"); ends the year at **2**. "Every grain the crown spent this year went into your squares and Reina's Wall... I'll expect to hear about it."
-- **Y6:** tax 40% (192). Finished the Wall above Province 3 (crown 60, Reina 20); bought E24, E25; crown paid 10 a square for anyone. Declared salaries Official 10, Scholar 5. **Lost the throne to Paddy after lot 6** (a Bowl: "you said you'd be no enemy of mine over a Bowl"); now the Official on 60 + 10 salary = 70, nothing held. Passed on the Vase rather than defend Paddy's throne. Diary: "this chair goes to whoever is patient, not whoever is generous."
+- **Y5:** tax 30% (27, only the peasants had positive income). Two Wall links above Province 3 (crown 70, Reina 10, after her counter). Paid 15 of every 20 on new land for anyone (60 Silke, 30 Paddy, 45 Graham) and bought four squares for Province 1 (E23, E25, C25, F27). **Reserve from 297 to 12 in one step;** salaries cut to the minimum, Rich 5 and Graham 5 ("the chair's rate until you've earned the book's rate"); ends the year at **2**. "Every grain the crown spent this year went into your squares and Reina's Wall... I'll expect to hear about it."
+- **Y6:** tax 40% (192). Finished the Wall above Province 3 (crown 60, Reina 20); bought D27, B27; crown paid 10 a square for anyone. Declared salaries Official 10, Scholar 5. **Lost the throne to Paddy after lot 6** (a Bowl: "you said you'd be no enemy of mine over a Bowl"); now the Official on 60 + 10 salary = 70, nothing held. Passed on the Vase rather than defend Paddy's throne. Diary: "this chair goes to whoever is patient, not whoever is generous."
 - **Bit:** two books: "the book where I keep the generous things... another book too, for everything else." (003)
 
 ## Clark's diary so far, in his own words
@@ -43,11 +43,13 @@ Years Five and Six, and the good book closed both years on a page about my own f
 
 ## At the table since your last turn
 
-Paddy: "Heaven Has Favourites. Some fields shine, some fields sulk." Provinces 2, 4 and 5 have a good harvest: that's Clark, me and Silke. Provinces 1, 3, 6, 7 and 8 have a bad one: Graham, Reina, Rich and Noah, and I'm sorry, I only turn the card, I don't write it. The population stays at two hundred million, so it's times two. Read the x2 row of your income tables, everybody, and if your booklet's got a disaster waiting, play the next one."
+Year 7 harvest: Clark, Paddy and Silke have a good year; Graham, Reina, Rich and Noah a bad one. Reina pays it out.
 
-Reina: "Harvest's paid, every grain as the card reads it. Rent follows the fields this year. Silke, your coast shone, so I'm asking twenty, and you can tell me again why you'd rather pay five. Rich, your fields sulked and you've only just come back to that seat, so it's the lean rate. Noah, bad year for you too, and you paid me in full last time, so it's ten. That's the good column looking after its own."
+Reina: "The pile pays out as the engine says, every grain counted. Rent follows the rain and the record: Silke, the sun shone on you, so it's twenty. Rich, a bad year and a new field, so it's the lean five. Noah, the rain came late for you too, but you paid in full when I asked, so it's ten, and I haven't forgotten you're owed. And Silke, five got you a fair hearing last year. Let's see what twenty gets you."
 
-Graham: "Forty percent. The coast shone this year, so the coast pays the most, and every grain of it goes into stone above my own province, so nobody else pays for my Wall. Buy land if you want it. The crown pays three-quarters of every square, and I'll be counting how many of you take me up on it."
+(Storyteller's note: Storyteller's tip: 690 of the works are owed, in five projects: the Wall above Provinces 1 and 2, the canals in 4, 5 and 6, the Province 2 Irrigation System, the Province 3 Reservoir, and the Marble Pagoda, which must go up in a year when nothing else does. At one project a year, the game can end in survival in Year 11 at the earliest.)
+
+Graham: "Thirty percent, the same for every field at this table. That's a hundred and fifty-three into the reserve. The Wall goes up over the north-east this year, all four links at once, because a hundred and sixty spent in one year is a hundred and sixty we don't have to argue about for four. And for anyone buying land this year, the crown pays fifteen of every twenty. I counted every square I ever bought. You won't need to count as hard."
 
 ## The board now (after Year 7's steps so far)
 
@@ -59,7 +61,7 @@ Graham: "Forty percent. The coast shone this year, so the coast pays the most, a
 
 ## Your move: collecting the tax
 
-The Emperor has declared **40%**. Owed on this year's harvest income, rounded down to the half million: Clark 8, Reina 4, Paddy 8, Silke 88, Rich 36, Noah 60; 204 in all. You collect it and deliver it to the crown, and you make certain nobody cheats.
+The Emperor has declared **30%**. Owed on this year's harvest income, rounded down to the half million: Clark 6, Reina 3, Paddy 6, Silke 66, Rich 27, Noah 45; 153 in all. You collect it and deliver it to the crown, and you make certain nobody cheats.
 
 The Emperor owes you a salary of at least 5 at the end of the year.
 

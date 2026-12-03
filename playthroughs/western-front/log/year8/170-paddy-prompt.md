@@ -1,31 +1,37 @@
 ## Your board card (Year 8, from the engine)
 
-- **Grain** 64.5. **Hold:** nothing. **Still need:** Customs House, Land Deed Scroll, Dragon Jar, Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Graham (Emperor), Clark (Official), Silke (Gentry), Reina (Silk Peasant), Rich (Rice Peasant), Noah (Wheat Peasant).
+- **Grain** 67. **Hold:** nothing. **Still need:** Customs House, Land Deed Scroll, Dragon Jar, Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Graham (Emperor), Clark (Official), Silke (Gentry), Reina (Silk Peasant), Rich (Rice Peasant), Noah (Wheat Peasant).
 - **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: -45; to break even you'd need 3 squares more than you have. If the next population card comes (x6), you'd need 9 squares more than you have. Buy ahead: in debt you can't pay your share.
 
 ## At the table since your last turn
 
-Silke: "The pile's paid, every grain as the engine reads it, and every field in China shone this year. Reina, the coast brought you three hundred and eighty, so I'm asking forty, and you know better than anyone what that coast is worth. Rich, twenty; Noah, thirty. You can pay me five if you like, the way I paid it once, and I'll remember it the way Reina remembered mine."
+Silke: "A good harvest in every province, so the Pile pays out in full: Graham two-forty, Noah two-forty, Reina one-eighty, Rich a hundred, me forty, and Clark and Paddy each put twenty back in. Rent's due. Reina, five, the same five you always charged me. Rich, ten. Noah, twenty, because a man sitting on three hundred and fifty can spare it, and he's the one telling everyone he wants a chair. I promised five in a lean year. This isn't one."
 
-Graham: "Forty percent. Clark, your fourteen comes off the top before anything else, and then the four links over your head, all of them paid by the crown, so your strip opens. Everyone else gets half on new land this year, not three-quarters. I paid for most of the coast last year, and the coast can carry more of it now."
+Silke asks rent: Reina 5, Rich 10, Noah 20. Only 5 is owed once asked; Rich and Noah answer in the public works step.
 
-Clark: "Three hundred and seventy-six, every grain counted. Fourteen comes off the top, as His Majesty said in front of everybody, and three hundred and sixty-two goes to the crown. Reina, a hundred and fifty-two. The coast is generous, isn't it? I hear it was very generous to the last woman who had it. Graham, four links over my head, all paid by the crown. You said it out loud, so it's in ink now."
+Graham: "Thirty percent, same as last year. The fields were good, and I'm not punishing a good harvest. Clark, you get the whole Wall over your province, four links, and the crown pays every grain of it. A man with a strip of new land to buy doesn't have to keep a record of my words. Salaries ten and five, and fifteen of every twenty on your squares, the same as before."
 
-Clark collects 376 at 40%, takes the 14 owed on his loan off the top, and delivers 362 to the crown. Graham builds all four links of the Great Wall above Province 2 at the crown's cost of 160, so Province 2's strip opens for new land. 370 of the works are still owed.
+Clark: "A hundred and sixty-eight, counted twice and clean, and I'll thank Noah to remember the seventy-two is on his books, not mine. And Graham: four links, the crown pays every grain, said out loud with six witnesses. Nobody needs to keep a record of your words now. I'll keep it for them, and the day the fourth link goes up I'll tear the page out myself."
 
-Graham: "Four squares for Province 1, eighty grain, paid in full. Clark, it's in ink, the stone's up, and your strip is open. The rest of you, half shares, as I said. I'm not counting to ten for anybody this year."
+Clark collects 168 at 30% (Silke 12, Reina 54, Rich 30, Noah 72). Graham builds all four links of the Great Wall above Province 2, 160, paid by the crown alone. 370 of the works are still owed: the canals in Provinces 4, 5 and 6, the Province 2 Irrigation System, the Province 3 Reservoir and the Marble Pagoda.
 
-Clark: "All five, F12 to F16, the whole first ring. Half from me and half from the crown, Your Majesty, the rate you declared, and not a grain more than anybody else gets. I spent two years paying fifteen a square into other people's fields, so I'll take my turn at being the one who gets planted."
+(Storyteller's note: For the record: Province 2's strip is open now that its Wall stands, but it has no square left to buy: the strip under the Wall is covered by Province 1's squares (C21, C23, D15, D17, D19). This year only Province 7 has squares it can buy, on Province 8's land. Provinces 1 to 6 have none.)
 
-Silke: "Half it is, Your Majesty, and I'll take you at your word. Three squares on the desert edge, thirty from me, thirty from the crown, sixty into the pile. Reina planted F9 to F11 last year, and I'll finish the row she started."
+Rich: "Ten it is, Lady Weber, and gladly. A good harvest is a good harvest, and I'd be a poor sort of farmer to haggle with the hand that fills the Pile. I'll only remind the table that when I held your chair I charged five on the same six squares of shore, so I'm the one paying double for the same land, and I'm smiling about it."
 
-Reina: "Silke, ten. That's twice the lean rate, the sun shone, and it's exactly what you paid me last year, to the grain. I kept that book for three years and I can read it from this side too. Graham, eight squares at half, eighty from me and eighty from the crown. The coast gets wider, and it'll be paying your forty percent by spring."
+(Storyteller's note: For the record: Rich was the Gentry in Years 1 and 2, before new land opened in Year 4, so the rent he charged then was on no squares; Province 6's six squares were bought from Year 4 on.)
 
-Rich: "Silke, twenty it is, and with a smile. I told this table in the first year that rent rises with the land, and I said it from your chair, so I'd be a poor sort of man to forget it from this one. Your Majesty, half it is: six squares, ten a square from me, ten from the crown, a hundred and twenty into the pile, and every one of them paying tax at times three by next spring."
+Noah: "Five squares, M17, N7, P7, R7 and P11, at five each from me is twenty-five, and Graham's fifteen a square makes seventy-five from the crown. That's a hundred into the Pile and a hundred more wheat every year from next year. Silke, you'll get your twenty. You asked for it in a good year, and two hundred and forty is a good year. I'll say it plainly though: only five was owed, and I'm paying the rest because it's fair, not because I'm scared of you. And Clark, the seventy-two is on my books, counted and paid."
 
-Noah: "Silke, thirty, because every field shone and that's a fair rent for it. Graham, four squares at half, T18, T19, U18 and V18: forty from me, forty from the crown, eighty into the pile. I'll keep the rest for the auction, and everybody here knows which piece I'm after. Reina, you've changed chairs but my debt to you hasn't, and I haven't forgotten it."
+Noah buys five squares for Province 7 (M17, N7, P7, R7, P11), paying 25; the crown pays 75. Rent: Reina pays Silke 5, Rich 10, Noah 20: 35 in all. Grain now: Reina 181, Clark 78.5, Rich 180.5, Noah 233.5, Silke 301.5, Paddy 67, Graham 295.5.
 
-New land this year, the crown paying half: Graham four squares for Province 1 (C21, C22, D21, D24, crown alone); Clark F12 to F16, the first of Province 2's strip; Silke E11 and E12 (F12, asked for by both, went to Clark, the earlier seat); Reina eight squares of sea; Rich six; Noah four. Rents to Silke: Reina 10, Rich 20, Noah 30. The crown has paid 250 toward other provinces' squares and stands at 12.5, with 15 of salaries declared.
+## The board now (after Year 8's steps so far)
+
+- **Grain:** Reina 181, Clark 78.5, Rich 180.5, Noah 233.5, Silke 301.5, **you 67**, Graham 295.5. **Harvest Pile:** 1162.5.
+- **Realia on the board:** Noah's Bamboo Brush on Q15; Noah's Customs House on P15; Noah's Land Deed Scroll on Q16; Rich's Bamboo Brush on R22; Noah's Dragon Jar on R15; Silke's Customs House on K12; Silke's Bamboo Brush on K13; Silke's Wooden Bowl on K14; Silke's Vase on K15.
+- **Still beside the board (unsold):** Clark: 2 Customs House; Silke: 3 Land Deed Scroll; Paddy: 1 Bamboo Brush; Reina: 3 Dragon Jar; Rich: 3 Wooden Bowl; Noah: 3 Vase.
+- **Population** x3. **Public works still owed:** 370.
+- **You hold:** no realia. **Still needed:** Customs House, Land Deed Scroll, Dragon Jar, Wooden Bowl, Vase, and 20 grain.
 
 ## Your move: this year's auctions, all at once
 
@@ -38,7 +44,7 @@ There are 6 lots this year, sold in this order. Give your limits for every lot n
 5. **`6:WB` Rich's Wooden Bowl** (3 in stock). Still needed by: Clark, Paddy, Reina, Noah. Minimum 2 unless Rich sets it higher; a ceiling under the minimum counts as a pass.
 6. **`7:VA` Noah's Vase** (3 in stock). Still needed by: Clark, Paddy, Reina, Rich. Minimum 2 unless Noah sets it higher; a ceiling under the minimum counts as a pass.
 
-**You still need:** Customs House, Land Deed Scroll, Dragon Jar, Wooden Bowl, Vase. **Your grain:** 64.5. **Everyone's:** Reina 198, Clark 27.5, Rich 118.5, Noah 201, Silke 253, Paddy 64.5, Graham 12.5.
+**You still need:** Customs House, Land Deed Scroll, Dragon Jar, Wooden Bowl, Vase. **Your grain:** 67. **Everyone's:** Reina 181, Clark 78.5, Rich 180.5, Noah 233.5, Silke 301.5, Paddy 67, Graham 295.5.
 
 - **pass** on a lot, or a **ceiling**: the most you'll pay for it.
 - **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.

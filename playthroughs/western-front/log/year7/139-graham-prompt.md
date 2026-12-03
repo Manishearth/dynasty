@@ -12,11 +12,11 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 
 ## Where Graham stands (the game's record so far)
 
-- **Playing it** (the Director's note, from Chapter 4): The quiet peasant who climbed to the throne in two years: he says little, counts what each work costs, and knows the chair is kept by whoever can end the game sitting on it.
+- **Playing it** (the Director's note, from Chapter 4): The quiet peasant who climbed to the throne in two years: he says little, counts what each work costs, and knows the new fields are nearly all bought, so the dynasty will be carried by the tax and the stone, and the chair kept by whoever can end the game sitting on it.
 - Vase minimum 3, then 4. Won nothing in Y1–2.
 - **Y3:** accepted the Reservoir in the corner ("twenty a year is twenty a year"). Won the Land Deed at 15 (P15); lost the Jar to Rich (18 vs 19). Vase sold to Rich at 41. Holds Deed; needs Customs House, Brush, Jar, Bowl. 73.5 grain. Clark needs one of his two Vases left in stock. Province 7 gets +20 harvest from Y4.
-- **Y4:** refused Rich's 10 rent: "The Reservoir was His Majesty's grain, not yours" (055). Bought T15, T16 (paid 20, crown 20). Won the last Brush at 24 (P16); lost the Customs House and Jar to Reina. Vase minimum 20, sold to Clark at 23. Holds Deed, Brush; needs Customs House, Jar, Bowl. 58 grain; Province 7 has Reservoir +20 and two squares from Y5.
-- **Y5:** bought T14, T17, U15 (paid 15, crown 45). Bid only on his three pieces: **Customs House 16, Jar 14, Bowl 10**, all won. Vase sold to Paddy at 10; its quarter took him to 21.5. **Replaced Noah as the Scholar after the last lot** (the first peasant to climb): "Noah, you said sorry to us peasants two years ago. I wrote it down. Now the Scholar's chair is mine, and the wheat is yours." Pieces in Province 4: CH K21, LD L21, DJ K22, WB L22; the Brush went back to stock. **Needs only a Vase** (Noah now sells them). Clark paid him 5. 68.5 grain. Reads the I Ching from Y6.
+- **Y4:** refused Rich's 10 rent: "The Reservoir was His Majesty's grain, not yours" (055). Bought T14, T16 (paid 20, crown 20). Won the last Brush at 24 (P16); lost the Customs House and Jar to Reina. Vase minimum 20, sold to Clark at 23. Holds Deed, Brush; needs Customs House, Jar, Bowl. 58 grain; Province 7 has Reservoir +20 and two squares from Y5.
+- **Y5:** bought T12, T18, U10 (paid 15, crown 45). Bid only on his three pieces: **Customs House 16, Jar 14, Bowl 10**, all won. Vase sold to Paddy at 10; its quarter took him to 21.5. **Replaced Noah as the Scholar after the last lot** (the first peasant to climb): "Noah, you said sorry to us peasants two years ago. I wrote it down. Now the Scholar's chair is mine, and the wheat is yours." Pieces in Province 4: CH K21, LD L21, DJ K22, WB L22; the Brush went back to stock. **Needs only a Vase** (Noah now sells them). Clark paid him 5. 68.5 grain. Reads the I Ching from Y6.
 - **Y6:** read Fortune and Misfortune (disaster #1, 4). Bid only on the Vase (to 52), and offered Paddy the Jar in public: "a set that's finished doesn't have to come for the chair I'm sitting in." Won the Vase at 21 and **took the throne from Paddy after the last lot**: wheat to Scholar to Emperor in two years, "one rung at a time". Paid Clark's declared salaries (Clark 10, Paddy 5): "a declaration from the throne doesn't change because a new man is sitting in it." Reserve 249.5; 690 owed.
 
 ## Graham's diary so far, in his own words
@@ -41,9 +41,9 @@ Years 5 and 6. It was the bad harvest that did it. Everyone else came to the auc
 
 ## At the table since your last turn
 
-Paddy: "Heaven Has Favourites. Some fields shine, some fields sulk." Provinces 2, 4 and 5 have a good harvest: that's Clark, me and Silke. Provinces 1, 3, 6, 7 and 8 have a bad one: Graham, Reina, Rich and Noah, and I'm sorry, I only turn the card, I don't write it. The population stays at two hundred million, so it's times two. Read the x2 row of your income tables, everybody, and if your booklet's got a disaster waiting, play the next one."
+Year 7 harvest: Clark, Paddy and Silke have a good year; Graham, Reina, Rich and Noah a bad one. Reina pays it out.
 
-Reina: "Harvest's paid, every grain as the card reads it. Rent follows the fields this year. Silke, your coast shone, so I'm asking twenty, and you can tell me again why you'd rather pay five. Rich, your fields sulked and you've only just come back to that seat, so it's the lean rate. Noah, bad year for you too, and you paid me in full last time, so it's ten. That's the good column looking after its own."
+Reina: "The pile pays out as the engine says, every grain counted. Rent follows the rain and the record: Silke, the sun shone on you, so it's twenty. Rich, a bad year and a new field, so it's the lean five. Noah, the rain came late for you too, but you paid in full when I asked, so it's ten, and I haven't forgotten you're owed. And Silke, five got you a fair hearing last year. Let's see what twenty gets you."
 
 (Storyteller's note: Storyteller's tip: 690 of the works are owed, in five projects: the Wall above Provinces 1 and 2, the canals in 4, 5 and 6, the Province 2 Irrigation System, the Province 3 Reservoir, and the Marble Pagoda, which must go up in a year when nothing else does. At one project a year, the game can end in survival in Year 11 at the earliest.)
 
@@ -79,6 +79,7 @@ Reina: "Harvest's paid, every grain as the card reads it. Rent follows the field
 - **build:** one project, and the split if a province shares it (they must agree; the Storyteller asks them).
 - **salaries**, paid at the end of the year: at least 5 each to the Official (Clark) and the Scholar (Paddy).
 - **new land:** the share you'll pay of other provinces' squares this year (you must pay some part of each, and may pay all), and any squares for Province 1. A rich Emperor does well to pay a large share: every square raises that province's taxable income for good. Refusing to subsidise new land is a cause for revolt (§16).
+  **Squares Province 1 can buy now**, by top-left corner (each covers 2 x 2 map squares and must touch the province or land it has already bought): A29, B29, C29.
 
 ## Your reply
 

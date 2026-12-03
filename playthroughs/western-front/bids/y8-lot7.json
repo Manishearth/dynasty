@@ -1,0 +1,11 @@
+{
+ "step": 1,
+ "lots": [{"lot": "7:VA", "min": 8}],
+ "bids": {
+  "Clark": {"7:VA": {"ceiling": 6}},
+  "Graham": {"7:VA": {"ceiling": 10}},
+  "Noah": {"7:VA": {"ceiling": 30}},
+  "Reina": {"7:VA": {"ceiling": 14}},
+  "Rich": {"7:VA": {"ceiling": 38}}
+ }
+}

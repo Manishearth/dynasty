@@ -40,38 +40,56 @@ The narrator's lines, chapter by chapter: the chapter title, each year's opening
 - **(126)** One lot later, Paddy's new seat needs only a Bowl, and the Bowl is the next lot. The Rice Peasant who sold Bowls for five years buys one and sits on the throne.
 - **(128)** And after the last lot, Graham. Two peasants started the year at the bottom of the table; both have been Emperor by the end of it, one for a single Vase.
 
-## Chapter 4: One Grain Over
+## Chapter 4: Standing in the Doorway
 
-- **(start, Year 7)** The first year of Graham's reign. Heaven has favourites, the Scholar reads, and three provinces shine while four sulk; the reserve stands at 359.5, and 690 of the works are still owed.
-- **(141)** Four links of stone go up above Province 1 in one stroke, 160 from the crown. Province 2's strip, under no stone at all, stays shut.
-- **(145)** Three-quarters of every square, to anyone who asks. Twenty-four squares later the crown has 3.5 grain and fifteen of salaries to pay.
-- **(154)** Silke's Bowl at 29 and Vase at 32, each one grain over the last bidder standing. She said in the third year that Reina's seat was the one she could take; in the seventh she takes it.
-- **(start, Year 8)** The second year of Graham's reign, and the villages are noisier: three hundred million mouths, a good harvest for all, and a crown that starts the year at half a grain.
-- **(161)** Fourteen back off the top, and four links of stone over the collector's head. The Great Wall is finished above all three northern provinces, eight years after the first stone.
-- **(173)** Three hundred for a Jar nobody meets, and a hundred and one for a Bowl, one grain over a number said out loud. Two players end the year one Jar short, and every Jar in China belongs to the woman whose chair one of them took.
-- **(178)** Noah lends the crown three and calls Reina's old debt settled. The chronicle closes the account opened in the fourth year.
+- **(start, Year 7)** Heaven has favourites, and this year they are the Silk, the Scholar and the Official. The crown starts on three hundred and fifty-nine and a half with six hundred and ninety of the works still owed.
+- **(141)** Four links of Wall go up above Province 1 in one stroke, and the crown buys seven squares beneath and beside them. The last square of sea, C29, goes to the throne because the throne sits earlier at the table.
+- **(150)** Noah said his ceilings out loud and won three lots anyway: the Customs House, the Deed and the Jar, each by one grain over Rich. He needs only a Bowl now, and Rich sells them.
+- **(153)** Reina said whose chair Silke would take and stood in the doorway at twenty-two and twenty-five. Silke came through at forty-one and twenty-six, and the Gentry goes to the coast with sixty grain and the last Jars.
 
-## Chapter 5: Whoever Waits
+## Chapter 5: Three Chairs in One Evening
 
-- **(start, Year 9)** The third year of Graham's reign, and the crown opens it with half a grain. Three hundred million mouths, one Jar on the table at two, and two players who need nothing else.
-- **(203)** Two hundred and one for a Jar that opened at two, one grain over Rich. Silke said in the eighth year that she would buy it and then take the throne; she does both before the Bowl is sold.
-- **(208)** And two lots later, Noah: wheat to Scholar on a Bowl, Scholar to the throne on the Vase he had priced himself an hour before. Silke's reign lasts a Bowl and a Vase; Noah's first ended seven years ago in the same auction-room way.
+- **(start, Year 8)** The people grow by half and every province has a good harvest. Silke, a year in the Gentry's chair, needs only a Dragon Jar, and Noah, in the wheat, needs only a Bowl.
+- **(166)** Graham builds the Wall above Province 2, all four links from the crown, and the strip beneath turns out to be Province 1's already. Only Noah buys land: five squares, the crown paying fifteen of every twenty.
+- **(176)** Silke pays thirty-five for Reina's Jar, one grain over Rich, and climbs from the Gentry straight to the throne. The reserve goes with the chair, and Graham goes back to the Harvest Pile with sixty.
+- **(178)** Noah pays Rich's forty-five for the Bowl with nobody a grain over him, and takes the Scholar's stool from Paddy, the man at the table with the least. Paddy gets seventeen squares of wheat.
+- **(180)** Noah says his Vase limit out loud, thirty, and Rich bids thirty-one: the first single grain in this game to fall Rich's way. He needs only a Jar now, and Reina sells them.
+- **(181)** Silke pays Clark fifteen and Noah ten, each above the minimum, and three chairs have changed hands in one evening.
 
-## Chapter 6: The Price Rises with the Chair
+## Chapter 6: The One Chair I Won't Take
 
-- **(start, Year 10)** The second reign of Noah, tenth year of the dynasty. Six hundred million mouths and a good harvest, and the Harvest Pile pays out eighty more than it holds.
-- **(220)** Seventy for a Scholar's debt and a hundred and sixty for four sections of canal, promised in the third year. Noah pays both in the same breath and keeps the arithmetic out loud.
-- **(234)** Two hundred and fifty for the Jar, at the seller's own minimum. Rich has needed only that piece since the eighth year; he takes it, and then the coast of the woman who sold it.
-- **(237)** One lot later, a Bowl at twenty-six, and the rice farmer of an hour ago is the landlord he was in the first year. Three seats in two lots, and nine hundred and forty-six grain in one purse.
-- **(start, Year 11)** The second year of the second doubling, and the horsemen come over the Wall. Six hundred million mouths, a good harvest, and a silk coast that alone draws a thousand and twenty from a Pile holding a thousand and eighty.
-- **(258)** Four hundred for a Jar at the seller's own minimum, and the throne one lot later. Rice farmer, silk farmer, landlord, Emperor: four seats for Rich in two auctions, and a sorry at each door.
-- **(260)** Graham buys the four pieces he lacks at one grain over the field each time, and then does not stand up. The chronicle notes a complete set left on the table, and seven hundred-odd in the new Emperor's reserve.
+- **(start, Year 9)** The seed rots in every province at once, and the population stays at three hundred million. Rich needs only a Jar and Noah only a Vase, and the men who sell them are Reina and Paddy.
+- **(193)** Silke taxes a fifth, the lowest rate in years, and builds the Province 3 Reservoir with the crown's eighty alone. Clark asks in public for a field of his own, and the board has none to give him.
+- **(196)** The crown pays all twenty on every square this year, and Paddy takes seven of them. Province 7 now farms twenty-four squares of new land; the other six provinces have none left to buy.
+- **(200)** Reina sets the Jar at a hundred and fifty, and nobody meets it. Rich, one piece short, keeps his ninety-seven, and the Jar must open at two next year.
+- **(204)** Paddy said thirty and stands at thirty three times over, and Reina takes the Customs House, the Deed and the Bowl at thirty-one apiece. She needs only a Vase now.
+- **(207)** Noah wins the Vase at forty-four, one over Rich's keep-from, and takes the throne from Silke after the last lot. He had promised her only one night, and he says so. The crown holds seven hundred and sixty-two and a half; two hundred and ninety of the works are still owed.
 
-## Chapter 7: The Mortar Ready
+## Chapter 7: The Teapot Comes Round Twice
 
-- **(start, Year 12)** The first year of Rich's reign, twelfth of the dynasty. A doubling card turns up with nowhere left to double, so it is only a good harvest, and the Pile pays out two and a half thousand more than it holds.
-- **(274)** Thirty grain of water for Clark's wheat, and the works owed fall to one: a Pagoda the crown builds alone, in a year when nothing else is built.
-- **(284)** Eight hundred for a Jar, and nobody bids. Reina buys three pieces, two of them one grain over Paddy, and is one Jar short; the only Jars in China sit unsold on the silk coast.
-- **(289)** Graham stands up at last, a year after finishing the set, and takes the Gentry's chair from Noah without a sorry. Noah inherits the silk coast and the four Jars, the one Graham and Reina each still need.
-- **(start, Year 13)** The second year of Rich's reign, and the floods. Twenty grain of works owed, a Jar due on the counter at two, and two players each one Jar short of a chair.
-- **(294)** The Marble Pagoda goes up on G20, at the crown's own cost, before the auction. Every work in the book stands, the empire survives, and the Jar stays in its box on the silk coast.
+- **(start, Year 10)** Fat years make large families. The population doubles to six hundred million and every province has a good harvest, but Clark and Silke, with no field to farm, end the harvest in debt and can't lift a hand at the auction. Reina needs only a Vase and Rich only a Jar, and the Jar must open at two.
+- **(218)** Noah builds every section of the Grand Canal left in Provinces 4, 5 and 6 in one go, two hundred and forty from the crown alone, and Reina's comes first. He declares salaries of ninety-five and seventy, enough to clear both debts at the year's end.
+- **(220)** The wheat pays Paddy three hundred and sixty. The crown pays for all eight of his new squares, and he pays Graham the forty rent asked of him: "you asked it plainly."
+- **(228)** Paddy tells the table he's after a set, and he gets it: the Customs House, the Deed, the Bowl, and Reina's Jar at a hundred and eighteen, one grain over Rich, eight times now.
+- **(229)** With his set complete after lot 6, Paddy takes the Gentry's chair from Graham, "the one bidding against me on every shelf tonight." Graham goes back to the wheat with sixty, and the last lot, Paddy's own Vase, is now Graham's to sell.
+- **(231)** Paddy, the Gentry, needs only a Vase. He tells Reina to her face that he'll bid, and he takes it at a hundred and one, one grain over her hundred.
+- **(232)** He takes the throne from Noah after the last lot and says sorry, the way Noah once did, then pays Clark and Silke the salaries Noah promised them. In one evening he has gone from wheat farmer to Gentry to Emperor. Nobody ends the year in debt, the crown holds six hundred and forty-seven, and fifty of the works are still owed.
+
+## Chapter 8: Standing on the Rung
+
+- **(start, Year 11)** The horsemen come over the Wall in a year of plenty. Paddy, Clark and Noah each pay five to mend the links, the four southern provinces each take a disaster, and at six hundred million mouths Clark and Silke, with no field to farm, end the harvest more than a hundred in debt.
+- **(242)** Paddy keeps the tax at twenty, puts the Province 2 Irrigation in Clark's fields at the crown's expense, and promises the Official a hundred and forty and the Scholar a hundred and twenty-five, "I'll not have the two people who keep this crown's books sitting in debt." After this, only the Marble Pagoda is still owed.
+- **(245)** Graham buys nine more squares of wheat on the crown's money and pays Noah the thirty asked: "I won't argue with you over thirty."
+- **(249-251)** Reina tells Graham before the gavel that she'll pay fair for a Vase. She sets her Jar at a hundred and thirty, just over everything Rich can spend. Graham says plainly that he's buying all five pieces.
+- **(252)** He does, for a hundred and fifty, and then stays where he is: "none of them is worth giving up the best field in China for." He opens the Vase at a hundred, as he promised.
+- **(254)** Reina pays the hundred, completes her set, and takes Graham's wheat, telling him first, to his face: "I'm sorry, and I mean it." Graham goes back to the coast with sixty and the Jars.
+- **(end)** Paddy pays both salaries and nobody ends the year in debt. Reina holds five hundred and seventy, the crown three hundred and forty-seven, and the twenty-grain Pagoda is all that stands between the dynasty and its ending.
+
+## Chapter 9: The Grain Before the Stone
+
+- **(start, Year 12)** Fat years again, but the population has doubled all it can: six hundred million mouths and a good harvest everywhere. Reina's wheat pays seven hundred, more than the crown holds, and Clark, Silke and Noah end the harvest in debt.
+- **(264)** Noah asks rent by the reason: the floor from Rich's empty field, ten from Graham, and fifteen from Reina, the woman he still owes.
+- **(265)** Paddy keeps the tax at twenty and declares the Marble Pagoda, the last work owed, with salaries of a hundred and twenty-five and a hundred and fifteen. But salaries come at the end of the year, and the Pagoda ends the game in the works step.
+- **(266)** Clark collects a hundred and fifty-six clean and then reads the rule back to the throne in front of six witnesses: "Either hand us the grain before the stone goes on, or leave the Pagoda for next year."
+- **(267)** Paddy pays Clark, Silke and Noah out of the crown's purse there and then, and lays the Pagoda on I23 beside the two palaces. "I think that's China built."
+- **(end)** The dynasty survives with every work standing and nobody in debt. Paddy, who drew the rice field, ends on the throne; Reina, who drew the throne, ends in the wheat with eleven hundred grain and a loss. No Jar is sold, and Rich and Reina each finish one piece short.

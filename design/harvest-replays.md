@@ -22,7 +22,6 @@ So in a long game land runs out. At ×6, breaking even in an average year takes 
 | Peasant collapse | 8 | none | Unaffected | Done |
 | Scripted: game6 | 10 | 23, from Year 7 | **Re-placed by hand**, play unchanged | Done |
 | Highway Rob-bery | 12 | 81, from Year 6 | Old rule | Replay Years 7–12 (Years 1–6 re-place cleanly) |
-| All's Quiet on the Western Front | 13 | 199, from Year 4 | Old rule | Replay Years 7–13 (Years 1–6 re-place cleanly) |
 
 "Old rule" games set `LAND_BLOCK = 1` at the top of their script and still build and display as they were played.
 
@@ -42,7 +41,6 @@ The table's history up to Year N stays exactly as it was, so the replay needs no
 |---|---|---|
 | Full game | Years 12–13 | 49 |
 | Highway Rob-bery | Years 7–12 | 107 |
-| Western Front | Years 7–13 | 164 |
 
 **Start with the full game and Peasant thrive.** Each is two or three years, and they're the cheapest way to see how a table copes when land runs short.
 

@@ -1,7 +1,7 @@
-move: land F9, F10, F11, G11; I pay 20, asking the crown for 60
-say: "Graham, you said three-quarters and that you'd be counting, so count four. F9, F10, F11 and G11: five a square from me, fifteen from the crown, eighty into the pile. The desert edge gets planted and the north-west feeds itself next year, which means one province fewer coming to the throne with its hand out."
-aside: "Four squares at five grain each is the cheapest land this table will ever see, and it's in place before the counter goes to times four. It leaves me about thirty in hand, so a bad year won't put me in debt, and Graham's own words put it on the record that he offered."
+move: land E13; I pay 5, asking the crown for 15
+say: Your Majesty, I'll take you at your word, fifteen of twenty, on E13. My five goes on the table now. Four links in one year was a builder's decision, and I know what those cost, because I built a palace and two canals from that chair. And when the Province 3 Reservoir comes up, remember whose land it waters.
+aside: Five grain buys me twenty a year from next harvest. That's the cheapest insurance I'll ever get against the population counter doubling, and the more of Graham's offer I take now, the less I need his goodwill later.
 whisper: none
 
 ---
-Ruling: legal; within Graham's terms (15 of every 20). buy_land(3, F9, F10, F11, G11), Reina 20, crown 60. Her aside's "times four" is right only if the next population card doubles; the card says so ("If the next population card comes (x4)"), so no correction.
+Ruling: legal, within the crown's offer: E13 for Province 3, Reina 5, crown 15.

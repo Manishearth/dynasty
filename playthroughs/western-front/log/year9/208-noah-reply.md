@@ -1,7 +1,7 @@
-move: 7:VA L20; replace Silke
-say: Twenty-one for the Vase, Paddy, and you keep a quarter of it. Silke, I'm sorry, and I'm saying it to your face, the same as I did with Reina in the second year. You said the eighth year and you did it in the ninth, and I'm taking the chair from you after one lot anyway, because I learned a long time ago that whoever waits loses the throne. Three hundred and ninety and a half in the reserve, two hundred and ninety owed on the works, and I'll tell this table every year how far along we are, same as I did before.
-aside: That's the throne for a second time, and this time I got there by counting, not by jumping ahead of anybody. Silke has a full purse and knows every set at this table, so she's the one who'll be coming for it.
+move: salaries Official 20, Scholar 20
+say: Clark, Silke declared you twenty for counting a bad year honestly, and the crown keeps that word, even if the crown has changed hands. Silke, she declared the Scholar ten, but she paid me ten every year and the land in full, so the stool gets twenty from me, same as Clark. That's forty out of 762 and a half, which leaves the crown 722 and a half, with 290 of works still owed.
+aside: Keeping the word Silke gave from the throne is cheap at forty grain, and it shows the table the crown's promises outlast whoever wears it. Silke has sixty grain and every reason to want her chair back, so I'd rather she owed me some goodwill than a grudge.
 whisper: none
 
 ---
-Ruling: legal. Vase on L20; the Scholar's set is complete with 179.5, so Noah takes the throne after the last lot. All five pieces back to stock; Silke's 390.5 reserve to Noah. Silke draws 60 and plays the Scholar. "After one lot": Silke took it after lot 5, two lots before; loose, not corrected.
+Ruling: legal. Salaries Official (Clark) 20, Scholar (Silke) 20, from the crown. Sums right (722.5 left; 290 owed).

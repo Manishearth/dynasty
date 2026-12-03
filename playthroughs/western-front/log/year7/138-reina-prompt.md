@@ -17,9 +17,9 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 - **Lost the throne** (Y2, 025): Noah completed his set mid-auction and replaced her. She drew 60 and became the Scholar. "I'll remember you said sorry before you took it."
 - **As Scholar:** bought the Bowl and Vase at 15 each (N21, N22), one over Clark, "to keep it away from him." Holds Bowl, Vase; needs Customs House, Land Deed, Dragon Jar.
 - **Y3:** read the Utility Tax, reminding Noah of "the hand that turned the card" at salary time; paid 10. Bid 14 (her limit) on the Customs House, Deed and Jar and lost all three (to Paddy 15, Graham 15, Rich 19). 75 grain.
-- **Y4:** read the doubling (x2), urging the crown to help with land. No square of new land touches Province 4 after Noah bought J25 and K25: "I'm saying it out loud." Offered peasants to "stand aside for you on the next one" for a clean lot. Won the Customs House 17, Deed 15, Jar 18 (L20–L22); **took the throne back from Noah after lot 5** (070), promising him 10 as Scholar. **Lost it one lot later to Rich** (073): "Lot and a half. I'll have that carved somewhere." Now the Gentry, 60 grain, nothing held; runs the Harvest Pile and the rent from Year 5. Diary: "Clark owes me nothing yet. He'll owe me a Wall."
+- **Y4:** read the doubling (x2), urging the crown to help with land. No square of new land touches Province 4 after Noah bought I25 and K26: "I'm saying it out loud." Offered peasants to "stand aside for you on the next one" for a clean lot. Won the Customs House 17, Deed 15, Jar 18 (L20–L22); **took the throne back from Noah after lot 5** (070), promising him 10 as Scholar. **Lost it one lot later to Rich** (073): "Lot and a half. I'll have that carved somewhere." Now the Gentry, 60 grain, nothing held; runs the Harvest Pile and the rent from Year 5. Diary: "Clark owes me nothing yet. He'll owe me a Wall."
 - **Y5:** paid the bad harvest; rent 5 each, "the lean rate... I remember who stood by me when the rains came late." Countered Clark's Wall split (20) with 10; he accepted: two links above Province 3 (crown 70, Reina 10), 2 of 4. Bid small (Brush 7); won nothing. Deed sold to Paddy at 10. 37.5 grain, nothing held.
-- **Y6:** rent by loyalty: asked Silke 15, Paddy 10 ("because Paddy said thank you out loud"), Noah 15; Silke paid 5, Paddy 10, Noah 15. Paid 20 for the last two Wall links ("in ink, not pencil"): Province 3's strip open; bought G9, G10 (10 each, crown 10 each). Bid to block (keep-froms on the Jar vs Paddy and the Vase vs Graham), won nothing: "whoever lets it through shouldn't be surprised by whose chair gets taken." Deed sold to Silke at 16. 43.5 grain, nothing held.
+- **Y6:** rent by loyalty: asked Silke 15, Paddy 10 ("because Paddy said thank you out loud"), Noah 15; Silke paid 5, Paddy 10, Noah 15. Paid 20 for the last two Wall links ("in ink, not pencil"): Province 3's strip open; bought F9, E11 (10 each, crown 10 each). Bid to block (keep-froms on the Jar vs Paddy and the Vase vs Graham), won nothing: "whoever lets it through shouldn't be surprised by whose chair gets taken." Deed sold to Silke at 16. 43.5 grain, nothing held.
 
 ## Reina's diary so far, in her own words
 
@@ -43,7 +43,7 @@ Two years, and I bought nothing at the auction table. I kept my word to myself: 
 
 ## At the table since your last turn
 
-Paddy: "Heaven Has Favourites. Some fields shine, some fields sulk." Provinces 2, 4 and 5 have a good harvest: that's Clark, me and Silke. Provinces 1, 3, 6, 7 and 8 have a bad one: Graham, Reina, Rich and Noah, and I'm sorry, I only turn the card, I don't write it. The population stays at two hundred million, so it's times two. Read the x2 row of your income tables, everybody, and if your booklet's got a disaster waiting, play the next one."
+Year 7 harvest: Clark, Paddy and Silke have a good year; Graham, Reina, Rich and Noah a bad one. Reina pays it out.
 
 ## The board now (after Year 7's steps so far)
 

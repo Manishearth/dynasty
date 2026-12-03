@@ -1,7 +1,10 @@
-move: salaries Official 10, Scholar 5 (the declared 15), and a request to Noah for a loan of 3 grain before paying, 4 back off the top of next year's tax; if nobody lends, pay the minimum, Official 5 and Scholar 5, and the other 5 goes first out of next year's tax
-say: "Fifteen, as declared. I'm three short, and I'll say that out loud. Noah, you asked last year where the crown's grain comes from, and you're the only honest counter at this table, so I'll ask you: three now, four back before Clark carries the first bag. And everyone, look where the money went. Seven provinces planted at half, and every square will pay at times three in the spring."
-aside: "The crown's broke again, but the land I paid for is spread across six provinces, and nobody revolts against the man who planted their fields. What I'm really watching is next year's Jar: it reopens at two, Rich and Silke are each one Jar from a chair, and neither chair is Silke's or Rich's to aim at except mine."
+move:
+  6:WB: pass
+  7:VA: ceiling 10
+say: "Silke, the Pile's in good hands, and you'll find the books add up. I'm starting from nothing again, so I'll start the way I did last time, with whatever's cheap. Noah, the Bowl is yours to pay for. I'll go up to ten on your Vase and no further."
+aside: "Four rungs in three years, and now I'm back at the bottom with sixty and an empty shelf, so ten on a Vase is all a man in my seat can afford. She took the chair fairly and I'm writing that down, along with the forty-five Rich put on a Bowl."
 whisper: none
+if I drop out: "Go on, then. I'll count it from down here."
 
 ---
-Ruling: legal. The loan request goes to Noah alone (one short free prompt). Aside: Silke, as Gentry, may take the throne with a set; Rich, a peasant, may not take it directly. "Seven provinces planted" (say): six provinces besides Province 4, which has no free square; Province 1's own squares make it seven with the crown's, so no correction.
+Ruling: legal. Lots 6 and 7 re-resolved with Graham's limits (bids/y8-lots67.json); Silke's limits lapse (she had passed both).

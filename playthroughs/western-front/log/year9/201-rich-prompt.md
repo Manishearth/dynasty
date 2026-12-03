@@ -1,33 +1,36 @@
 ## Your board card (Year 9, from the engine)
 
-- **Grain** 220.5. **Hold:** Bamboo Brush R22, Customs House R21, Land Deed Scroll R23, Vase R24. **Still need:** Dragon Jar, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Silke (Gentry), Paddy (Scholar), Reina (Silk Peasant), Noah (Wheat Peasant).
-- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +335; to break even you'd need 0 squares more than you have. If the next population card comes (x6), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
+- **Grain** 160.5. **Hold:** Bamboo Brush R22, Customs House R21, Land Deed Scroll R23, Vase R24. **Still need:** Dragon Jar, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Graham (Gentry), Noah (Scholar), Reina (Silk Peasant), Paddy (Wheat Peasant).
+- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +75; to break even you'd need 0 squares more than you have. If the next population card comes (x6), you'd need 3 squares more than you have. Buy ahead: in debt you can't pay your share.
 
 ## At the table since your last turn
 
-Graham: "Four squares under the Wall, eighty into the Pile. I said two, and the Storyteller has reminded me the crown doesn't go to auction, so the grain I was holding back for the Jar goes into the ground. The rest of you still get half of every square from me."
+Paddy: "Silke, you said any square bought this year is free, so I'll take seven and thank you plainly for every one. That's L5, L7, N5, P5, R5, T5 and N9, none of them overlapping and all of them wheat by next year. Graham, you asked for ten and you asked it straight, so here's ten. I said I'd pay if it was asked kindly, and a bad year's a fair reason to ask for more."
 
-Clark: "Four squares, Graham, the next ring over Province 2. I'll put in five a square and ask the crown for fifteen. That's the rate I paid on your four squares in Year Five, fifteen of every twenty, and I've got the page right here if anyone wants to check it. You're sitting on four hundred and forty with a full treasury; I'm sitting on forty-nine and a Brush."
+Reina: "Ten, Graham, and I'll say what it's for, since I've sat in that chair and handed out that Pile myself. Five is what you're owed. The other five is an advance on an answer: the last time I sent you a word, I got silence back. This year the Jars are mine, Rich is one Jar from a seat, and I'd like to know who at this table answers when I ask."
 
-Silke: "Graham, I'll take you at your word: half of E13 is on you. Ten from me, ten from the crown, and that field pays for itself before the next card turns over. Thirty percent on a lame ox was decent of you, and I'll remember that."
+Paddy buys seven squares for Province 7 (L5, L7, N5, P5, R5, T5, N9), the crown paying all 140. Reina, Rich and Paddy each pay Graham the 10 rent he asked: 30 in all.
 
-Reina: "Silke, thirty. That's half your number and six times what you paid me, and it doesn't buy anything off my shelf, so nobody should read a price into it. Graham, ten squares along the coast at your half, and I'll thank you for every one of them out loud, because a crown that keeps its word on land is a crown I'd rather keep."
+## The board now (after Year 9's steps so far)
 
-Noah: "Fifty asked and fifty paid, Silke. A bad year's a bad year for the pile too, and I won't be the man who short-changes it the year it's down to four hundred and seventy-seven. Two more squares, U19 and U20: twenty from me, twenty from the crown like Graham offered, forty into the pile. That leaves me three hundred and forty-nine, for anyone keeping count, and I know some of you are."
-
-Graham: "Fifteen, Clark. Not because you have the page, but because you paid fifteen on mine when I had nothing, and because the man who carries the tax bag shouldn't be the poorest one carrying it. Everyone else gets ten, as I said. Silke, I'm sorry about E13. Clark's seat came first, and you'll get your half on the next square you ask for."
+- **Grain:** Reina 269.5, Clark 27, **you 160.5**, Noah 199, Silke 604.5, Paddy 289.5, Graham 80. **Harvest Pile:** 870.
+- **Realia on the board:** Rich's Bamboo Brush on R22; Rich's Customs House on R21; Rich's Land Deed Scroll on R23; Reina's Bamboo Brush on O22; Noah's Customs House on K20; Noah's Land Deed Scroll on K21; Noah's Dragon Jar on L20; Noah's Wooden Bowl on L21; Rich's Vase on R24.
+- **Still beside the board (unsold):** Clark: 2 Customs House; Graham: 2 Land Deed Scroll; Noah: 2 Bamboo Brush; Reina: 3 Dragon Jar; Rich: 3 Wooden Bowl; Paddy: 3 Vase.
+- **Population** x3. **Public works still owed:** 290.
+- **You hold:** Bamboo Brush, Customs House, Land Deed Scroll, Vase. **Still needed:** Dragon Jar, and 20 grain.
 
 ## Your move: this year's auctions, all at once
 
-There are 5 lots this year, sold in this order. Give your limits for every lot now; the Storyteller settles them one after another as rising auctions and narrates each climb. If you win a lot, you'll be asked where to place it.
+There are 6 lots this year, sold in this order. Give your limits for every lot now; the Storyteller settles them one after another as rising auctions and narrates each climb. If you win a lot, you'll be asked where to place it.
 
-1. **`2:CH` Clark's Customs House** (1 in stock). Still needed by: Paddy, Reina. Minimum 2 unless Clark sets it higher; a ceiling under the minimum counts as a pass.
-2. **`3:LD` Silke's Land Deed Scroll** (2 in stock). Still needed by: Clark, Paddy, Reina. Minimum 2 unless Silke sets it higher; a ceiling under the minimum counts as a pass.
-3. **`5:DJ` Reina's Dragon Jar** (3 in stock). Still needed by: Clark, Silke, Paddy, Rich. It went unsold last round, so it opens at 2.
-4. **`6:WB` your own Wooden Bowl** (2 in stock). You can't bid on it. Set its minimum: 2, or more if you like. If nobody meets it, it must go up again next round at 2.
-5. **`7:VA` Noah's Vase** (2 in stock). Still needed by: Clark, Paddy, Reina. Minimum 2 unless Noah sets it higher; a ceiling under the minimum counts as a pass.
+1. **`2:CH` Clark's Customs House** (2 in stock). Still needed by: Graham, Reina, Paddy. Minimum 2 unless Clark sets it higher; a ceiling under the minimum counts as a pass.
+2. **`3:LD` Graham's Land Deed Scroll** (2 in stock). Still needed by: Clark, Reina, Paddy. Minimum 2 unless Graham sets it higher; a ceiling under the minimum counts as a pass.
+3. **`4:BB` Noah's Bamboo Brush** (2 in stock). Still needed by: Clark, Graham, Paddy. Minimum 2 unless Noah sets it higher; a ceiling under the minimum counts as a pass.
+4. **`5:DJ` Reina's Dragon Jar** (3 in stock). Still needed by: Clark, Graham, Rich, Paddy. Minimum 2 unless Reina sets it higher; a ceiling under the minimum counts as a pass.
+5. **`6:WB` your own Wooden Bowl** (3 in stock). You can't bid on it. Set its minimum: 2, or more if you like. If nobody meets it, it must go up again next round at 2.
+6. **`7:VA` Paddy's Vase** (3 in stock). Still needed by: Clark, Graham, Noah, Reina. Minimum 2 unless Paddy sets it higher; a ceiling under the minimum counts as a pass.
 
-**You still need:** Dragon Jar. **Your grain:** 220.5. **Everyone's:** Reina 310, Clark 29.5, Rich 220.5, Noah 349, Silke 430, Paddy 2.5, Graham 161.5.
+**You still need:** Dragon Jar. **Your grain:** 160.5. **Everyone's:** Reina 269.5, Clark 27, Rich 160.5, Noah 199, Silke 604.5, Paddy 289.5, Graham 80.
 
 - **pass** on a lot, or a **ceiling**: the most you'll pay for it.
 - **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.
@@ -46,6 +49,7 @@ Reply in exactly this format:
 move:
   2:CH: pass | ceiling <n>; keep from <name> up to <n> (optional)
   3:LD: pass | ceiling <n>; keep from <name> up to <n> (optional)
+  4:BB: pass | ceiling <n>; keep from <name> up to <n> (optional)
   5:DJ: pass | ceiling <n>; keep from <name> up to <n> (optional)
   6:WB: minimum <n>
   7:VA: pass | ceiling <n>; keep from <name> up to <n> (optional)

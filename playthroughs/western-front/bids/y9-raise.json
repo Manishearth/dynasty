@@ -1,0 +1,100 @@
+{
+ "step": 1,
+ "lots": [
+  {
+   "lot": "2:CH",
+   "min": 3
+  },
+  {
+   "lot": "3:LD",
+   "min": 10
+  },
+  {
+   "lot": "4:BB",
+   "min": 2
+  },
+  {
+   "lot": "5:DJ",
+   "min": 150
+  },
+  {
+   "lot": "6:WB",
+   "min": 20
+  },
+  {
+   "lot": "7:VA",
+   "min": 10
+  }
+ ],
+ "bids": {
+  "Clark": {
+   "3:LD": {
+    "ceiling": 8
+   },
+   "4:BB": {
+    "ceiling": 8
+   }
+  },
+  "Graham": {
+   "2:CH": {
+    "ceiling": 12
+   },
+   "4:BB": {
+    "ceiling": 12
+   },
+   "6:WB": {
+    "ceiling": 12
+   },
+   "7:VA": {
+    "ceiling": 10
+   }
+  },
+  "Noah": {
+   "7:VA": {
+    "ceiling": 120
+   }
+  },
+  "Reina": {
+   "2:CH": {
+    "ceiling": 36
+   },
+   "3:LD": {
+    "ceiling": 36
+   },
+   "6:WB": {
+    "ceiling": 36
+   },
+   "7:VA": {
+    "ceiling": 30
+   }
+  },
+  "Rich": {
+   "5:DJ": {
+    "ceiling": 97
+   },
+   "7:VA": {
+    "ceiling": 0,
+    "keep": {
+     "Noah": 43
+    }
+   }
+  },
+  "Paddy": {
+   "2:CH": {
+    "ceiling": 30
+   },
+   "3:LD": {
+    "ceiling": 30
+   },
+   "4:BB": {
+    "ceiling": 32
+   },
+   "5:DJ": {
+    "ceiling": 28
+   },
+   "6:WB": {
+    "ceiling": 30
+   }
+  }
+ }
+}

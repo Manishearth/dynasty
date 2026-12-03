@@ -15,9 +15,9 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 - **Playing it** (the Director's note): Sharp and ambitious: she counts everyone's grain, and knows that every other set at this table needs one of her Dragon Jars while her own needs none.
 - Jar minimum 4, then 5. Won nothing in two years; lost the Customs House and Brush to Rich on ties at 8. Holds nothing, 59.5 grain.
 - **Y3:** got the Storyteller's tip (044). Bid on all five pieces she needs, at odd numbers (11, 11, 9, 9, 9), Jar minimum 6; won nothing. Jar sold to Rich at 19. 81.5 grain. Watching Reina's seat: "her seat is the one I can take."
-- **Y4:** bought L26, M26, N26 (paid 40, crown 20). Bid for the last Brush to 23 (keep-from Graham); lost it at 24. Jar sold to Reina at 18. Still holds nothing; 55 grain; three squares pay 60 a year from Y5.
-- **Y5:** bought K26, L27, M27, N27 (paid 20, crown 60): seven squares. Jar minimum 9; bid odd numbers. Won the **Brush at 9** (O22), her first piece, one over Rich. Keep-from on the Customs House to 15 against Graham; lost at 16. Pointed the table at Graham ("one Vase short of a chair"; he needed no Vase, note). Jar sold to Graham at 14. 45.5 grain; needs CH, LD, WB, VA.
-- **Y6:** paid Reina 5 of 15 asked ("the same five you charged me when the seed rotted"). Bought O27, P27, Q26 (30, crown 30): ten squares. Jar minimum 21 to make Paddy pay (sold at 26). Won the **Customs House 16 and Deed 16** (O21, O23), one over Noah each; lost the Bowl to Paddy (21 vs 22) and the Vase (15). Holds CH, LD, BB; **needs Bowl and Vase**. 81 grain.
+- **Y4:** bought M26, M28, O27 (paid 40, crown 20). Bid for the last Brush to 23 (keep-from Graham); lost it at 24. Jar sold to Reina at 18. Still holds nothing; 55 grain; three squares pay 60 a year from Y5.
+- **Y5:** bought K28, I27, O29, Q28 (paid 20, crown 60): seven squares. Jar minimum 9; bid odd numbers. Won the **Brush at 9** (O22), her first piece, one over Rich. Keep-from on the Customs House to 15 against Graham; lost at 16. Pointed the table at Graham ("one Vase short of a chair"; he needed no Vase, note). Jar sold to Graham at 14. 45.5 grain; needs CH, LD, WB, VA.
+- **Y6:** paid Reina 5 of 15 asked ("the same five you charged me when the seed rotted"). Bought I29, G29, E29 (30, crown 30): ten squares. Jar minimum 21 to make Paddy pay (sold at 26). Won the **Customs House 16 and Deed 16** (O21, O23), one over Noah each; lost the Bowl to Paddy (21 vs 22) and the Vase (15). Holds CH, LD, BB; **needs Bowl and Vase**. 81 grain.
 
 ## Silke's diary so far, in her own words
 
@@ -36,47 +36,51 @@ Two years ago my shelf was empty. Now I have a Customs House, a Deed and a Brush
 
 ## Your board card (Year 7, from the engine)
 
-- **Grain** 213. **Hold:** Bamboo Brush O22, Customs House O21, Land Deed Scroll O23. **Still need:** Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Paddy (Scholar), Rich (Rice Peasant), Noah (Wheat Peasant).
+- **Grain** 235. **Hold:** Bamboo Brush O22, Customs House O21, Land Deed Scroll O23. **Still need:** Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Paddy (Scholar), Rich (Rice Peasant), Noah (Wheat Peasant).
 - **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +195; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
 
 ## At the table since your last turn
 
-Paddy: "Heaven Has Favourites. Some fields shine, some fields sulk." Provinces 2, 4 and 5 have a good harvest: that's Clark, me and Silke. Provinces 1, 3, 6, 7 and 8 have a bad one: Graham, Reina, Rich and Noah, and I'm sorry, I only turn the card, I don't write it. The population stays at two hundred million, so it's times two. Read the x2 row of your income tables, everybody, and if your booklet's got a disaster waiting, play the next one."
+Year 7 harvest: Clark, Paddy and Silke have a good year; Graham, Reina, Rich and Noah a bad one. Reina pays it out.
 
-Reina: "Harvest's paid, every grain as the card reads it. Rent follows the fields this year. Silke, your coast shone, so I'm asking twenty, and you can tell me again why you'd rather pay five. Rich, your fields sulked and you've only just come back to that seat, so it's the lean rate. Noah, bad year for you too, and you paid me in full last time, so it's ten. That's the good column looking after its own."
+Reina: "The pile pays out as the engine says, every grain counted. Rent follows the rain and the record: Silke, the sun shone on you, so it's twenty. Rich, a bad year and a new field, so it's the lean five. Noah, the rain came late for you too, but you paid in full when I asked, so it's ten, and I haven't forgotten you're owed. And Silke, five got you a fair hearing last year. Let's see what twenty gets you."
 
-Graham: "Forty percent. The coast shone this year, so the coast pays the most, and every grain of it goes into stone above my own province, so nobody else pays for my Wall. Buy land if you want it. The crown pays three-quarters of every square, and I'll be counting how many of you take me up on it."
+(Storyteller's note: Storyteller's tip: 690 of the works are owed, in five projects: the Wall above Provinces 1 and 2, the canals in 4, 5 and 6, the Province 2 Irrigation System, the Province 3 Reservoir, and the Marble Pagoda, which must go up in a year when nothing else does. At one project a year, the game can end in survival in Year 11 at the earliest.)
 
-Clark: "Two hundred and four, counted twice, and my own eight on top of the pile so nobody can say the collector skimmed. Silke, eighty-eight. I know, the coast shone, and the sun sends a bill. Graham, it's all yours, and I wrote down what you said: 'stone above my own province.' I'll be in the book with a pencil when you get round to the four links above mine, because my strip stays shut until they're built, and a collector who can't buy a field is a collector with plenty of time to count."
+Graham: "Thirty percent, the same for every field at this table. That's a hundred and fifty-three into the reserve. The Wall goes up over the north-east this year, all four links at once, because a hundred and sixty spent in one year is a hundred and sixty we don't have to argue about for four. And for anyone buying land this year, the crown pays fifteen of every twenty. I counted every square I ever bought. You won't need to count as hard."
 
-Graham: "Two squares for Province 1, paid in full, and the crown isn't asking itself for a discount. Clark, write it down in pencil, by all means. The links above your province are in the book too, and when the stone goes up there we'll talk about who pays for it, at your table and not just mine."
+Clark: "Thirty percent, a hundred and fifty-three, every grain counted and delivered: six from me, which I note I'm paying on a strip the crown won't let me plant. Silke, sixty-six; Noah, forty-five; Rich, twenty-seven; Reina, Paddy, three and six. And Your Majesty, I heard 'the north-east, all four links.' I'll be standing under the north stretch of that Wall when the last link goes in, so make sure it covers my roof as well as yours."
 
-Reina: "Graham, you said three-quarters and that you'd be counting, so count four. F9, F10, F11 and G11: five a square from me, fifteen from the crown, eighty into the pile. The desert edge gets planted and the north-west feeds itself next year, which means one province fewer coming to the throne with its hand out."
+(Storyteller's note: The four Wall links Graham builds this year stand above Province 1 only. The four above Province 2 are a separate work, negotiated with Province 2, so Province 2's strip stays shut until they stand.)
+
+Clark collects the 30% tax, 153, for the crown. Graham builds all four links of the Great Wall above Province 1 at once, 160 from the crown alone; Province 1's strip under the Wall is now open for new land. 530 of the works are still owed.
+
+(Storyteller's note: Reina asked you 20 rent this year. Only 5 is owed once asked; anything above it is yours to pay or refuse. Give your answer with your land.)
+
+(Storyteller's note: If Province 1 and Province 5 both ask for C29 this year, it goes to the earlier seat, Province 1.)
 
 ## The board now (after Year 7's steps so far)
 
-- **Grain:** Reina 29.5, Clark 82, Rich 119.5, Noah 178, **you 213**, Paddy 77, Graham 303.5. **Harvest Pile:** 1497.5.
+- **Grain:** Reina 50.5, Clark 84, Rich 128.5, Noah 193, **you 235**, Paddy 79, Graham 352.5. **Harvest Pile:** 1377.5.
 - **Realia on the board:** Silke's Bamboo Brush on O22; Silke's Customs House on O21; Silke's Land Deed Scroll on O23; Noah's Bamboo Brush on Q15.
 - **Still beside the board (unsold):** Clark: 3 Customs House; Reina: 3 Land Deed Scroll; Paddy: 2 Bamboo Brush; Silke: 4 Dragon Jar; Rich: 4 Wooden Bowl; Noah: 4 Vase.
 - **Population** x2. **Public works still owed:** 530.
 - **You hold:** Bamboo Brush, Customs House, Land Deed Scroll. **Still needed:** Wooden Bowl, Vase, and 20 grain.
 
-**1. Rent.** Reina has asked you for 20 this year. Rent above the minimum of 5 is a negotiation: you may pay the 20 she asks, or only the 5 the rules require, or something between.
+## Your move: new land (Section 13)
 
-**2. New land** (Section 13), in the public works step. Each square costs 20 to the Harvest Pile and adds 20 to your harvest every year from next year, so it pays for itself in a single year. Graham has said the crown pays 15 of every 20 this year, so each square costs you 5.
+New land is open to you this year, in the public works step. Each square costs 20 to the Harvest Pile and adds 20 to your harvest every year from next year, so it pays for itself in a single year. The cost is shared with the Emperor, who must pay some part of every square and may pay all of it; say what you'll pay and what you're asking the crown for. **The crown's offer this year:** the crown pays 15 of every 20 on any province's square this year.
 
-**Squares you can buy now** (each must touch your province or land you've already bought, so buying opens the next ring): J26–J27, K27–K28, L28, M28, N28, O28, P28, Q27–Q28, R25–R27.
+**Squares you can buy now**, each named by its top-left corner (a harvest square covers 2 x 2 squares of the map, must touch your province or land you've already bought, and can't overlap another; buying opens the next ring): C29.
 
 Your board card above gives your own numbers. Buying nothing is also a choice.
-
-Reply `move: rent <n>; land none | land <squares>; I pay <n>, asking the crown for <n>`, plus your say, aside and whisper as usual.
 
 ## Your reply
 
 Reply in exactly this format:
 
 ```
-move: <your choice>
+move: none | land <squares>; I pay <n>, asking the crown for <n>
 say: <what Silke says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Silke says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

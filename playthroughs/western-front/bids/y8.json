@@ -3,40 +3,40 @@
  "lots": [
   {"lot": "2:CH", "min": 3},
   {"lot": "3:LD", "min": 9},
-  {"lot": "4:BB", "min": 10},
-  {"lot": "5:DJ", "min": 300},
-  {"lot": "6:WB", "min": 61},
-  {"lot": "7:VA", "min": 10}
+  {"lot": "4:BB", "min": 8},
+  {"lot": "5:DJ", "min": 30},
+  {"lot": "6:WB", "min": 45},
+  {"lot": "7:VA", "min": 8}
  ],
  "bids": {
   "Clark": {
-   "3:LD": {"ceiling": 5},
-   "4:BB": {"ceiling": 14},
-   "7:VA": {"ceiling": 5}
+   "3:LD": {"ceiling": 9},
+   "4:BB": {"ceiling": 13},
+   "7:VA": {"ceiling": 6}
   },
   "Silke": {
-   "5:DJ": {"ceiling": 125}
+   "5:DJ": {"ceiling": 161}
   },
   "Paddy": {
-   "2:CH": {"ceiling": 10},
-   "3:LD": {"ceiling": 8}
+   "2:CH": {"ceiling": 6},
+   "3:LD": {"ceiling": 5},
+   "7:VA": {"ceiling": 6}
   },
   "Reina": {
-   "2:CH": {"ceiling": 15},
-   "3:LD": {"ceiling": 15},
-   "4:BB": {"ceiling": 12},
-   "6:WB": {"ceiling": 35, "keep": {"Noah": 130}},
-   "7:VA": {"ceiling": 15}
+   "2:CH": {"ceiling": 14},
+   "3:LD": {"ceiling": 14},
+   "4:BB": {"ceiling": 28, "keep": {"Clark": 32}},
+   "6:WB": {"ceiling": 14, "keep": {"Noah": 30}},
+   "7:VA": {"ceiling": 14}
   },
   "Rich": {
-   "2:CH": {"ceiling": 23},
-   "3:LD": {"ceiling": 21},
-   "5:DJ": {"ceiling": 19},
-   "7:VA": {"ceiling": 27}
+   "2:CH": {"ceiling": 29},
+   "3:LD": {"ceiling": 33},
+   "5:DJ": {"ceiling": 34},
+   "7:VA": {"ceiling": 38}
   },
   "Noah": {
-   "6:WB": {"ceiling": 100}
+   "6:WB": {"ceiling": 210}
   }
- },
- "note": "Year 8, log 168-173."
+ }
 }

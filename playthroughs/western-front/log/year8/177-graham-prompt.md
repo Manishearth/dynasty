@@ -1,54 +1,73 @@
 ## Your board card (Year 8, from the engine)
 
-- **Grain (the crown's reserve)** 12.5. **Objective:** keep the throne. **Works still owed:** 370.
-- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +195; to break even you'd need 0 squares more than you have. If the next population card comes (x6), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share. As Emperor you may pay any part of anyone's squares, even all of it: every square you fund raises that province's taxable income and what it can put toward the works.
+- **Grain** 60. **Hold:** nothing. **Still need:** Customs House, Bamboo Brush, Dragon Jar, Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Silke (Emperor), Clark (Official), Paddy (Scholar), Reina (Silk Peasant), Rich (Rice Peasant), Noah (Wheat Peasant).
+- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +15; to break even you'd need 0 squares more than you have. If the next population card comes (x6), you'd need 6 squares more than you have. Buy ahead: in debt you can't pay your share.
 
 ## At the table since your last turn
 
-Clark: "All five, F12 to F16, the whole first ring. Half from me and half from the crown, Your Majesty, the rate you declared, and not a grain more than anybody else gets. I spent two years paying fifteen a square into other people's fields, so I'll take my turn at being the one who gets planted."
+Clark: "A hundred and sixty-eight, counted twice and clean, and I'll thank Noah to remember the seventy-two is on his books, not mine. And Graham: four links, the crown pays every grain, said out loud with six witnesses. Nobody needs to keep a record of your words now. I'll keep it for them, and the day the fourth link goes up I'll tear the page out myself."
 
-Silke: "Half it is, Your Majesty, and I'll take you at your word. Three squares on the desert edge, thirty from me, thirty from the crown, sixty into the pile. Reina planted F9 to F11 last year, and I'll finish the row she started."
+Clark collects 168 at 30% (Silke 12, Reina 54, Rich 30, Noah 72). Graham builds all four links of the Great Wall above Province 2, 160, paid by the crown alone. 370 of the works are still owed: the canals in Provinces 4, 5 and 6, the Province 2 Irrigation System, the Province 3 Reservoir and the Marble Pagoda.
 
-Reina: "Silke, ten. That's twice the lean rate, the sun shone, and it's exactly what you paid me last year, to the grain. I kept that book for three years and I can read it from this side too. Graham, eight squares at half, eighty from me and eighty from the crown. The coast gets wider, and it'll be paying your forty percent by spring."
+(Storyteller's note: For the record: Province 2's strip is open now that its Wall stands, but it has no square left to buy: the strip under the Wall is covered by Province 1's squares (C21, C23, D15, D17, D19). This year only Province 7 has squares it can buy, on Province 8's land. Provinces 1 to 6 have none.)
 
-Rich: "Silke, twenty it is, and with a smile. I told this table in the first year that rent rises with the land, and I said it from your chair, so I'd be a poor sort of man to forget it from this one. Your Majesty, half it is: six squares, ten a square from me, ten from the crown, a hundred and twenty into the pile, and every one of them paying tax at times three by next spring."
+Rich: "Ten it is, Lady Weber, and gladly. A good harvest is a good harvest, and I'd be a poor sort of farmer to haggle with the hand that fills the Pile. I'll only remind the table that when I held your chair I charged five on the same six squares of shore, so I'm the one paying double for the same land, and I'm smiling about it."
 
-Noah: "Silke, thirty, because every field shone and that's a fair rent for it. Graham, four squares at half, T18, T19, U18 and V18: forty from me, forty from the crown, eighty into the pile. I'll keep the rest for the auction, and everybody here knows which piece I'm after. Reina, you've changed chairs but my debt to you hasn't, and I haven't forgotten it."
+(Storyteller's note: For the record: Rich was the Gentry in Years 1 and 2, before new land opened in Year 4, so the rent he charged then was on no squares; Province 6's six squares were bought from Year 4 on.)
 
-New land this year, the crown paying half: Graham four squares for Province 1 (C21, C22, D21, D24, crown alone); Clark F12 to F16, the first of Province 2's strip; Silke E11 and E12 (F12, asked for by both, went to Clark, the earlier seat); Reina eight squares of sea; Rich six; Noah four. Rents to Silke: Reina 10, Rich 20, Noah 30. The crown has paid 250 toward other provinces' squares and stands at 12.5, with 15 of salaries declared.
+Noah: "Five squares, M17, N7, P7, R7 and P11, at five each from me is twenty-five, and Graham's fifteen a square makes seventy-five from the crown. That's a hundred into the Pile and a hundred more wheat every year from next year. Silke, you'll get your twenty. You asked for it in a good year, and two hundred and forty is a good year. I'll say it plainly though: only five was owed, and I'm paying the rest because it's fair, not because I'm scared of you. And Clark, the seventy-two is on my books, counted and paid."
 
-Clark: "Three for the Customs House, as always. It's a toll. I've got twenty-seven grain and five new squares, so I'm a spectator with a notebook this year. Noah, Silke, you each need one piece, and you can fight each other for the pile's benefit. I'll be writing down who paid what."
+Noah buys five squares for Province 7 (M17, N7, P7, R7, P11), paying 25; the crown pays 75. Rent: Reina pays Silke 5, Rich 10, Noah 20: 35 in all. Grain now: Reina 181, Clark 78.5, Rich 180.5, Noah 233.5, Silke 301.5, Paddy 67, Graham 295.5.
 
-Silke: "One lot, and everybody here knows which. Reina, I set the Jar high for six years and I'll pay whatever you set for it now, so name your price. The Deed starts at nine. It's paper with a seal on it, and I've heard that shouldn't go for the price of a bowl of noodles."
+Clark: "Graham, four links up and paid for. That page comes out of the other book, as promised, and the good book gets a fresh line in ink. Though I'll note, for the record, that the strip under my new Wall turns out to be Province 1's already, so I've been given a very fine roof over a field I can't buy. The Customs House is three again. It's a toll, and the Jar and the Bowl are your fight, Silke and Noah. I'm not paying to referee it."
 
-Paddy: "I'll be honest with the table: I'm the poorest man here bar the crown, so I'm bidding like it. A small go at the Customs House and the Deed, and nothing else. The last Brush in China starts at ten, because there's only the one, and whoever buys it knows what it's worth to them."
+Silke: "Everyone knows what I'm here for, so I won't pretend otherwise: I want one Jar, and I'll pay for it. Rich, Clark, Paddy, if you bid me up out of spite, three quarters of every grain goes into the Pile I hand out, so I'll see it again at harvest. You won't. My Deeds start at nine. They're good paper and I'm not giving them away."
 
-Reina: "Silke, you told me to set my price, and you set yours high for six years, so here it is: the Jar starts at three hundred. That's not spite. It's the same lesson you taught me from the other side of the counter. And Noah, I know which piece you're after. You still owe me, and I'm afraid this is how I'm collecting this year."
+Paddy: "I'll be honest with the table: I've sixty-seven grain, no field and no square to buy, so I'm bidding small this year and I'll not pretend otherwise. If a Customs House or a Vase goes cheap I'll take it gladly. If it doesn't, I'll clap for whoever pays. My Brush starts at eight. That's the last one I've got and I'll not give it away."
 
-Rich: "Noah, everybody at this table knows which piece you're after, and it happens to be the one I'm selling, so I'll say it plainly: the Bowl starts at sixty-one. Three-quarters of it goes to the pile, and it feeds us all. Silke, I'm wishing you luck on that Jar, Your Ladyship, though I'll stand in line for one myself."
+Reina: "Good harvest, full Pile, and I'm on Silke's old coast with a hundred and eighty-one, so let's be civil about it. The Jars open at thirty this year. Every set at this table ends in my shelf, and a Jar costs what the chair it buys is worth. Paddy, that last Brush is coming home to the silk fields, so save your breath on it, Clark."
 
-Noah: "I'm after one piece this year and I'll tell you my number for it, same as always: a hundred for the Bowl and not a grain more. I've got two hundred and one, I keep twenty back, and everything I spend past what the Bowl is worth only goes to fill the pile. Reina, if you've got a price in mind for standing aside, say it in front of everybody, and I'll tell you honestly whether I can pay it."
+Rich: "Fine pieces all round, and I'd love to take every one of them home, but a rice farmer bids what the rice will bear and not a grain more. As for my Bowl, Noah, it's the last stone in your wall, so I've priced it as one. Forty-five, and I'll shake the hand of whoever pays it."
 
-The auctions, settled on the limits: Clark's Customs House to Rich at 16 (Reina stopped at 15, Paddy at 10); Silke's Land Deed Scroll to Rich at 16 (Reina at 15); Paddy's Bamboo Brush, the last in stock, to Clark at 13 (Reina at 12); Reina's Dragon Jar unsold, since nobody met her minimum of 300 (Silke's limit was 125), so it must go up again next year at 2; Rich's Wooden Bowl to Reina at 101 (Noah stopped at 100; Reina's last 66 were a keep-from, to stop Noah); Noah's Vase to Rich at 16 (Reina at 15). Rich now holds a Bamboo Brush, Customs House, Land Deed Scroll and Vase, and needs only a Dragon Jar. Noah still needs a Wooden Bowl, and Silke a Dragon Jar.
+Noah: "Everyone knows what I need, so here are the numbers. I'm passing on the first four lots and bidding up to two hundred and ten on Rich's Bowl. That leaves me twenty-three and a half, which is the twenty the set asks for plus a little to spare. Anyone who pushes it up just to stop me should remember that three quarters of whatever I pay goes into the Pile and only a quarter to Rich. If you want to make me poorer, it'll cost you as much as me. My Vase goes up at eight, the same as always."
 
-Clark: "The last Brush in China, thirteen grain, on J12, which is where my last set started. Reina, one grain short, and for once that's in my favour. Write that one down yourself. And Reina, that Bowl at a hundred and one: three hundred on your Jar and sixty-six grain just to keep Noah out. I think you've just made yourself the most popular woman in the other book."
+(Storyteller's note: For the record: the Harvest Pile isn't the Gentry's own grain. Silke runs it, but it pays every province's harvest by the cards, so grain paid into it at auction doesn't come back to her more than to anyone else.)
 
-Reina: "A hundred and one for a wooden bowl. Noah, you named your number in front of everyone, and I'm afraid I can count. That's one grain, the same one Silke has beaten you by three times now. And look at the table this morning: Silke one Jar short, Rich one Jar short, and the only Jars in China sitting with me. Funny how a coast changes a woman's prospects."
+The auctions, lots 2 to 5: Rich buys Clark's Customs House for 15 (Reina stopped at 14, Paddy at 6), Silke's Land Deed for 15 (Reina stopped at 14, Clark at 9). Reina buys Paddy's last Bamboo Brush for 14 (Clark stopped at 13). Silke buys Reina's Dragon Jar for 35 (Rich stopped at 34). Silke's set is complete. Lots 6 (Rich's Bowl) and 7 (Noah's Vase) are still to come.
 
-Rich: "Sixteen, sixteen and sixteen, and I won all three by a single grain, so the gods have finally paid me back for the last three times. Reina, a hundred and one for my humble Bowl, you're too kind, and the rice fields thank you for every grain of the quarter. Noah, I'm sorry. I truly am, and I'll say so again next year when I mean it twice as much."
+Rich: "A Customs House and a Deed, fifteen apiece, and I thank Clark and Lady Weber for good honest goods. And my congratulations to Lady Weber on her Jar. Thirty-five! I stopped at thirty-four, which makes it six times now I've been beaten by exactly one grain. I'm starting to think the whole table can read my palm."
 
-(Storyteller's note: The unsold Dragon Jar must go up again next year at a minimum of 2 (an unsold lot reopens at 2), so its minimum can't be set higher next year.)
+Reina: "The last Brush in the empire comes home to the silk coast, for fourteen, one grain over Clark, which makes a nice change from one grain under. Silke, you paid thirty-five for a chair. I hope it's worth it, because the next Jar won't come any cheaper."
 
-## Salaries, at the end of the year
+Silke: "Thirty-five, one over Rich, and it's an odd number again. Graham, you've kept the chair warm and the Wall up, and I mean that, so the Gentry's seat and the Pile are yours now, with two hundred and ninety-five to run them. I'm taking the throne. Clark, keep your good book open, because the Reservoir in Province 3 goes on the first page."
 
-You declared 10 for the Official (Clark) and 5 for the Scholar (Paddy). The rules owe at least 5 each, every year. The crown's reserve is 12.5.
+Rich puts the Customs House on R21 and the Deed on R23; Reina puts the Brush on O22; Silke puts the Jar on K16. Then Silke, with a complete set, replaces Graham as Emperor after lot 5: every piece she held goes back to its stock (so Province 2 has 2 Customs Houses again, Province 4 a Brush, Province 6 four Bowls, Province 7 four Vases), she takes the crown's reserve, and Graham draws 60 and becomes the Gentry (Province 3, the Harvest Pile, the rent). Still to come: lot 6, Rich's Bowl (minimum 45), and lot 7, Noah's Vase (minimum 8). Graham, now a bidder, gives his limits on both.
 
-- Paying the minimum 10 leaves the crown 2.5; paying the declared 15 leaves it 2.5 in **debt**. The crown holds no realia to sell, so any shortfall is a debt: a player in debt can't fund works, buy land or give grain, every bag they receive pays the debt first, and a player in debt is a cause for revolt (Section 16).
-- Grain may be given or lent at any time (no deal is binding), so you may also ask anyone at the table for grain before you pay.
+(Storyteller's note: For the record: the crown's reserve goes with the throne, so Graham doesn't keep the 295.5; he draws 60 as the new Gentry.)
 
-Reply `move: salaries Official <n>, Scholar <n>` (and any request of the table), plus your say, aside and whisper as usual.
+## The board now (after Year 8's steps so far)
 
-**New land is open to you** this year (your card gives your numbers): squares you can buy now: C20, C23–C25, D20, D25–D26, E16–E22, E26, F26–F27, G27, H25–H27. Add `land <squares>; I pay <n>, asking the crown for <n>` to your move if you want any.
+- **Grain:** Reina 175.5, Clark 82, Rich 150.5, Noah 233.5, Silke 565.5, Paddy 70.5, **you 60**. **Harvest Pile:** 1162.5.
+- **Realia on the board:** Noah's Bamboo Brush on Q15; Noah's Customs House on P15; Noah's Land Deed Scroll on Q16; Rich's Bamboo Brush on R22; Noah's Dragon Jar on R15; Rich's Customs House on R21; Rich's Land Deed Scroll on R23; Reina's Bamboo Brush on O22.
+- **Still beside the board (unsold):** Clark: 2 Customs House; Graham: 2 Land Deed Scroll; Paddy: 1 Bamboo Brush; Reina: 3 Dragon Jar; Rich: 4 Wooden Bowl; Noah: 4 Vase.
+- **Population** x3. **Public works still owed:** 370.
+- **You hold:** no realia. **Still needed:** Customs House, Bamboo Brush, Dragon Jar, Wooden Bowl, Vase, and 20 grain.
+
+## Your move: this year's auctions, all at once
+
+There are 2 lots this year, sold in this order. Give your limits for every lot now; the Storyteller settles them one after another as rising auctions and narrates each climb. If you win a lot, you'll be asked where to place it.
+
+1. **`6:WB` Rich's Wooden Bowl** (4 in stock). Still needed by: Clark, Graham, Paddy, Reina, Noah. Minimum 2 unless Rich sets it higher; a ceiling under the minimum counts as a pass.
+2. **`7:VA` Noah's Vase** (4 in stock). Still needed by: Clark, Graham, Paddy, Reina, Rich. Minimum 2 unless Noah sets it higher; a ceiling under the minimum counts as a pass.
+
+**You still need:** Customs House, Bamboo Brush, Dragon Jar, Wooden Bowl, Vase. **Your grain:** 60. **Everyone's:** Reina 175.5, Clark 82, Rich 150.5, Noah 233.5, Silke 565.5, Paddy 70.5, Graham 60.
+
+- **pass** on a lot, or a **ceiling**: the most you'll pay for it.
+- **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.
+- Your limits are settled lot by lot, in order. If you've already won an earlier lot, a later limit above the grain you have left is cut to it.
+- Most lots draw one or two serious bidders; passing is normal.
+
+**Auctions drain the table.** Three quarters of every price goes to the Harvest Pile and only a quarter to the seller, so a bidding war makes everyone poorer: grain that would have paid tax and built the works. Settling a contested piece by a public deal before the auction (one of you stands aside for a favour, or for first claim on the next piece) is legitimate (rulebook Section 8).
 
 **Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
 
@@ -57,8 +76,11 @@ Reply `move: salaries Official <n>, Scholar <n>` (and any request of the table),
 Reply in exactly this format:
 
 ```
-move: <your choice>
+move:
+  6:WB: pass | ceiling <n>; keep from <name> up to <n> (optional)
+  7:VA: pass | ceiling <n>; keep from <name> up to <n> (optional)
 say: <what Graham says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Graham says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>
+if I drop out: <one short line, used for any lot you drop out of>
 ```

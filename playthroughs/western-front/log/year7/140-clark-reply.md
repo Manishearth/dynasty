@@ -1,10 +1,7 @@
-move: collect as declared (204 in all: Clark 8, Reina 4, Paddy 8, Silke 88, Rich 36, Noah 60), and Clark pays his own 8 first, in full, where everyone can see
-
-say: "Two hundred and four, counted twice, and my own eight on top of the pile so nobody can say the collector skimmed. Silke, eighty-eight. I know, the coast shone, and the sun sends a bill. Graham, it's all yours, and I wrote down what you said: 'stone above my own province.' I'll be in the book with a pencil when you get round to the four links above mine, because my strip stays shut until they're built, and a collector who can't buy a field is a collector with plenty of time to count."
-
-aside: "Every grain goes in honestly, because my best leverage this year is a clean record and a Wall nobody has built over my head. Graham's going to build his own Wall first, so I'm putting it on the table now that mine comes next, and I'm keeping my mouth shut about the five pieces I'll be bidding on."
-
+move: collect as declared
+say: "Thirty percent, a hundred and fifty-three, every grain counted and delivered: six from me, which I note I'm paying on a strip the crown won't let me plant. Silke, sixty-six; Noah, forty-five; Rich, twenty-seven; Reina, Paddy, three and six. And Your Majesty, I heard 'the north-east, all four links.' I'll be standing under the north stretch of that Wall when the last link goes in, so make sure it covers my roof as well as yours."
+aside: "I collect clean because a clean ledger is the only thing in this game nobody can bid away from me. Graham promised a Wall, and if Province 2 is still bare sky at year's end, that goes in the other book in ink, not pencil."
 whisper: none
 
 ---
-Ruling: legal. taxes(.40), 204 to the crown.
+Ruling: legal, 153 collected as declared. Public note: the four links Graham builds stand above Province 1 only; the four above Province 2 are a separate work (negotiated with Province 2), so Province 2's strip stays shut.

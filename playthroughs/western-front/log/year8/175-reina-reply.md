@@ -1,7 +1,7 @@
-move: 6:WB O20
-say: "A hundred and one for a wooden bowl. Noah, you named your number in front of everyone, and I'm afraid I can count. That's one grain, the same one Silke has beaten you by three times now. And look at the table this morning: Silke one Jar short, Rich one Jar short, and the only Jars in China sitting with me. Funny how a coast changes a woman's prospects."
-aside: "That Bowl cost me half my grain, and it was worth it, because Noah stays a peasant and I'm holding a piece of my own set. Now two players each need only a Dragon Jar and I'm the only seller, so whatever minimum I set next year decides who takes a chair."
+move: 4:BB O22
+say: "The last Brush in the empire comes home to the silk coast, for fourteen, one grain over Clark, which makes a nice change from one grain under. Silke, you paid thirty-five for a chair. I hope it's worth it, because the next Jar won't come any cheaper."
+aside: "Paddy has no Brushes left to sell, so this one is permanent, and it's my first stone on a set I'll build slowly. Silke finished on my Jar, as I knew someone would, and now I'm watching whose seat she takes and whether Noah's two-hundred-ten bid on the Bowl puts a second climber through the same door."
 whisper: none
 
 ---
-Ruling: legal; O20 free (Silke's Vase moved to K13 in Year 7). Aside: the unsold Jar must go up next year at a minimum of 2 (R: An unsold lot reopens at 2), so Reina can't set its minimum then; her next auctions prompt will say so (--floor 5:DJ).
+Ruling: legal. Brush on O22. "The last Brush in the empire": Paddy's stock of Brushes is empty after this lot (the board holds four Brushes; Silke's will go back to Province 4's stock when she takes the throne, so it isn't the last). Silke's climb comes right after this in the record; a note follows the swap.

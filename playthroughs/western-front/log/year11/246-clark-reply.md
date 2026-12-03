@@ -1,7 +1,11 @@
-move: land C17, C18, D18, E18; I pay 20, asking the crown for 60
-say: Fifteen of twenty, Noah, as declared. Four squares, C17, C18, D18 and E18: twenty from me and sixty from the crown. That finishes the ring above my wheat, and I've checked that it doesn't touch anybody's coast either. You've paid my salary every year for ten years, so you'll find yourself on the first page of the good book, in ink.
-aside: Twenty grain buys me eighty a year from next harvest on, which is the best trade on the table. And I still have a hundred and fifty-nine in my pocket for the auction where Rich needs only a Jar.
+move:
+  2:CH: minimum 3
+  3:LD: pass
+  4:BB: pass
+  5:DJ: pass
+  6:WB: pass
+  7:VA: pass
+say: H13 and H14 will do nicely, Paddy. Put the water where the most fields drink it, and I'll hold you to the rest of the sentence by morning. My Customs House opens at three, as it always has. It's a toll, not a fortune, and every grain of my quarter goes to the Pile tonight anyway. As for the rest, I'll sit on my hands and write down your prices, which as the whole table knows is my second-favourite hobby.
+aside: A man a hundred and thirty in the hole can't bid, so tonight the ledger does my bidding for me. Four Jars beside Reina's chair and Rich one Jar short means the next throne gets sold in the fourth lot, and I want every grain of it written down.
 whisper: none
-
----
-Ruling: legal. C17, C18, D18, E18 for Province 2; Clark 20, crown 60, as declared. "Every year for ten years": Noah has been Emperor in Years 2 to 4 and 9 to 11; colour, not corrected.
+if I drop out: Noted, in ink. Carry on.

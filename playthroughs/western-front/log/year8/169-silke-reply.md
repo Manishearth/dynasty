@@ -2,13 +2,13 @@ move:
   2:CH: pass
   3:LD: minimum 9
   4:BB: pass
-  5:DJ: ceiling 125
+  5:DJ: ceiling 161
   6:WB: pass
   7:VA: pass
-say: One lot, and everybody here knows which. Reina, I set the Jar high for six years and I'll pay whatever you set for it now, so name your price. The Deed starts at nine. It's paper with a seal on it, and I've heard that shouldn't go for the price of a bowl of noodles.
-aside: Rich has a hundred and eighteen and a half, the most of anyone else who needs a Jar, so a ceiling of a hundred and twenty-five can't be beaten. With the Jar I'm the Gentry with a full set, and Graham is sitting on twelve and a half in the treasury.
+say: "Everyone knows what I'm here for, so I won't pretend otherwise: I want one Jar, and I'll pay for it. Rich, Clark, Paddy, if you bid me up out of spite, three quarters of every grain goes into the Pile I hand out, so I'll see it again at harvest. You won't. My Deeds start at nine. They're good paper and I'm not giving them away."
+aside: "One-sixty-one is an odd number and leaves me well over the twenty I need after the Jar, so the only person who can outbid me is Rich, and he'd be emptying his barn for a piece he can't finish a set with. I'm passing on everything else, because tonight one lot matters and the rest of the board can sort itself out."
 whisper: none
-if I drop out: Then Reina's made her point. I'll be back for the next Jar with a full harvest behind me.
+if I drop out: "Then enjoy it. You paid the Pile for the privilege, and I run the Pile."
 
 ---
-Ruling: legal. Limits filed in bids/y8.json.
+Ruling: legal. Into bids/y8.json. Her say ("three quarters of every grain goes into the Pile I hand out, so I'll see it again at harvest. You won't") implies the Pile is hers: the Harvest Pile pays every province's harvest by the cards, not the Gentry's own purse (ruling at 008, "the Harvest Pile isn't Rich's grain"). A public note.
