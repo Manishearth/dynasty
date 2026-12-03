@@ -10,15 +10,24 @@
 
 ## At the table since your last turn
 
-Rich asks the customary 5 in rent; Silke and Paddy each pay it.
+Rents: Silke and Paddy each pay Rich 5.
 
-Clark: "Year 9, the Wall, as written in ink and not moved again. I'm asking fifty this once, because two canals now pay Silke and Paddy more in a year than the whole table had in Year 2, and I won't lay one link and call that a Wall. Ten links go up this year: Province 1 whole, Province 3 whole on Rich's quarter, and Reina, two of yours on ten a link, with the last two first in line next year. Silke, your ten goes in the mortar. I'm writing it down with your name on it."
+Clark: "Year 9, as written, and I'm reading it out myself. Four links of Wall go up this year, all four, on the desert side above Province 3. Rich's forty is counted, the crown lays the other hundred and twenty, and that's the first time a landlord's grain and mine have gone into the same stone. The rate goes to forty. Silke, you told me to bring Heaven's grain back as stone, so here it comes. Your coast pays now, and the Wall is what keeps swords off everyone's roof. Reina, Province 2 is next on the page, and Province 1 waits behind both of you. Nobody will say I walled my own fields first."
 
-Clark declares 50%. His one work: the Great Wall, ten links (Province 1's four, Province 3's four, Province 2's first two), 400: the crown 340, and he asks Rich for 40 and Reina for 20. The crown pays 5 a square on new land this year. Reina's salary 10.
+## Your move: Province 3's share of the Wall
 
-**Province 3's share of the Wall.** This year's work is the Great Wall, and it includes all four links above Province 3 (160). The Emperor asks Province 3 for 10 a link (40), the quarter you offered last year; the crown pays the other 120. Say what you'll pay toward Province 3's four links (you have 206.5). Nobody can force a share. With all four standing, your strip below the Wall opens for new land from this year's works step.
+The crown's one work this year is all four links of the Great Wall above Province 3, 160 in all. Clark has written the split as you offered it in Year 8: you pay 10 a link, 40 in all, and the crown pays the other 120. A province's share of a negotiated work is its own to agree; nobody can make you pay it.
 
-Reply with `move: pay <n> toward Province 3's links` (or what you'll do instead).
+Once all four links stand, Province 3's strip opens to new land, this year: you'll get the list of squares you can buy straight after the Wall goes up.
+
+Reply in exactly this format:
+
+```
+move: pay <n> toward the Wall above Province 3 | <anything else you do>
+say: <what Rich says out loud to the whole table, a line or two>
+aside: <one or two sentences, no more, to the camera>
+whisper: <"none", or "To <name>: ...">
+```
 
 **Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
 

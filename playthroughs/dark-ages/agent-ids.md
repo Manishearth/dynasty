@@ -130,41 +130,54 @@ Launched fresh for every seat by the Chapter 4 Storyteller (started by the Direc
 | 6 Rice Peasant | Paddy | `a3a1b8aecb4cc95d1` |
 | 8 Warlord | Rob | `ac6970d6b6405d5dd` |
 
-## Chapter 5 (Years 9-10), the heavy works
+## Chapter 5 (Years 9–10), the replay
 
-Launched fresh for every seat by the Chapter 5 Storyteller (started by the Director), each launch carrying the Chapter 5 `direction.md`.
-
-| Seat | Player | Agent id |
-|---|---|---|
-| 5 Silk Peasant | Silke | `a0c69a25891d43068` |
-| 3 Gentry | Rich | `a10de38e61ab34839` |
-| 1 Emperor | Clark | `a7556da7bb5232a68` |
-| 2 Official | Reina | `adf19deeefc9ae3ba` |
-| 6 Rice Peasant | Paddy | `a13e5f6ba2c5de61f` |
-| 8 Warlord | Rob | `a06e98af1583e7c3d` |
-
-## Chapter 6 (Years 11-12), the last works
-
-Launched fresh for every seat by the Chapter 6 Storyteller (started by the Director), each launch carrying the Chapter 6-7 `direction.md`.
+Launched fresh for every seat by the Chapter 5 replay Storyteller (started by the Director), each launch carrying the Chapter 5 replay `direction.md`.
 
 | Seat | Player | Agent id |
 |---|---|---|
-| 5 Silk Peasant | Silke | `a99e65274c16f48b8` |
-| 3 Gentry | Rich | `a46a7186b86c5a9e6` |
-| 1 Emperor | Clark | `a7b96f401ee318863` |
-| 2 Official | Reina | `a07c62864837de95c` |
-| 6 Rice Peasant | Paddy | `a5840758d831d1014` |
-| 8 Warlord | Rob | `a79277ab827619950` |
+| 5 Silk Peasant | Silke | `a669379c9c1de5742` |
+| 3 Gentry | Rich | `aef65f8261d75f09b` |
+| 1 Emperor | Clark | `afce3afa85d1a813e` |
+| 2 Official | Reina | `a9c2f968b1cfb5981` |
+| 6 Rice Peasant | Paddy | `ab7d2e86c9ea5493e` |
+| 8 Warlord | Rob | `a8de9355a6be77e25` |
 
-## Chapter 7 (Years 13-14), the last chapter
+## Chapter 6 (Years 11–12), the replay
 
-Launched fresh for every seat by the Chapter 7 Storyteller (started by the Director), each launch carrying the Chapter 6-7 `direction.md`.
+Launched fresh for every seat by the Chapter 6 Storyteller (started by the Director), each launch carrying the Chapters 6–7 `direction.md` and asking first for the Years 9–10 diary (159–164); the same agents play Years 11–12.
 
 | Seat | Player | Agent id |
 |---|---|---|
-| 5 Silk Peasant | Silke | `ab126649118eaded9` |
-| 3 Gentry | Rich | `aa1c9e3217f593f5e` |
-| 1 Emperor | Clark | `a7b19abf35f54062e` |
-| 2 Official | Reina | `ad76b9203faacb250` |
-| 6 Rice Peasant | Paddy | `a72d7e744aafd127d` |
-| 8 Warlord | Rob | `a952a5eb7e1c3c209` |
+| 1 Emperor | Clark | `a9980fed9f2898fc7` |
+| 2 Official | Reina | `a4a1044e71d0d84cd` |
+| 3 Gentry | Rich | `a12b0873033ec89a0` |
+| 5 Silk Peasant | Silke | `ad2e3171ed61db6b3` |
+| 6 Rice Peasant | Paddy | `a9f7e428988a4fc23` |
+| 8 Warlord | Rob | `adb345eb7b46fe374` |
+
+## Chapter 6, Year 12 (the replay)
+
+Launched fresh for every seat by the Year 12 Storyteller (started by the Director) at their first Year 12 turn (178–184), each launch carrying the Chapters 6–7 `direction.md`; the same agents wrote the Years 11–12 diaries (185–190).
+
+| Seat | Player | Agent id |
+|---|---|---|
+| 5 Silk Peasant | Silke | `adc7757d85709acf4` |
+| 3 Gentry | Rich | `a96015f1f90cba51e` |
+| 1 Emperor | Clark | `abcd7e1c830388d01` |
+| 2 Official | Reina | `a94a536fec89225db` |
+| 6 Rice Peasant | Paddy | `aeed1c7c7b6a295e5` |
+| 8 Warlord | Rob | `ab1353f56fb62fb84` |
+
+## Chapter 7 (Years 13–14), the replay
+
+Launched fresh for every seat by the Chapter 7 Storyteller (started by the Director) at their first Year 13 turn (191–196), each launch carrying the Chapters 6–7 `direction.md`; the same agents played Year 14 by follow-up (197–200) and wrote the Years 13–14 diaries (201–206).
+
+| Seat | Player | Agent id |
+|---|---|---|
+| 5 Silk Peasant | Silke | `a6f69b796f0b871dd` |
+| 3 Gentry | Rich | `ac42a46caf8ec4502` |
+| 1 Emperor | Clark | `a033ad5980514cce4` |
+| 2 Official | Reina | `ad96c25c257cc0a0a` |
+| 6 Rice Peasant | Paddy | `a877937c849d01e98` |
+| 8 Warlord | Rob | `a1f377d694f4c8e5a` |

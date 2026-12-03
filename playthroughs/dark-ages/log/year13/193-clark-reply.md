@@ -1,0 +1,7 @@
+move: tax 30%; build Province 2 Irrigation System (split: the crown pays all 30, Reina 0); salaries Official 10; land: the crown pays the full 20 on every square any province buys this year; no squares for Province 1, as none are left to buy
+say: "Thirty percent, the same as in the fat years and the same as in the lean. I said I wouldn't cut it while I'm building, and the Irrigation goes in this year, as written. Reina, keep your forty-three. The crown pays all thirty, because you've paid for this dynasty's stone once already, and that's on the credit side in my hand. One work is left after this, and that's the Pagoda, alone in its year, the way I wrote it in Year 11. And this year the crown pays all twenty on any square of new land, so nobody can say this Emperor sat on 860 and wouldn't fund a field."
+aside: "A crown with eight hundred in the drawer and a single twenty-grain work still owed has nothing left to haggle over, so I'm spending it where people will remember it: Reina's fields and everybody's new land. One stone a year, and I'll be in this chair when the Pagoda goes up."
+whisper: none
+
+---
+Ruling: tax 30% (315); the one project is the Province 2 Irrigation System, all 30 from the crown (the crown may build a negotiated work alone), so Reina isn't asked for a share; land: the crown pays all 20 of every square; salaries Reina 10. Silke's 3 for the reading isn't named this year, so it isn't paid. Agent launched fresh (193).

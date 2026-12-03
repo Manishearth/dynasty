@@ -1,7 +1,7 @@
-move: land G9, G10, G11; I pay 45, asking the crown for 15
-say: "Three squares under the new stone, Your Majesty: G9, G10 and G11. Forty-five from the Gentry and the crown's five a square, which is fifteen, and I'll take it gratefully. Nine years I've paid into that pile and taken nothing out of the ground. From next year Province 3 finally puts something back."
-aside: "Sixty grain of land that grows sixty a year, and I'm only paying forty-five of it, so it's paid for before the next drought arrives. I'm watching that lad of Rob's on L11, because new fields are just more grain for him to eat, and some of this granary is going on swords soon."
+move: land F9; I pay 10, asking the crown for 10
+say: "One square at F9, Majesty, and I'll gladly take the crown's ten on it. It's the first furrow Province 3 has ploughed under any Emperor, and it lies behind the stone we've just laid together. Next year I'll have a harvest to pay into the pile, not just rent to collect, and that's how a Gentry ought to live."
+aside: "Ten grain of mine for twenty a year, every year, behind a Wall I helped pay for. That's the first time this strip has earned me anything, and the ring opens wider next year, so I mean to keep buying it a square at a time."
 whisper: none
 
 ---
-Ruling: G9, G10, G11 for Province 3 (the strip, now open): Rich 45, the crown 15.
+Ruling: one square F9 on Province 3's strip: Rich 10, the crown 10.

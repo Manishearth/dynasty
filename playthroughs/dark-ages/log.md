@@ -80,45 +80,51 @@ Every message the Storyteller sent and every reply, in order. Played in two-year
 | 132 | Paddy | Land: T16, U16, V16-V18 (87.5; crown 12.5) | log/year8/132 | 13600 |
 | 133 | Rob | March under his no-raid disaster: W3 to J14 | log/year8/133 | 16181 |
 | 134–139 | all six | Chapter 4 diaries (Years 7–8); chapter title "Fat Year or Thin" | log/year8/134–139 | 18399, 13858, 14306, 17346, 14517, 16947 |
-| 140 | Silke | Launch (Chapter 5); reads The Emperor's Share; Silke and Paddy pay the crown 10 each | log/year9/140 | 8509 |
-| 141 | Rich | Launch; harvest, rent 5 each | log/year9/141 | 9418 |
-| 142 | Clark | Launch; crown: 50%, the Great Wall ten links (400: crown 340, Rich 40, Reina 20), land 5/square | log/year9/142 | 11594 |
-| 143 | Reina | Launch; collects 50% (315); pays Province 2's 20 | log/year9/143 | 9680 |
-| 144 | Rich | Pays 40 for Province 3's four links; the Wall built | log/year9/144 | 11197 |
-| 145 | Rich | Land: G9-G11 on the strip (45; crown 15) | log/year9/145 | 13123 |
-| 146 | Silke | Land: H25-H28, J28, K28 (114; crown 6) | log/year9/146 | 11430 |
-| 147 | Paddy | Launch; land: T15, U15, V15, V19, V20 (97.5; crown 2.5, the smallest part) | log/year9/147 | 10728 |
-| 148 | Rob | Launch; march: W1 takes Rich's CH to L8, W2 raids Paddy, W3 raids Reina | log/year9/148 | 11967 |
-| 149 | Clark | Salaries: Reina 5 (5 promised), Silke 2.5; reserve 0 | log/year9/149 | 14700 |
-| 150 | Silke | Reads The Canal Gives Way; canals hold (2 each to the crown); disasters: Reina 0, Rich 88, Rob 48.5 | log/year10/150 | 14130 |
-| 151 | Rich | Harvest, rent 5 each | log/year10/151 | 16165 |
-| 152 | Clark | Crown: 30%, Reina's 5 paid, the last two Wall links (crown 60, Reina 20), land 10/square, E19-E22 for Province 1 | log/year10/152 | 18267 |
-| 153 | Reina | Collects 30% (271.5); pays 20; the Great Wall whole | log/year10/153 | 13003 |
-| 154-158 | Clark, Reina, Rich, Silke, Paddy | Land, asked at once: E19-E22 (crown 80); F11 (10/10); F9, F10, F12, E12 (40/40, after the F11 clash); eight for Silke (120/40); five for Paddy (75/25) | log/year10/154-158 | 19889, 14877, 18463+19253, 16906, 14402 |
-| 159 | Rob | March: raids Rich, Paddy, Reina 5 each; Reina sells her Bowl back and falls 1 into debt | log/year10/159 | 15914 |
-| 160 | Clark | Salaries: Reina 10 (clears the debt), Silke 3; reserve 17.5 | log/year10/160 | 22097 |
-| 161-166 | all six | Chapter 5 diaries (Years 9-10); chapter title "Counted Into the Mortar" | log/year10/161-166 | 22830, 16894, 20929, 18727, 16217, 17016 |
-| 167 | Silke | Launch (Chapter 6); reads Fortune and Misfortune: good harvest, x2; disasters Reina 4, Paddy 10, Rob no raids on 5-7 | log/year11/167 | 9054 |
-| 168 | Rich | Launch; harvest (the pile goes to -40), rent 5 each | log/year11/168 | 10159 |
-| 169 | Clark | Launch; crown: 30% (408), the Province 3 Reservoir (crown 60, Rich 20), the crown pays 20 a square on land; names the order: canal, Irrigation, Pagoda | log/year11/169 | 11933 |
-| 170 | Reina | Launch; collects 30% (408); land E11, F13, F14 (crown 60) | log/year11/170 | 11123 |
-| 171-174 | Clark, Rich, Silke, Paddy | Land, asked at once: E23, E24, F26, F27 (crown 80); Rich pays 20 for the Reservoir, E13 (crown 20); eight for Silke (crown 160); five for Paddy (90/10) | log/year11/171-174 | 14278, 12644, 12318, 10644 |
-| 175-179 | Reina, Rich, Silke, Paddy, Rob | Auctions (Rob launched): the pile's Wooden Bowl, Reina 12, Rich 12, Silke 3 (keep from Rich 15) | log/year11/175-179 | 13984, 15383, 15139, 13291, 11945 |
-| 180-182 | Reina, Rich, Reina | Live raise: Reina 15, Rich passes; Reina wins at 12, places it on J16 | log/year11/180-182 | 15807, 17337, 16630 |
-| 183 | Rob | March: W1 J9 raids Rich, W3 I15 raids Reina (one step from her Bowl); salaries Reina 10, Silke 3; reserve 142.5 | log/year11/183 | 15518 |
-| 184 | Silke | Reads Steady Weather: average, x2, no disasters | log/year12/184 | 17212 |
-| 185 | Rich | Harvest (the pile goes to -1313), rent 5 each | log/year12/185 | 19482 |
-| 186 | Clark | Crown: 20% (324), both sections of the Province 1 canal (crown 80), land 20 a square, E25, E26, F28 (60) | log/year12/186 | 17822 |
-| 187-191 | Reina, Rich, Silke, Paddy, Rich | Collect 20% (324); land E14, E15 (crown 40); Rich's E14 to Reina; six for Silke (108/12); five for Paddy (90/10); Rich buys a soldier on I8 | log/year12/187-191 | 19244, 21587, 19349, 15830, 22289 |
-| 192 | Rob | March: W1 J10 raids Rich, W2 P21 raids Silke, W3 takes Reina's Bowl to M16; salaries Reina 10, Silke 3; reserve 426.5 | log/year12/192 | 19008 |
-| 193-198 | all six | Chapter 6 diaries (Years 11-12); chapter title "The Ink Holds" | log/year12/193-198 | 19767, 20837, 24090, 21184, 17469, 19935 |
-| 199 | Silke | Launch (Chapter 7); reads Bad Harvest: bad, x2, no disasters | log/year13/199 | 9808 |
-| 200 | Rich | Launch; harvest (the pile goes to -2888), rent 5 each | log/year13/200 | 10747 |
-| 201 | Clark | Launch; crown: 20% (356), the Province 2 Irrigation System (crown 30), land 20 a square, none for Province 1 | log/year13/201 | 12700 |
-| 202-204 | Reina, Silke, Paddy | Reina (launch) collects 20% (356), agrees to the Irrigation on G13-G14, land D15, D16, E16, F15, F16 (crown 100); ten for Silke (crown 200); five for Paddy (Paddy launched; 90/10) | log/year13/202-204 | 11627, 12531, 10680 |
-| 205 | Rob | Launch; march: W1 K10 raids Rich, W2 P20 raids Silke, W3 I17 raids Province 1 (10, toll 5); salaries Reina 10, Silke 3; reserve 654.5 | log/year13/205 | 12873 |
-| 206 | Silke | Reads the Utility Tax: average, x2; Provinces 2, 3, 5, 6 pay the crown 4 each, Rob 2 (18) | log/year14/206 | 14956 |
-| 207 | Rich | Harvest (the pile goes to -4993), rent 5 each | log/year14/207 | 13821 |
-| 208 | Clark | Crown: 20% (458), the Marble Pagoda on G22 (crown 20) | log/year14/208 | 16820 |
-| 209 | Reina | Collects 20% (458); the Marble Pagoda built: every owed work stands, the game ends (survival) | log/year14/209 | 14625 |
-| 210-215 | all six | Chapter 7 diaries (Years 13-14), the closing entries | diaries/ | Clark 17845, Reina 15366, Rich 15067, Silke 16548, Paddy 13269, Rob 14794 |
+| 140 | Silke | Launch; reads The Emperor's Share, x2; Silke and Paddy pay Clark 10 each | log/year9/140 | 9603 |
+| 141 | Rich | Launch; rent 5 each | log/year9/141 | 10483 |
+| 142 | Clark | Launch; crown: 40%, all four Province 3 Wall links (Rich 40, crown 120), land 10 of 20, C25 for Province 1, Reina 10, Silke 3 | log/year9/142 | 12474 |
+| 143 | Reina | Launch; collects 40% (252); asks for the Province 2 Wall in Year 10 with her quarter | log/year9/143 | 10632 |
+| 144 | Rich | Pays 40 toward the Province 3 Wall | log/year9/144 | 12152 |
+| 145 | Rich | Land: F9 on Province 3's strip (Rich 10, crown 10) | log/year9/145 | 14136 |
+| 146 | Silke | Land: A29, S28 (Silke 20, crown 20) | log/year9/146 | 12393 |
+| 147 | Paddy | Launch; land: N8, Q5, Q7, S3 (Paddy 70, crown 10) | log/year9/147 | 11272 |
+| 148 | Rob | Launch; march: W1 takes Rich's CH to K8, W2 raids Paddy R22, W3 raids Reina I14 | log/year9/148 | 12745 |
+| 149 | Silke | Reads The Canal Gives Way; Silke and Paddy pay Clark 2; disasters #3 Rich 85.5, Rob 48.5 | log/year10/149 | 14765 |
+| 150 | Rich | Rent 5 each | log/year10/150 | 16681 |
+| 151 | Clark | Crown (after a note to Clark): 40%, the last eight Wall links as one work (Reina 40, crown 280), land 10 of 20, Reina 10, Silke 3 | log/year10/151 | 17114 |
+| 152 | Reina | Collects 40% (306); pays 40 for the Province 2 Wall | log/year10/152 | 13888 |
+| 153 | Reina | Land: E13 (Reina 10, crown 10) | log/year10/153 | 15633 |
+| 154 | Rich | Land: E11 (Rich 10, crown 10) | log/year10/154 | 18688 |
+| 155 | Silke | Land: S26, U26, U28 (Silke 45, crown 15) | log/year10/155 | 17340 |
+| 156 | Paddy | Land: M6, O3, O5, Q1 (Paddy 70, crown 10) | log/year10/156 | 14690 |
+| 157 | Clark | Land for Province 1: C21, C23, D17 (crown 60) | log/year10/157 | 19193 |
+| 158 | Rob | March: W1 raids Rich K9, W2 Paddy Q21, W3 Reina H14 (Reina sells her Bowl back, debt 1, cleared by salary) | log/year10/158 | 16892 |
+| 159–164 | all six | Chapter 6 launches (fresh agents); the Chapter 5 diaries (Years 9–10); `seen all` | log/year10/159–164 | 10525, 9939, 10352, 9562, 9527, 9508 |
+| 165 | Silke | Reads Fortune and Misfortune (good, x2); disasters Reina 4, Paddy 10, Rob no raids on 5-7 | log/year11/165 | 11216 |
+| 166 | Rich | Rent 5 each (the harvest leaves the pile at 77.5) | log/year11/166 | 12204 |
+| 167 | Clark | Crown: 30%, both Province 1 canal sections (80, crown), D15 and C19 for Province 1 (40), land 10 of 20, Reina 10, Silke 3 | log/year11/167 | 13842 |
+| 168 | Reina | Collects 30% (312) | log/year11/168 | 12155 |
+| 169 | Silke | Land: U24 (Silke 15, crown 5) | log/year11/169 | 13669 |
+| 170 | Paddy | Land: M2, O1, S1, U1 (Paddy 70, crown 10) | log/year11/170 | 12739 |
+| 171–175 | Reina, Rich, Silke, Paddy, Rob | Auction ceilings for the pile's Wooden Bowl (bids/y11.json): Reina 6, Rich 10, Silke 5 or 25 to keep it from Rich; Paddy and Rob pass | log/year11/171–175 | 14447, 15163, 15839, 15344, 12686 |
+| 176 | Silke | Wins the Bowl at 11, places it on O25 | log/year11/176 | 16889 |
+| 177 | Rob | March: W1 raids Rich J9, W2 to R22, W3 raids Reina H15 | log/year11/177 | 15872 |
+| 178 | Silke | Reads Steady Weather (average, x2, no disasters); fresh agent | log/year12/178 | 10586 |
+| 179 | Rich | Rent 5 each (said the crown held 346; noted 501); fresh agent | log/year12/179 | 12089 |
+| 180 | Clark | Crown: 30%, the Province 3 Reservoir (Rich 20, crown 60), land 10 of 20, Reina 10, Silke 3; fresh agent | log/year12/180 | 14393 |
+| 181 | Reina | Collects 30% (312); fresh agent | log/year12/181 | 12335 |
+| 182 | Rich | Pays his 20; the Province 3 Reservoir is built on K16:L18 | log/year12/182 | 14011 |
+| 183 | Paddy | Land: Q3, S5, U3, M4 (Paddy 70, crown 10); fresh agent | log/year12/183 | 12678 |
+| 184 | Rob | March: W1 takes Rich's Jar I8 to H7, W2 Q23 (toll 5, raid Paddy 5), W3 raids Reina 5 on H16 (note: palaces 4 rounds); fresh agent | log/year12/184 | 13618 |
+| 185–190 | all six | The Chapter 6 diaries (Years 11–12); `seen all` | log/year12/185–190 | 16356, 13906, 15491, 13088, 13896, 14584 |
+| 191 | Silke | Reads Bad Harvest; fresh agent | log/year13/191 | 10795 |
+| 192 | Rich | Rent 5 each (aside counts the 30 twice: note); fresh agent | log/year13/192 | 12006 |
+| 193 | Clark | Crown: 30%, the Province 2 Irrigation (crown's 30), land at the crown's full 20; fresh agent | log/year13/193 | 14190 |
+| 194 | Reina | Collects 30% (315); the Irrigation is built on G12:G13; fresh agent | log/year13/194 | 12067 |
+| 195 | Paddy | Land: K1, K3, K5 (Paddy 50, crown 10); fresh agent | log/year13/195 | 12174 |
+| 196 | Rob | March: W1 raids Rich 5 on I9, W2 raids Silke 5 on P24, W3 H17 (toll 5, raid Clark 10); fresh agent | log/year13/196 | 13693 |
+| 197 | Silke | Reads the Utility Tax (utility tax 18 to the crown) | log/year14/197 | 13747 |
+| 198 | Rich | Rent 5 each | log/year14/198 | 14890 |
+| 199 | Clark | Crown: 30%, the Marble Pagoda alone (crown's 20), land at 20 | log/year14/199 | 18030 |
+| 200 | Reina | Collects 30% (363); the Marble Pagoda is built on G21: every work stands, the game ends (§18) | log/year14/200 | 14738 |
+| 201–206 | all six | The Chapter 7 diaries (Years 13–14); `seen all` | log/year14/201–206 | 15382, 16362, 19162, 15526, 14217, 15571 |

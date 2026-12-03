@@ -1,12 +1,14 @@
 {
  "step": 1,
- "lots": [{"lot": "0:WB", "min": 2}],
+ "lots": [
+  {"lot": "0:WB", "min": 2}
+ ],
  "bids": {
-  "Reina": {"0:WB": {"ceiling": 12}},
-  "Rich": {"0:WB": {"ceiling": 12}},
-  "Silke": {"0:WB": {"ceiling": 3, "keep": {"Rich": 15}}},
+  "Reina": {"0:WB": {"ceiling": 6}},
+  "Rich": {"0:WB": {"ceiling": 10}},
+  "Silke": {"0:WB": {"ceiling": 5, "keep": {"Rich": 25}}},
   "Paddy": "pass",
   "Rob": "pass"
  },
- "note": "Ceilings from 175-179; the pile's lot opens at 2."
+ "note": "Ceilings from 171-175; the Harvest Pile's Wooden Bowl (sold back by Reina in Year 10), minimum 2."
 }

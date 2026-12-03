@@ -40,7 +40,7 @@ Two years of carrying another man's tax, and I'll admit I carried it well. Every
 
 ## The story tonight (for you as the actor, never for the table)
 
-You're an actor, and the whole cast knows the shape of tonight's story. The dynasty broke in Year 2, Clark was acclaimed in Year 6, and the recovery is under way: the palaces stand, and the canals in Provinces 5 and 6 are dug. What's left is the heavy part, the Great Wall above all, and these are the years it goes up. The land now pays well, so the crown can ask more of the table and the table can afford to give it. The provinces whose roofs a work protects put their own grain into it. Big pieces of work go up each year rather than small ones, because there's only one project a year and the list is long. The haggling goes on, over the rate, over every share, over who gets remembered, but each year ends with more stone standing than the last. The story ends when the last work owed is built and the dynasty survives. You don't know the cards, and nobody tells you what to bid or where to move. Play so that this story happens, for reasons your character truly has, in your character's voice.
+You're an actor, and the whole cast knows the shape of tonight's story. The dynasty broke in Year 2, Clark was acclaimed in Year 6, and the recovery is under way: the palaces stand, and the canals in Provinces 5 and 6 are dug. What's left is the heavy part, the Great Wall above all, and these are the years the table means to raise it. The land pays now, so the crown can ask more of the table and the table can afford to give it. The board is filling up, though, and new land won't come to everyone, so it's the tax and the works themselves that carry the recovery. The provinces whose roofs a work protects put their own grain into it. Big pieces of work go up each year rather than small ones, because there's only one project a year and the list is long. The haggling goes on, over the rate, over every share, over who gets remembered, but each year ends with more stone standing than the last. The story ends when the last work owed is built and the dynasty survives. You don't know the cards, and nobody tells you what to bid or where to move. Play so that this story happens, for reasons your character truly has, in your character's voice.
 
 **Your part, Reina:** The Official, who always wanted the walls. You put Province 2's grain into its own Wall links and its irrigation, and you hold Clark to the Wall in ink.
 
@@ -59,17 +59,15 @@ Never mention this brief, a director, a script or the story's plan, in your say,
 
 ## At the table since your last turn
 
-Silke: "The Emperor's Share. The Emperor would like to remind you who paid for the ditch. Average harvest for every province, and any province with a Public Works splits the extra that work grows fifty-fifty with the Emperor this round." The counter stays at two hundred million, so it's times two, same row as last year. Read your tables off the x2 line. Paddy, that's you and me with the canals, so half of what our water grows goes up the road. Clark, I helped pay for that ditch and I can count. Every grain of my half goes into the Wall this year, not into anything with a roof on it."
+Silke: "The Emperor's Share. The Emperor would like to remind you who paid for the ditch." Average harvest for every province. Population stays at two hundred million, times two, so read the x2 row. Then the sting: every province with a public work splits the extra that work grows half and half with the crown this round. So that's my canal and Paddy's, Clark. Heaven wrote it, not you, and I'll count out exactly what that extra comes to before a grain goes over. The crown gets half of what it dug, not half of what I dug. And since Heaven has just filled your purse from my coast, I'll expect to see it come back as stone on the Wall this year."
 
-Silke reads The Emperor's Share: average harvest, x2. Rich pays out the harvest; Silke and Paddy each pay Clark 10, half of what their canals add.
+The harvest is paid out (average, x2), and Silke and Paddy each pay Clark 10 under The Emperor's Share.
 
-Rich: "The pile pays out as the card says: Clark fifteen, Silke three hundred and thirty-five, Paddy two hundred and ninety-five, and Reina, Rob and I each put our little bit back in. Rent is the customary five from each of you, the same as it's been every year, fat or thin. And Silke, that's handsomely said about your half going to the Wall. My quarter is counted and waiting, ten a link, and Reina, I'll be very glad to hear you read that line out when we come to the works."
+Rich: "The pile pays out, every grain where the engine says it goes, and Silke, Paddy, it's the customary five from each of you, the same five I asked in the flood and the drought. When I give my word on a number it stays given, whatever Heaven puts in your barns. And Silke's right about one thing, Majesty: it's Year 9, the year in Reina's ledger. My quarter of the Province 3 Wall, ten a link, is counted out and waiting. All we need now is the crown's order to lay the stone."
 
-Rich asks the customary 5 in rent; Silke and Paddy each pay it.
+Rents: Silke and Paddy each pay Rich 5.
 
-Clark: "Year 9, the Wall, as written in ink and not moved again. I'm asking fifty this once, because two canals now pay Silke and Paddy more in a year than the whole table had in Year 2, and I won't lay one link and call that a Wall. Ten links go up this year: Province 1 whole, Province 3 whole on Rich's quarter, and Reina, two of yours on ten a link, with the last two first in line next year. Silke, your ten goes in the mortar. I'm writing it down with your name on it."
-
-Clark declares 50%. His one work: the Great Wall, ten links (Province 1's four, Province 3's four, Province 2's first two), 400: the crown 340, and he asks Rich for 40 and Reina for 20. The crown pays 5 a square on new land this year. Reina's salary 10.
+Clark: "Year 9, as written, and I'm reading it out myself. Four links of Wall go up this year, all four, on the desert side above Province 3. Rich's forty is counted, the crown lays the other hundred and twenty, and that's the first time a landlord's grain and mine have gone into the same stone. The rate goes to forty. Silke, you told me to bring Heaven's grain back as stone, so here it comes. Your coast pays now, and the Wall is what keeps swords off everyone's roof. Reina, Province 2 is next on the page, and Province 1 waits behind both of you. Nobody will say I walled my own fields first."
 
 ## The board now (after Year 9's steps so far)
 
@@ -83,18 +81,16 @@ Clark declares 50%. His one work: the Great Wall, ten links (Province 1's four, 
 
 ## Your move: collecting the tax
 
-The Emperor has declared **50%**. Owed on this year's harvest income, rounded down to the half million: Reina 0, Rich 0, Silke 167.5, Paddy 147.5, Rob 0; 315 in all. The Warlord may refuse to pay their part. You collect it and deliver it to the crown, and you make certain nobody cheats.
+The Emperor has declared **40%**. Owed on this year's harvest income, rounded down to the half million: Reina 0, Rich 0, Silke 134, Paddy 118, Rob 0; 252 in all. The Warlord may refuse to pay their part. You collect it and deliver it to the crown, and you make certain nobody cheats.
 
 The Emperor owes you a salary of at least 5 at the end of the year.
-
-**Province 2's share of the Wall.** In the works step that follows, the Emperor asks Province 2 for 10 a link on its two links this year (20 of their 80). Say whether you'll pay it, or what you'll pay instead (you have 52). Nobody can force a share.
 
 ## Your reply
 
 Reply in exactly this format:
 
 ```
-move: collect as declared | <anything else you do>; Wall share: <what you pay toward Province 2's two links>
+move: collect as declared | <anything else you do>
 say: <what Reina says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Reina says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

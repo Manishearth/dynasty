@@ -1,7 +1,7 @@
-move: land H25, H26, H27, H28, J28, K28; I pay 114, asking the crown for 6
-say: Six squares, a hundred and twenty. I pay a hundred and fourteen and the crown pays one a square, six. Clark, you offered thirty and you've got thirty-one in the purse with Reina's ten still to pay, so I'm not taking it. Fair point on the two grain, Storyteller: it was twenty-one. That's still not a purse, it's a pocket. Write the six down as the crown's share anyway, and next year, with ten links of Wall standing, I'll remember who laid the mortar.
-aside: That's twenty-two squares of coast. They'll be paying back a hundred and twenty a year from next harvest, and the crown still has enough left to pay its Official. I want a crown that can afford the last two hundred and ninety, not one that bankrupts itself handing me five-grain coins.
+move: land A29, S28; I pay 20, asking the crown for 20
+say: Four links of stone above Province 3, Rich's forty and the crown's hundred and twenty, and that's the first year I've paid a hundred and thirty-four and could actually see where it went. So, two squares: A29 at the north end and S28 at the south, ten each from me and ten each from the crown, as offered. That's twenty from me, twenty from you, Clark, and each square is back in my barn next harvest. Reina, I heard Province 2 for Year 10. Rich got his date and kept it, so yours had better hold as well.
+aside: I take the crown's half and no more, because Clark still has the Province 2 Wall to pay for and I want that purse full. S28 is the one I'm watching, since Rob's soldier is standing on S23 and that ink is barely dry.
 whisper: none
 
 ---
-Ruling: H25-H28, J28, K28 for Province 5: Silke 114, the crown 6 (1 a square), nothing owed.
+Ruling: two squares of sea, A29 and S28: Silke 20, the crown 20. Silke sits before Paddy in table order, so S28 is hers if both asked for overlapping squares.

@@ -1,0 +1,7 @@
+move: read
+say: "The Canal Gives Way. The engineers blame the river. The river declines to comment." Average harvest for every province, and the population stays at two hundred million, times two, so it's the x2 row again. Any unfinished canal work is lost. Where both sections stand, like mine and Paddy's, the province pays the crown two million, and where only one stands the Emperor builds it again. Provinces 2, 3, 7 and 8 play a Personal Disaster, so Reina and Rich, turn over the next one in your booklets. Clark, my two million is the price of a canal that held while the river took everyone else's. I'll pay it gladly, and I'll be watching Reina's Wall go up for it.
+aside: My canal held, so all it costs me is a toll. The disasters land on the two northern provinces, and that's the same Official and the same landlord who've been telling me what to pay. What I'm watching now is whether Reina's Wall still goes up this year after her own province has been hit.
+whisper: none
+
+---
+Ruling: read as written. Average harvest everywhere; x2. No unfinished canal work exists (Province 1 has no sections). Provinces 5 and 6 each pay the Emperor 2. Seats 2, 3 and 8 play their third disaster (7 is empty): Reina half the round's income, Rich half his grain, Rob half his grain. Played after the harvest, since two of them depend on it. Silke named Reina and Rich but not Rob (Province 8); the card is applied as written.

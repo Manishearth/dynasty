@@ -1,7 +1,7 @@
-move: collect as declared (Silke 167.5, Paddy 147.5, 315 in all, delivered whole to the crown); Wall share: 20, the full 10 a link on Province 2's two links
-say: "Three hundred and fifteen, counted twice: Silke one sixty-seven and a half, Paddy one forty-seven and a half, and not a grain lost on the road. Clark, here's Province 2's twenty for its own two links. I've waited nine years to pay for stone over my own roof, so I'm not going to haggle it down now. And yes, Rich, I'll read your forty out loud when the mortar's wet and not a moment before. You'll hear me read Year 10 beside my last two links as well."
-aside: "Fifty percent on a fat year is exactly what I asked for in Year 2, and they burned my chair for it. Now the same table pays it, and I'm putting my own grain under the north. Twenty out of fifty-two hurts, but this is the first year since I lost the throne that the money turns into a wall and not into a promise."
+move: collect as declared
+say: "Forty percent, and I'm collecting it in full: Silke one hundred and thirty-four, Paddy one hundred and eighteen, two hundred and fifty-two to the crown, every grain counted twice. Rob, your share is nothing this year, so don't bother refusing it. Majesty, I wanted the stone over my own province first. But a Wall on Rich's side is still the Wall, and it's on time at last, so I'll take it. Now write Province 2 into the ledger for Year 10, in ink, and put my quarter beside it, ten a link, the same as Rich. Nobody in this room is going to say the Official asked the coast to pay for a Wall she wouldn't put her own grain into."
+aside: "Four links going up this year, and they aren't over my roof. Fine. I've matched Rich's offer in front of everyone, so when Year 10 comes there's no excuse left to slip my Wall a third time."
 whisper: none
 
 ---
-Ruling: collected 315 (Silke 167.5, Paddy 147.5). Province 2 pays 20 toward its two links. Aside's "a fat year": this is an average year (the canals and the land make it fat for the coast); not corrected, a manner of speaking.
+Ruling: 40% collected: Silke 134, Paddy 118; 252 to the crown. Reina offers a quarter of each Province 2 link (10 a link) and asks for the Province 2 Wall in Year 10: an offer in the record, not a work this year.

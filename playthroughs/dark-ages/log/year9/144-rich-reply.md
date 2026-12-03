@@ -1,7 +1,7 @@
-move: pay 40 toward Province 3's links
-say: "Forty, Your Majesty, ten a link, exactly as I put it on the table last year and exactly as Reina wrote it down. Here it is, counted out before she's finished reading. And if the masons need a name to cut into the stone above Province 3, I wouldn't say no to Baron."
-aside: "Forty grain gets me a hundred and sixty grain's worth of Wall, and it opens my strip for land this same year, so it's the best price I've paid since that Customs House. Even better, the whole table watched the Gentry keep his word to the grain."
+move: pay 40 toward the Wall above Province 3
+say: "Forty, Majesty, ten a link, exactly what I put on the table in Year 8. Reina, write it down the way you write everything else, so they remember it was Gentry grain in the first course of that stone. And Silke, you'll be glad to hear the rent stays at five even with my own land opening. A man who's building doesn't need to squeeze."
+aside: "Forty grain buys four links of Wall with my name in the mortar and my strip open to land at last. That's the best bargain I've made since the Customs House, and this time the desert has to come through stone to get at it."
 whisper: none
 
 ---
-Ruling: Rich pays 40 toward Province 3's four links. The Great Wall, ten links, 400: crown 340, Rich 40, Reina 20. Provinces 1 and 3 now have all four links; their strips open for new land this year.
+Ruling: Rich pays 40, the crown 120: all four links of the Great Wall above Province 3 built (160). Province 3's strip opens to new land this year.

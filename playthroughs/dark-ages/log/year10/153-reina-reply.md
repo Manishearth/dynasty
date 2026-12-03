@@ -1,7 +1,7 @@
-move: collect as declared (Rich 16.5, Silke 136.5, Paddy 118.5, 271.5 in all, delivered whole to the crown); Wall share: 20, the full 10 a link on Province 2's last two links
-say: "Two hundred seventy-one and a half, counted twice. Rich sixteen and a half, Silke one thirty-six and a half, Paddy one eighteen and a half, and nobody's short. Clark, you paid the five you owed me before anything else, as you said you would, and I'm writing 'settled' beside it. Here's Province 2's twenty for the last two links. When that mortar's dry I'll read the whole line out, Year 8 to Year 10, and I'll strike the Wall off the ledger in my own hand. Rob, you're welcome to my five. Admire the stone on your way out, because from now on it's between you and the north."
-aside: "Twenty out of twenty-seven leaves me close to empty, and it's the best grain I've spent since Year 1, because the strip under that Wall is my land and it opens the moment the last stone sits. The Pagoda's next on that page, and Clark knows I'll be reading it to him."
+move: land E13; I pay 10, asking the crown for 10
+say: "One square at E13, Majesty, ten from me and ten from the crown, the same as you offered. I put my grain into the stone first and the furrow second, which is the right order for an Official. Province 2 ploughs its first new field behind its own Wall, and next harvest it pays for itself."
+aside: "Two grain left and a field that pays twenty, so my income goes from minus five to plus fifteen. I'm not asking for charity: I'm the one who carried his tax, and I won't be seen begging the crown for my own land."
 whisper: none
 
 ---
-Ruling: collected 271.5. The crown pays Reina the 5 owed (filed before her say). Province 2 pays 20; the Wall's last two links built (crown 60, Reina 20). The whole Great Wall now stands; Province 2's strip opens. (The prompt as sent trimmed a few earlier talk lines from the logged prompt; no content she hadn't seen was added.)
+Ruling: one square E13 on Province 2's strip: Reina 10, the crown 10.

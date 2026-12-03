@@ -46,34 +46,32 @@ The narrator's lines, chapter by chapter: the chapter title, each year's opening
 - (132) Two peasants each refuse thirty grain of the crown's money, so that the crown can afford a wall. The chronicle has no earlier entry like it.
 - (133) A soldier walks into the Official's province and takes nothing. Three squares from her Bowl, with a year to look at it.
 
-## Chapter 5: Counted Into the Mortar
+## Chapter 5: The Answer Is a Wall
 
-- (140) Year 9: The Emperor's Share. An average harvest, half of every canal's yield to the crown, and the Wall over the north on the page for the third time.
-- (144) Ten links of the Great Wall in a single year, four hundred grain of stone. The Gentry pays his quarter to the grain, and the strips below the Wall open in the north-east and the north-west.
-- (147) Three provinces buy land, and two of them all but refuse the crown's money. The crown ends the works step with seven and a half grain, and the coast's granaries near three hundred each.
-- (148) The Warlord walks off with the Gentry's Customs House, the sixth piece on his sand. A second soldier stands two steps from the Official's Bowl.
-- (150) Year 10: The Canal Gives Way, and no canal does. Heaven takes half the Gentry's granary and half the Warlord's, and the coast holds over fourteen hundred grain between two farmers.
-- (153) The twelfth link goes up over the Official's province. The Great Wall, promised for Year 8 and moved once, stands whole from the north-east to the desert in Year 10.
-- (158) Thirty squares bought in one afternoon, by every province at the table. Two coast farmers halve the crown's offer, and the Official buys one square with her last ten grain.
-- (159) The Official, who paid her last full twenty into the Wall, sells her Bowl back to the pile to pay the Warlord's five, and still falls one grain short. The first debt of the reign.
+- (140) Year 9: The Emperor's Share. An average harvest, and Heaven sends the crown half of what the coast's canals grew, twenty in all. The crown opens the year with fifty-six; the Wall is owed a hundred and sixty a province.
+- (142) The rate goes to forty. The first stone of the Great Wall goes up over the Gentry's province, with forty grain of the Gentry's own in the mortar.
+- (147) The board is filling. Province 3's new strip has room for one square at the start; the coast takes two, and Province 6 takes four more from the desert.
+- (148) The Wall stands above Rich's fields, and his Customs House goes west to the sand the same night. The soldier in the Official's field is two rounds from her Bowl.
+- (149) Year 10: The Canal Gives Way. The coast's canals hold, and Heaven takes half a granary each from the Gentry and the Warlord.
+- (151) The Emperor finishes what he promised in one season: eight links, two hundred and eighty of them the crown's. The Great Wall runs whole from the desert to the sea.
+- (158) The Official pays her share of the stone and her first furrow, and is left with two grain. A soldier already inside the Wall takes five, and the Bowl goes back to the pile.
 
-## Chapter 6: The Ink Holds
+## Chapter 6: For Once, in Ink
 
-- (167) Year 11: Fortune and Misfortune. A fat harvest everywhere, a disaster for three seats, and the Harvest Pile pays out so much that it briefly owes itself forty.
-- (174) The Reservoir goes in beside the Gentry's Jar, his quarter paid to the grain. The crown buys twenty squares of other people's land in one afternoon; the Rice Peasant pays for his own five.
-- (182) The Official buys her Bowl back from the pile for twelve and carries it to the farthest corner of her province.
-- (183) A soldier follows it there and stops one square short. Three works, a hundred and thirty grain, are left.
-- (184) Year 12: Steady Weather, a year nobody writes poems about. The crown has the purse for both its remaining works and then some.
-- (186) The Emperor lowers the tax in a year when he could have raised it, and digs his own canal with his own grain. Two works left, fifty grain between them.
-- (191) The Gentry buys a sword from the Warlord and stands it on his Jar. The Warlord pockets five and calls it the best trade of the evening.
-- (192) The Official's Bowl, bought back for twelve the year before, goes west to M16. The Warlord's list is down to one name, and that name owns nothing but sea.
+- (165) Year 11: Fortune and Misfortune. Every barn fills, and the Harvest Pile pays out until there is almost nothing left in it: seventy-seven and a half, where there were twelve hundred.
+- (167) The rate comes down to thirty in a fat year, and the last canal goes in on the crown's grain. Three works are left on the page, and the page now has them in order.
+- (176) The Bowl the Official sold to pay a raid goes back on the board, on the Silk coast, for eleven. The Gentry stops at ten, as he said he would.
+- (177) The desert's lads keep off the coast, as Heaven tells them to. In the north one of them stands a single step from the Gentry's Jar. Year 11 ends with 346 in the crown's reserve and 130 owed.
+- (178) Year 12: Steady Weather. Nobody writes poems about it, as the card itself admits. The crown opens the year on 346, and the Reservoir is first on the page.
+- (182) Twenty from the Gentry, sixty from the crown, and the Province 3 Reservoir is dug. Two works are left, and they cost fifty between them.
+- (184) The same afternoon the Gentry's Jar goes west to H7, the seventh piece on the desert. Year 12 ends with 730 in the crown's reserve and 50 owed.
 
-## Chapter 7: The Last Line of the Book
+## Chapter 7: Not a Grain Short
 
-- (199) Year 13: a Bad Harvest, the seed rotted and the ox lame. The coast's fifty-odd squares of sea do not notice. Fifty grain of stone is left in the whole dynasty.
-- (202) The Official's Irrigation goes in on G13 and G14, under the Wall she asked for first, at no cost to her. One line remains in the book: twenty grain of Pagoda.
-- (204) The crown pays for fifteen squares and is told, politely, to keep its money for the other five.
-- (205) The Warlord pays the Emperor five to cross his river and takes ten back on the far bank. A soldier stands in Province 1, three rounds from the palaces.
-
-- (206) Year 14: the Utility Tax, a levy on the upkeep of things already paid for. Eighteen grain to the crown, which has never needed it less.
-- (209) The Marble Pagoda goes up on G22, twenty grain, with nothing beside it. The last line of the book is struck off, and the dynasty that broke in its second year survives its fourteenth. A Warlord soldier stands at I17 and watches.
+- (191) Year 13 opens on a bad harvest. The crown holds 730 and owes 50 on two works, and Silke says there's no excuse.
+- (193) Clark keeps the tax at thirty and builds the Province 2 Irrigation out of the crown's own purse. He offers the whole price of any new field.
+- (195) Paddy turns the free fields down and pays fifty of his own, "so the Pagoda's twenty sits safe in your purse".
+- (196) Rob's soldiers set foot on Silke's coast for the first time and cross the north river into Province 1. Year 13 ends with 1120 in the crown's reserve, and one work left: the Marble Pagoda, which must go up alone.
+- (197) Year 14 brings an average harvest and a utility levy that pays the crown 18.
+- (199) Clark keeps the tax at thirty and names the Marble Pagoda, alone in its year, "as I wrote it in Year 11".
+- (200) Reina counts in the last tax, "not a grain short in fourteen years of my counting", and the Pagoda goes up on G21. Every work stands, and the dynasty survives.

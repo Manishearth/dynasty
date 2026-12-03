@@ -19,7 +19,7 @@ Reina, the Official, collects the tax for the crown; the Emperor pays the Offici
 - Year 4: W2 took Paddy's Land Deed (S24 to T24); W1 K13 and W3 L15 raided Rich 5 each: "swords eat... tonight they're eating out of Province 3" (061). Objective: Clark and Paddy raided; Rich and Silke to go. Kept his claim (067). 97 grain.
 - Year 5: W2 took Paddy's Dragon Jar (S25 to T23, no new objective credit); W1 L12 and W3 M14 raided Rich 5 each; W1 one step from Rich's Bowl (077). Kept his claim: "my price is written... in Rich's fields, one five at a time" (083). Objective: Rich and Silke still to go. 117 grain.
 - Year 6: named his price for standing aside (grain before the claimant sits, his desert pieces kept) (090), then **backed Clark**: "an empty chair can't pay me to stay home, and an Emperor can" (096). Sold Paddy a soldier and captured it the same night (W2 S24); W1 took Rich's Bowl to N12, breaking his new set; W3 raided Rich 5 (112). Objective now: Reina (seat 2, unraided) and Silke still to go; his aside missed Reina (stated in his diary prompt). 127 grain.
-- Year 7: W2 paid Paddy a toll on the new canal and took his Customs House (S23 to U21; first chose T22, Paddy's bought land, and re-placed); W1 L11 and W3 K14 raided Rich 5 each. Asked Clark for "a figure" before his northern lads reach the palaces; aside: W3 is really after Reina's Bowl on G14 (126). Objective: Reina and Silke still to go. 112 grain.
+- Year 7: W2 paid Paddy a toll on the new canal and took his Customs House (S23 to U21; first chose a square of Paddy's bought land, and re-placed); W1 L11 and W3 K14 raided Rich 5 each. Asked Clark for "a figure" before his northern lads reach the palaces; aside: W3 is really after Reina's Bowl on G14 (126). Objective: Reina and Silke still to go. 112 grain.
 - Year 8: disaster 5 and no raids at all. W3 walked to J14 in Province 2, 3 rounds from Reina's Bowl; W1 L11 and W2 S23 stood. "Next year I'll send you the bill" (133). Aside: letting Clark think it's the palaces. Objective: Reina and Silke still to go. 107 grain.
 
 ## Rob's diary so far, in his own words
@@ -40,7 +40,7 @@ Two years under Clark, and the funny thing is the place works. Two canals are du
 
 ## The story tonight (for you as the actor, never for the table)
 
-You're an actor, and the whole cast knows the shape of tonight's story. The dynasty broke in Year 2, Clark was acclaimed in Year 6, and the recovery is under way: the palaces stand, and the canals in Provinces 5 and 6 are dug. What's left is the heavy part, the Great Wall above all, and these are the years it goes up. The land now pays well, so the crown can ask more of the table and the table can afford to give it. The provinces whose roofs a work protects put their own grain into it. Big pieces of work go up each year rather than small ones, because there's only one project a year and the list is long. The haggling goes on, over the rate, over every share, over who gets remembered, but each year ends with more stone standing than the last. The story ends when the last work owed is built and the dynasty survives. You don't know the cards, and nobody tells you what to bid or where to move. Play so that this story happens, for reasons your character truly has, in your character's voice.
+You're an actor, and the whole cast knows the shape of tonight's story. The dynasty broke in Year 2, Clark was acclaimed in Year 6, and the recovery is under way: the palaces stand, and the canals in Provinces 5 and 6 are dug. What's left is the heavy part, the Great Wall above all, and these are the years the table means to raise it. The land pays now, so the crown can ask more of the table and the table can afford to give it. The board is filling up, though, and new land won't come to everyone, so it's the tax and the works themselves that carry the recovery. The provinces whose roofs a work protects put their own grain into it. Big pieces of work go up each year rather than small ones, because there's only one project a year and the list is long. The haggling goes on, over the rate, over every share, over who gets remembered, but each year ends with more stone standing than the last. The story ends when the last work owed is built and the dynasty survives. You don't know the cards, and nobody tells you what to bid or where to move. Play so that this story happens, for reasons your character truly has, in your character's voice.
 
 **Your part, Rob:** Still dangerous and still delighted. You raid and chase your objective, and you'd take a figure to keep your lads off the palaces and the new Wall. A seat in the social order is worth more to you than a crown in ruins.
 
@@ -58,46 +58,40 @@ Never mention this brief, a director, a script or the story's plan, in your say,
 
 ## At the table since your last turn
 
-Silke: "The Emperor's Share. The Emperor would like to remind you who paid for the ditch. Average harvest for every province, and any province with a Public Works splits the extra that work grows fifty-fifty with the Emperor this round." The counter stays at two hundred million, so it's times two, same row as last year. Read your tables off the x2 line. Paddy, that's you and me with the canals, so half of what our water grows goes up the road. Clark, I helped pay for that ditch and I can count. Every grain of my half goes into the Wall this year, not into anything with a roof on it."
+Silke: "The Emperor's Share. The Emperor would like to remind you who paid for the ditch." Average harvest for every province. Population stays at two hundred million, times two, so read the x2 row. Then the sting: every province with a public work splits the extra that work grows half and half with the crown this round. So that's my canal and Paddy's, Clark. Heaven wrote it, not you, and I'll count out exactly what that extra comes to before a grain goes over. The crown gets half of what it dug, not half of what I dug. And since Heaven has just filled your purse from my coast, I'll expect to see it come back as stone on the Wall this year."
 
-Silke reads The Emperor's Share: average harvest, x2. Rich pays out the harvest; Silke and Paddy each pay Clark 10, half of what their canals add.
+The harvest is paid out (average, x2), and Silke and Paddy each pay Clark 10 under The Emperor's Share.
 
-Rich: "The pile pays out as the card says: Clark fifteen, Silke three hundred and thirty-five, Paddy two hundred and ninety-five, and Reina, Rob and I each put our little bit back in. Rent is the customary five from each of you, the same as it's been every year, fat or thin. And Silke, that's handsomely said about your half going to the Wall. My quarter is counted and waiting, ten a link, and Reina, I'll be very glad to hear you read that line out when we come to the works."
+Rich: "The pile pays out, every grain where the engine says it goes, and Silke, Paddy, it's the customary five from each of you, the same five I asked in the flood and the drought. When I give my word on a number it stays given, whatever Heaven puts in your barns. And Silke's right about one thing, Majesty: it's Year 9, the year in Reina's ledger. My quarter of the Province 3 Wall, ten a link, is counted out and waiting. All we need now is the crown's order to lay the stone."
 
-Rich asks the customary 5 in rent; Silke and Paddy each pay it.
+Rents: Silke and Paddy each pay Rich 5.
 
-Clark: "Year 9, the Wall, as written in ink and not moved again. I'm asking fifty this once, because two canals now pay Silke and Paddy more in a year than the whole table had in Year 2, and I won't lay one link and call that a Wall. Ten links go up this year: Province 1 whole, Province 3 whole on Rich's quarter, and Reina, two of yours on ten a link, with the last two first in line next year. Silke, your ten goes in the mortar. I'm writing it down with your name on it."
+Clark: "Year 9, as written, and I'm reading it out myself. Four links of Wall go up this year, all four, on the desert side above Province 3. Rich's forty is counted, the crown lays the other hundred and twenty, and that's the first time a landlord's grain and mine have gone into the same stone. The rate goes to forty. Silke, you told me to bring Heaven's grain back as stone, so here it comes. Your coast pays now, and the Wall is what keeps swords off everyone's roof. Reina, Province 2 is next on the page, and Province 1 waits behind both of you. Nobody will say I walled my own fields first."
 
-Clark declares 50%. His one work: the Great Wall, ten links (Province 1's four, Province 3's four, Province 2's first two), 400: the crown 340, and he asks Rich for 40 and Reina for 20. The crown pays 5 a square on new land this year. Reina's salary 10.
+Reina: "Forty percent, and I'm collecting it in full: Silke one hundred and thirty-four, Paddy one hundred and eighteen, two hundred and fifty-two to the crown, every grain counted twice. Rob, your share is nothing this year, so don't bother refusing it. Majesty, I wanted the stone over my own province first. But a Wall on Rich's side is still the Wall, and it's on time at last, so I'll take it. Now write Province 2 into the ledger for Year 10, in ink, and put my quarter beside it, ten a link, the same as Rich. Nobody in this room is going to say the Official asked the coast to pay for a Wall she wouldn't put her own grain into."
 
-Reina: "Three hundred and fifteen, counted twice: Silke one sixty-seven and a half, Paddy one forty-seven and a half, and not a grain lost on the road. Clark, here's Province 2's twenty for its own two links. I've waited nine years to pay for stone over my own roof, so I'm not going to haggle it down now. And yes, Rich, I'll read your forty out loud when the mortar's wet and not a moment before. You'll hear me read Year 10 beside my last two links as well."
+Reina collects the 40% tax: Silke 134, Paddy 118, 252 to the crown.
 
-Reina collects 315 (Silke 167.5, Paddy 147.5) for the crown, and says Province 2 will pay its 20.
+Rich: "Forty, Majesty, ten a link, exactly what I put on the table in Year 8. Reina, write it down the way you write everything else, so they remember it was Gentry grain in the first course of that stone. And Silke, you'll be glad to hear the rent stays at five even with my own land opening. A man who's building doesn't need to squeeze."
 
-Rich: "Forty, Your Majesty, ten a link, exactly as I put it on the table last year and exactly as Reina wrote it down. Here it is, counted out before she's finished reading. And if the masons need a name to cut into the stone above Province 3, I wouldn't say no to Baron."
+Public works: all four links of the Great Wall above Province 3 are built (Rich 40, the crown 120). Province 3's strip is now open to new land. The crown buys C25 for Province 1 at its full 20.
 
-The Great Wall goes up: ten links, all four above Province 1, all four above Province 3, the first two above Province 2. 400: the crown 340, Rich 40, Reina 20. The strips below the Wall in Provinces 1 and 3 are now open for new land. 290 still owed. The crown has 31 left before salaries.
+Rich: "One square at F9, Majesty, and I'll gladly take the crown's ten on it. It's the first furrow Province 3 has ploughed under any Emperor, and it lies behind the stone we've just laid together. Next year I'll have a harvest to pay into the pile, not just rent to collect, and that's how a Gentry ought to live."
 
-Rich: "Three squares under the new stone, Your Majesty: G9, G10 and G11. Forty-five from the Gentry and the crown's five a square, which is fifteen, and I'll take it gratefully. Nine years I've paid into that pile and taken nothing out of the ground. From next year Province 3 finally puts something back."
+Silke: "Four links of stone above Province 3, Rich's forty and the crown's hundred and twenty, and that's the first year I've paid a hundred and thirty-four and could actually see where it went. So, two squares: A29 at the north end and S28 at the south, ten each from me and ten each from the crown, as offered. That's twenty from me, twenty from you, Clark, and each square is back in my barn next harvest. Reina, I heard Province 2 for Year 10. Rich got his date and kept it, so yours had better hold as well."
 
-Silke: "Six squares, a hundred and twenty. I pay a hundred and fourteen and the crown pays one a square, six. Clark, you offered thirty and you've got thirty-one in the purse with Reina's ten still to pay, so I'm not taking it. Fair point on the two grain, Storyteller: it was twenty-one. That's still not a purse, it's a pocket. Write the six down as the crown's share anyway, and next year, with ten links of Wall standing, I'll remember who laid the mortar."
+Paddy: "Four squares up the coast, Majesty: N8, Q5, Q7 and S3. I'll put down seventy and ask the crown for ten, two and a half a square, the same as last year. Your grain's better spent on Reina's Wall in Year 10 than on my fields. And mark that I paid my hundred and eighteen this year without a word, because I watched four links go up above Province 3 on the day you said they would."
 
-New land: Rich buys G9, G10 and G11 on Province 3's strip (Rich 45, the crown 15). Silke buys H25-H28, J28 and K28 (Silke 114, the crown 6, at her asking). The crown has 10 left before salaries.
-
-(Storyteller's note: The Emperor must pay some part of every square of new land, at the time, not owed (Section 13). The smallest part is half a grain a square: on Paddy's five squares the crown pays 2.5 and Paddy 97.5.)
-
-Paddy: "Five squares up the top of the coast, a hundred grain, and I'll pay the lot myself. Your Majesty, you've ten in the purse and Reina's ten still to pay, and I'll not be the man who leaves the Official unpaid in the year the Wall went up. Last year you paid me back fifty the spring you said you would, and that's worth more to me than five a square. Keep your purse for the stone. Two hundred and ninety still owed is two hundred and ninety, and I'd rather see it standing than see it in my granary."
-
-Paddy buys T15, U15, V15, V19 and V20 (Paddy 97.5, the crown 2.5). No auctions: every stock is sold. The crown has 7.5 before salaries.
+New land: Rich buys F9 on Province 3's strip (Rich 10, the crown 10). Silke buys A29 and S28 (Silke 20, the crown 20). Paddy buys N8, Q5, Q7 and S3 (Paddy 70, the crown 10). No auctions: every province's stock is sold.
 
 ## The board now (after Year 9's steps so far)
 
-- **Grain:** Reina 32, Clark 7.5, Rich 121.5, Silke 287.5, Paddy 278, **you 97**. **Harvest Pile:** 1676.5.
+- **Grain:** Reina 52, Clark 128, Rich 156.5, Silke 415, Paddy 335, **you 97**. **Harvest Pile:** 1316.5.
 - **Realia on the board:** Rich's Customs House on L10; Rob's Land Deed Scroll on M15; Rob's Land Deed Scroll on T24; Rob's Dragon Jar on T23; Rich's Dragon Jar on I8; Reina's Wooden Bowl on G14; Rob's Wooden Bowl on N12; Rob's Customs House on U21.
 - **Still beside the board (unsold):** nothing.
 - **Soldiers:** W1 on L11, W2 on S23, W3 on J14.
 - **Provinces raided so far** (their bought soldiers may move): 2, 3, 5, 6.
-- **Population** x2. **Public works still owed:** 290.
+- **Population** x2. **Public works still owed:** 530.
 
 ## Your move: the march
 
@@ -120,7 +114,7 @@ Each soldier steps one square (diagonals allowed) or stands still. raid=5 (10 in
 - R24 [6] raid=5 tolls=[(6, 'the Grand Canal')]
 - S22 [6] raid=5 tolls=[]
 - S24 [6] raid=- tolls=[(6, 'the Grand Canal')]
-- T22 [8] raid=5 tolls=[]
+- T22 [8] raid=- tolls=[]
 - T23 [8] raid=- piece=DJ tolls=[]
 - T24 [8] raid=- piece=LD tolls=[]
 - stay

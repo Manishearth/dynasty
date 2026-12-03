@@ -1,0 +1,7 @@
+move: tax 30%; build Province 3 Reservoir (split: Rich 20, the crown 60); salaries Official 10 (and Silke 3 for the I Ching, as before); land: the crown pays 10 of every 20 on any square another province buys this year; no squares left for Province 1
+say: "Thirty, Reina, same as the last two fat ones. I said I wouldn't cut it while I'm building, and this year I'm building. Rich, the Reservoir goes in this year, as written. Your quarter's twenty and the crown puts in sixty, and I'll want your twenty in Reina's basket before the first spade goes in. Reina, read the page back: Irrigation next year, then the Pagoda in a quiet year with nothing else beside it. Rob, the north has a wall and Province 3 is getting water. Your seventh page is still blank, and I've got a pen ready."
+aside: "Five hundred in the drawer and only a hundred and thirty owed, so the crown could buy every last stone today, and that's exactly why I'm going to lay them one a year with everyone watching. A man who holds the last three works holds the last three years, and I mean to be in this chair for all of them."
+whisper: none
+
+---
+Ruling: tax 30% (312); the one project is the Province 3 Reservoir, Rich 20 and the crown 60, Rich to be asked in the works step; land 10 of every 20 (Province 1 has no square left); salaries Reina 10, Silke 3. Agent launched fresh (180). "Same as the last two fat ones": Year 10 was 40% and Year 12 is average, not fat; it's his rhetoric about his own rate (30% in Years 6-8 and 11), left as table talk.

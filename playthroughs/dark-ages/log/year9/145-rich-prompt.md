@@ -10,17 +10,17 @@
 
 ## At the table since your last turn
 
-Reina: "Three hundred and fifteen, counted twice: Silke one sixty-seven and a half, Paddy one forty-seven and a half, and not a grain lost on the road. Clark, here's Province 2's twenty for its own two links. I've waited nine years to pay for stone over my own roof, so I'm not going to haggle it down now. And yes, Rich, I'll read your forty out loud when the mortar's wet and not a moment before. You'll hear me read Year 10 beside my last two links as well."
+Reina: "Forty percent, and I'm collecting it in full: Silke one hundred and thirty-four, Paddy one hundred and eighteen, two hundred and fifty-two to the crown, every grain counted twice. Rob, your share is nothing this year, so don't bother refusing it. Majesty, I wanted the stone over my own province first. But a Wall on Rich's side is still the Wall, and it's on time at last, so I'll take it. Now write Province 2 into the ledger for Year 10, in ink, and put my quarter beside it, ten a link, the same as Rich. Nobody in this room is going to say the Official asked the coast to pay for a Wall she wouldn't put her own grain into."
 
-Reina collects 315 (Silke 167.5, Paddy 147.5) for the crown, and says Province 2 will pay its 20.
+Reina collects the 40% tax: Silke 134, Paddy 118, 252 to the crown.
 
-The Great Wall goes up: ten links, all four above Province 1, all four above Province 3, the first two above Province 2. 400: the crown 340, Rich 40, Reina 20. The strips below the Wall in Provinces 1 and 3 are now open for new land. 290 still owed. The crown has 31 left before salaries.
+Public works: all four links of the Great Wall above Province 3 are built (Rich 40, the crown 120). Province 3's strip is now open to new land. The crown buys C25 for Province 1 at its full 20.
 
 ## Your move: new land (Section 13)
 
-New land is open to you this year, in the public works step. Each square costs 20 to the Harvest Pile and adds 20 to your harvest every year from next year, so it pays for itself in a single year. The cost is shared with the Emperor, who must pay some part of every square and may pay all of it; say what you'll pay and what you're asking the crown for. **The crown's offer this year:** 5 a square.
+New land is open to you this year, in the public works step. Each square costs 20 to the Harvest Pile and adds 20 to your harvest every year from next year, so it pays for itself in a single year. The cost is shared with the Emperor, who must pay some part of every square and may pay all of it; say what you'll pay and what you're asking the crown for. **The crown's offer this year:** the crown pays 10 of every 20, this year.
 
-**Squares you can buy now** (each must touch your province or land you've already bought, so buying opens the next ring): G9–G11.
+**Squares you can buy now**, each named by its top-left corner (a harvest square covers 2 x 2 squares of the map, must touch your province or land you've already bought, and can't overlap another; buying opens the next ring): F9–F10.
 New land can be raided like any other square of your province.
 
 Your board card above gives your own numbers. Buying nothing is also a choice.
