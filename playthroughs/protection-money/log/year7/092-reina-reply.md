@@ -1,7 +1,7 @@
-move: rent Silke 10, Paddy 5
-say: "The Pile pays out a good year: Silke two hundred and twenty, Paddy one hundred and ten, Rich forty, Clark and I twenty each, Rob nothing, and the three of us under the broken Wall put our two back in. Paddy, it's the floor, five. Silke, I'm asking ten. It's the first good harvest the coast has had since I took this job, and I've taken the floor from you in every bad one. No conditions, and I won't ask for more than that this year."
-aside: "Thirty-three grain and nothing on the board is no position to take anything back from, so I'm asking for ten from the one woman at this table with three hundred, and only in the year she can most easily spare it. Clark's just written down seven years with no Wall in the north, and once he moves I mean to have grain in hand and the coast still on my side."
+move: rent Silke 10, Paddy 10
+say: "The Pile pays out in full: Rich forty, Clark twenty, me twenty, Silke two hundred and twenty, Paddy a hundred and ten, Rob nothing, and every grain of it counted twice. Silke, Paddy, it's the first good year the coast has had since I've held this Pile, and for four years I've taken the floor through the bad ones. I'm asking ten each this time, out of a harvest of hundreds. If either of you thinks that's squeezing, say so here, out loud, and we'll talk it over."
+aside: "Thirty-three grain and nothing on the board, so I can't build a set out of goodwill alone. Ten each is the first real rent I've asked for, it's still small against what the coast just took in, and I'm watching whether they pay it or haggle."
 whisper: none
 
 ---
-Ruling: rent 5 from each peasant (rents(5)); Silke is asked for 10, no conditions. Above the minimum it's a negotiation (Y4, Y5 precedent): Silke owes 5 and gets a free prompt to agree to more.
+Ruling: rent above the minimum is a negotiation (ledger, Y4 052-054): Silke and Paddy each owe the 5 now and get a free prompt to agree to the other 5.

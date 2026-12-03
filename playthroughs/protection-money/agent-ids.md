@@ -44,29 +44,63 @@ Each seat is one `dynasty-player` agent (`.claude/agents/dynasty-player.md`), la
 - Paddy: ab9d185c80f4ed6c4
 - Rob: a821d8730a60df285
 
+## The replay of Years 7-12 (2 x 2 harvest squares)
+
+Chapters 4-6 as first played are set aside in `outtakes/years7-12-one-square-land/` (their sessions and agent ids are in `agent-ids-years7-12.md` there). The replay:
+
+- **Director:** `local_89e297d8-4e8f-4579-bab1-10cee53edcb7`
+
+| Session | Id | Chapter |
+|---|---|---|
+| Protection Money redo: Storyteller 4 | `local_6e832b3b-6312-443e-9be5-66fdb7f03850` | 4 (Years 7-8) |
+| Protection Money redo: Storyteller 5 | `local_da3bb260-cddc-4a1d-858a-9796153568cb` | 5 (Years 9-10) |
+| Protection Money redo: Storyteller 6 | `local_3682c54a-2cb4-4a37-af7d-c9d899d38d2d` | 5 (Year 10; Storyteller 5's context ran out after Year 9) |
+| Protection Money redo: Storyteller 7 | `local_fb7d0fcd-2d7d-4a32-b2f8-80cf78abfd1a` | 6 (Year 11) |
+| Protection Money redo: Storyteller 8 | `local_b8f90246-d854-4248-ab35-fb657b9a7a53` | 6 (Year 12) |
+
 ## Chapter 4 (Years 7-8)
 
-- Clark: a867933278375a954
-- Reina: a9aeee08d3e4f58cd
-- Silke: a3035e95081ac40b9
-- Rich: a8b063042e22b424d
-- Paddy: aeab2d5af8f159b59
-- Rob: a466a67fc0c699e76
+- Clark: acc184da085946912
+- Reina: a6f17f3a8dc3c09ae
+- Silke: a568bb53ae6419949
+- Paddy: a3e8d01a8503a503e
+- Rich: ae1acc8708e8be0d1
+- Rob: a3855c4b1651be774
 
 ## Chapter 5 (Years 9-10)
 
-- Clark: a75a9a97de1b93a87
-- Reina: adab197a644958b5d
-- Silke: a011a0ec4649c9899
-- Paddy: a0d718938bf98d331
-- Rich: af7a6e27fbe36cde7
-- Rob: aca228bfad73f8c14
+- Clark: ac8eca73692fdb5f0
+- Reina: a4049901f26920018
+- Rich: ab532db0df2999666
+- Silke: ae45fe1d2715f2b0f
+- Paddy: aa2c8168f96c4dd69
+- Rob: af6878b3d84abb596
+
+### Year 10 (Storyteller 5b, local session)
+
+- Clark: ae6e3b8ef6bdb16c1
+- Reina: ad63c17916fb83996
+- Rich: a06ff4211a828756e
+- Paddy: afe6388bc9378db6d
+- Silke: ace8d2596ef194207
+- Rob: ad6f05780839376a3
 
 ## Chapter 6 (Years 11-12)
 
-- Clark: a1ee1afd4db678d40
-- Rob: ab0e2024d52e32ae9
-- Paddy: a8d2a7de57bc2cc7d
-- Reina: a9285fe9a94a83a2d
-- Silke: a28c7b470d75cf90d
-- Rich: a4d81a9912ce484e1
+### Year 11 (Storyteller 7)
+
+- Clark: abbb4c7a1778b9fd4
+- Reina: abb442818acc2348f
+- Rich: abc92a857380d8436
+- Silke: af2861647fe90ac16
+- Paddy: ad8da96a25b0ec4a3
+- Rob: a58057dbd651605f9
+
+### Year 12 (Storyteller 8)
+
+- Clark: a69ca7fa4e28c73b5
+- Reina: a188ef11e704c752b
+- Silke: a0ceb764067064c77
+- Rich: aefb924cc48493c80
+- Paddy: a6056ea3253bdaa03
+- Rob: afd1bbd6728a892ec

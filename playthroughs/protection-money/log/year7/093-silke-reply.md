@@ -1,7 +1,7 @@
 move: pay 5 more
-say: Ten, then, Reina, and I'll count it out so nobody says I paid quietly: two hundred and twenty came in, four went to the sea, ten to you, and the crown's hand hasn't even reached my purse yet. You asked honestly with no conditions, so you get it. Rich, Clark, the coast has paid its rent and paid for the Wall you didn't build, so when the tax comes round I expect it to buy something with salt water in it.
-aside: Five grain is nothing next to two hundred and ninety, and a Gentry with forty-three in her purse remembers who paid her in full. Still, I've just read out that she's one of the seats I can take once I own a Customs House and a Bowl, so I'd rather she owes me than resents me.
+say: "Ten it is, Reina. You asked out loud, and you took the floor in the lean years, so I'll pay it. But let's count while we're at it: two hundred and twenty came to me, a hundred and ten to Paddy, forty to the crown, and there's still one thousand eight hundred and seven in that Pile. My five extra comes with one condition, and I'll say it in front of everyone. When the crown sits down to decide where the next stretch of canal goes, the Gentry speaks up for the coast. Ten fields of mine are feeding this table, and they'd feed it better with water in them."
+aside: "Five grain is nothing to me this year, and it's cheap for a Gentry who owes me one in public. I'm watching Clark, though. He's sitting on a hundred and thirty-five and two Bowls, and he only needs one of them."
 whisper: none
 
 ---
-Ruling: Silke pays Reina 5 more, freely (deal): 10 in all. Her say has the coast paying "for the Wall you didn't build": the breach damages were paid by Rich, Clark and Reina; Silke paid her own disaster (4). Filed as a note to the table.
+Ruling: Silke pays the other 5 now (deal), and asks in public that the Gentry speak up for the coast's canal. Paid at once, so the condition is a request on the record, not a bargain Reina must accept first.

@@ -1,25 +1,8 @@
-{
- "step": 1,
- "lots": [
-  {"lot": "0:CH", "min": 2},
-  {"lot": "0:DJ", "min": 2}
- ],
+{"step": 1,
+ "lots": [{"lot": "2:CH", "min": 40}, {"lot": "3:LD", "min": 97}, {"lot": "5:DJ", "min": 10}, {"lot": "6:WB", "min": 2}],
  "bids": {
-  "Clark": {
-   "0:CH": {"ceiling": 0, "keep": {"Reina": 45}},
-   "0:DJ": {"ceiling": 0, "keep": {"Reina": 55}}
-  },
-  "Reina": {
-   "0:DJ": {"ceiling": 80}
-  },
-  "Silke": {
-   "0:CH": {"ceiling": 600},
-   "0:DJ": {"ceiling": 0, "keep": {"Paddy": 200}}
-  },
-  "Paddy": {
-   "0:DJ": {"ceiling": 200}
-  },
-  "Rob": "pass"
- },
- "note": "Ceilings from 154-157. Rob holds 1.5, under the minimum, so he isn't asked."
-}
+  "Silke": {"3:LD": {"ceiling": 250}, "5:DJ": {"ceiling": 320}},
+  "Reina": {"2:CH": {"ceiling": 43}, "5:DJ": {"ceiling": 23}, "6:WB": {"ceiling": 37}},
+  "Paddy": {"2:CH": {"ceiling": 50}, "3:LD": {"ceiling": 140}, "6:WB": {"ceiling": 50}},
+  "Clark": {"3:LD": {"ceiling": 226}},
+  "Rob": "pass"}}

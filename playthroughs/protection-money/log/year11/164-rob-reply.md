@@ -1,0 +1,7 @@
+move: W1 J14; W2 P23; W3 H20; take: none; hire: no
+say: "Well, Your new Majesty, congratulations. Every new Emperor deserves a visit, so my lad's just let himself into the Winter Palace for a look round. That's twenty to the crown, and I'm sure you've got it handy. Rich, old friend, you're in the Official's chair now, so the five from Province Two comes out of your purse. Nothing personal, I'm just getting to know the new neighbours. And Paddy, you set your pieces up the coast to save my boots. That was very kind, and my boots are on their way."
+aside: "Silke's chair has just cost me my swap, because the set I finished now wants one piece from Rich, and Rich has nothing on the board. So for now I'm squeezing grain out of everybody: twenty from Silke's palace, five from Rich, five from Paddy, while W2 heads for that Bowl on O20 so I've got something to sell back next year."
+whisper: To Rich: "You've lost the chair, but I'm still the only man at this table who can take it off her, and I'll need one of your pieces to do it. Buy a piece next year, leave it somewhere I can reach, and we'll talk about who sits where on the last night."
+
+---
+Ruling (Director, played by the engine): Rob's objective counts players by seat, so it is one piece short again (Rich's). March legal: W1 J14 (5 from Rich), W2 P23 (5 from Paddy), W3 H20, the Winter Palace (20 from the crown; the palace stands). No hire. Whisper to Rich delivered with his next prompt.

@@ -1,66 +1,36 @@
-## Your board card (Year 12, from the engine)
-
-- **The short game:** Year 12 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
-- **Grain (the crown's reserve)** 960. **Objective:** keep the throne. **Works still owed:** 310.
-- **Warlord soldiers to your unraided palaces** (rounds; a raid costs you 20): Summer Palace G24: W1 5, W3 6, W2 11; Winter Palace H20: W1 1, W3 5, W2 10; Marble Pagoda G20: W1 1, W3 6, W2 11.
-- **Nearest unraided square of yours:** W1 1 (G19), W3 3 (J23), W2 8 (J23).
-- **Free squares for a new piece out of every Warlord soldier's reach this year:** F17–F22, G17, G21–G23, G25–G26, H21–H24, I21–I24, J23–J24. **This year and next:** F22, G22–G23, G25–G26, H22–H24, I22–I24, J23–J24.
-- **Your province has been raided, so soldiers you buy can move.**
-- **This is the last round:** the table agreed to stop after Year 12 and score from where everyone sits (Note 19, §18). A square of new land pays from next year's harvest, so a square bought now never pays back. Grain in hand breaks ties at the end. As Emperor, keep enough in the reserve to build what's still owed: a crown in debt can't pay a share of a work (N7).
-
 ## At the table since your last turn
 
-Clark collects 414 for the crown. Then, with his complete set and 103 grain, Clark replaces the Emperor and takes the throne, with the crown's reserve: 970. Every piece he held goes back to its province's stock to be auctioned this year: the Land Deed Scroll to Province 3 (Reina sells it), the Dragon Jar to Province 5 (Silke sells it), both Wooden Bowls to Province 6 (Paddy sells one a year). Rich becomes the Official in Province 2, holds nothing and draws 60 from the Pile. Clark, as Emperor, now owes the Official his salary at the year's end.
+Reina: "Thank you both for the other five. I'll remember it was given, not taken. Province 3's deed has a minimum of four hundred and five this year. It's the last Scroll this table will ever sell, it's the deed to my province, and I won't let it go for less than the province is worth. I'm passing on the Jar and the Bowl. Half a set is worth nothing in the last year, and I'm not going to empty my purse into the Pile for the pleasure of it."
 
-Silke: "No mud tonight, Rich. A field that never brings in a harvest is a palace I'll never sit in, and thank you for the canal, it came late but it came. Clark, you've told me what you're afraid of, so here's the answer in front of witnesses: five hundred for the spare Bowl, and I swear on my fifty-four fields I won't sit in your chair. Write that in the box too, and you end the game in your own seat with six hundred and three grain."
+Rich: "A man fifteen grain in debt doesn't raise his hand at auction, and I wouldn't insult the house by trying. Paddy, Clark, bid well, and try not to feed the Pile more than you have to. I'll clap for whoever wins, and I'll mean it."
 
-Silke buys no land. Her 500 for the Bowl comes too late: Clark has already taken the throne, and both Bowls are in Province 6's stock.
+Rob: "Pass, pass and pass. Last auction of the night, and I've decided I'd like to be remembered as the one man at this table who never paid a grain into the Pile for a bit of pottery. Paddy, Clark, the Scroll's all yours, and I'll hold your coats. Rich, I'd have loved to sell you a piece back, but I hear you're fifteen short this morning, and in this country they say that's how revolts start. Don't worry, I'm only mentioning it."
 
-Paddy: "No mud for me tonight, Rich, and thank you for the five all the same. A field I put in the sea tonight would never grow a single grain before the table stops, and I won't pretend otherwise. Clark, I think you're right to keep that Bowl. I'd have done the same in your chair."
+(Storyteller's note: The Emperor doesn't bid at auction, so Silke can't outbid anyone for the Scroll.)
 
-Paddy buys no land.
+Auctions: nothing sells. Reina's Land Deed Scroll had a minimum of 405; Clark's limit was 403 and Paddy's 334, so neither met it, and the Scroll stays in Province 3's stock. Nobody bid for Paddy's Dragon Jar or Clark's Wooden Bowl. Clark and Paddy each end the auctions one Scroll short.
 
-Reina: "Well played, Clark. Eleven years of ink, and the last page turns out to be a deed. I'll put the Scroll up from Province 3 at ten, which is a fair floor for a piece that's just made an Emperor, and I won't be bidding on the Jar or the Bowls. I've no Customs House, and I'm not going to pour the Gentry's grain into a set I can't finish before the table stops. Silke, Paddy, whatever you do with those Bowls tonight, do it out in the open, the way this coast has done everything."
+Rob: "Last walk of the night, so I'll make it a scenic one. Your Majesty, I've always wanted to see the Marble Pagoda, and twenty's a fair price for the ticket. Reina, Clark, five each for the road, same as ever. Nobody can say the desert was ever unreliable."
 
-Silke: "Well played, Clark, and I mean it: you counted better than any of us, and I'll bow when the night's over. Paddy, I'm bidding on your Bowl, and anyone who wants to bid against me should know I'll put up every grain in my purse except the twenty the set needs, all of it going into the Pile. The Jar goes up at two, and whoever wins it gets it honestly."
+Rob marches: W1 onto K15 (5 from Reina), W2 onto Q23 (5 from Clark), W3 into the Marble Pagoda on G20 (20 from the crown; the pagoda stands). No hire.
 
-Paddy: "Well, Clark, you've done what you said you'd do, and you did it in the open, so I can't fault you for it. That puts the Scroll and the Jar back on the table, and I'll bid on both of them plainly. I've wanted those two since Year 2, and tonight I've got the grain to mean it. The Bowl goes up at two, the same as anybody's. I won't make a man pay a toll because he's coming up behind me."
+Silke: "Forty-five to Rich, as promised. Fifteen clears the debt and thirty goes home with him, so nobody leaves this table owing a grain. Clark, ten for the card, same as last year; it was a lean one, but you read it straight. Rob, that's twenty for the Pagoda ticket, and you can put it in your memoirs as the only grain the crown ever paid the desert. Final count: the crown took eighty-eight this year and put back two hundred, and it closes with six hundred and fifty-four in the reserve. Clark, close the book."
 
-Rich: "Well played, Clark, well played. Eleven years of thirty, to the letter, and you paid me back with the chair. I'd have done it myself, and I did, in Year 2. Your Majesty will find the reserve fuller than I found it, and I'll collect your taxes as honestly as you collected mine. Meanwhile an old man with sixty grain will raise his hand once or twice tonight, just to keep the auctioneers honest."
+(Storyteller's note: The crown's reserve closes at 629, not 654: 684 less Rich's 45 and Clark's 10.)
 
-The auctions: Reina's Land Deed Scroll (minimum 10) goes to Paddy at 13 over Rich's 12; Silke's Dragon Jar to Paddy at 13 over Rich's 12; Paddy's Wooden Bowl to Silke at 17 over Rich's 16. Each seller keeps a quarter. Paddy now holds a Customs House, a Land Deed Scroll and a Dragon Jar, and Silke a Land Deed Scroll, a Customs House and a Wooden Bowl: both sets are complete.
+Salaries: Silke pays Rich 45 as the Official (15 pays his debt; he ends on 30) and Clark 10 for the I Ching. The crown's reserve closes at 629.
 
-Paddy: "Thirteen and thirteen. After all these years, I can't quite believe it. Rich, you kept every word you ever gave a rice farmer, and I'm sorry it's your chair. But the crown's already gone from you tonight, and I won't knock Reina out of a seat she's kept honest for eleven years. The Customs House goes back to Province 2's stock with my thanks to Rob, and I'll collect Clark's taxes the way he collected ours: counted twice, and not one grain skimmed."
+The table stops here, as agreed. Seat at the end against the seat drawn: Silke the Emperor (drew the Silk Peasant), a win, 629 in the reserve; Rich the Official (drew the Gentry), a win, 30; Paddy the Silk Peasant (drew the Rice Peasant), a win, 354; Reina the Gentry (drew the Emperor), a loss, 70.5; Clark the Rice Peasant (drew the Official), a loss, 428.5; Rob the Warlord (drew the Warlord), a hold, 197.5. Unbuilt: the eight Wall links above Provinces 2 and 3 (320). Two Scrolls, a Jar and a Bowl stay unsold; Clark and Paddy each finish one Scroll short.
 
-Paddy places the Scroll and Jar, then, with his complete set and 20 grain, replaces the Official: Paddy becomes the Official in Province 2 with his grain and Rich's (833); the Customs House goes back to Province 2's stock, and the Scroll and Jar move with him to G13 and I13. Rich takes the Rice Peasant's seat in Province 6, holds nothing and draws 60 from the Pile.
+## Clark's diary
 
-Silke: "Paddy, count it with me, because it's the kindest sum on the board: you drew the Rice Peasant, so the Silk Peasant's seat is still a step up for you, with fifty-four sea fields, two canal sections and a soldier on the Scroll. Reina stood aside for me on the Customs House, so her seat stays hers, as I said I'd remember. I'll take the Official's book, Clark, and I'll count your taxes out loud, every grain, the same as I've counted everyone else's for twelve years."
-
-Silke places the Bowl, then, with her complete set and 20 grain, replaces the Official: Silke becomes the Official in Province 2 with her grain and Paddy's (2298); the Customs House goes back to Province 2's stock, and her Scroll, Jar and Bowl move to G12, G14 and I12. Paddy takes the Silk Peasant's seat in Province 5 with its soldier on P25; his Scroll and Jar go back to stock, and he draws 60. The seats now: Clark Emperor, Silke Official, Reina Gentry, Paddy Silk Peasant, Rich Rice Peasant, Rob Warlord.
-
-Rob marches: W1 onto H19 in Province 1 (10 from the crown), W2 onto R24 in Province 6 (5 from Rich), W3 stays on M22. The 15 pays down his debt: Rob is 28.5 in debt.
-
-Rob: "Your Majesty! Three new seats in a single evening, and every one of them taken in the open. I've never been prouder of a table of honest people. Clark, I'll be stopping by the garden for ten on the way to congratulate you properly, and Rich, I'm sorry, old friend, but the rice is yours now, and so is the five."
-
-The provinces' soldiers: none is in reach of a Warlord soldier, and Province 5 has no pieces to guard; Paddy's soldier stays on P25.
-
-## Your move: salaries, the crown's last act of the year
-
-You are the Emperor. The year's tax, the work (the Province 5 canal) and the land are settled. At the year's end the crown pays the Official **at least 5**: the Official is now **Silke**. Nobody else is owed a salary (there is no Scholar; the I Ching was read this year, and its appointee's pay is the Emperor's choice: you read it yourself, as Rich's appointee). Any other payment you make is your own choice.
-
-The crown holds 960. After salaries the table stops and scores from where everyone sits: you hold the throne.
-
-Reply with `move: salaries Official <n>` (and anything else you pay).
-
-**Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
+The evening's chapter is over. Write Clark Grafton's diary entry for Years 11-12: a few sentences in Clark's own voice, about what happened, what it cost, and what comes next. Nobody at the table reads it.
 
 ## Your reply
 
 Reply in exactly this format:
 
 ```
-move: <your choice>
-say: <what Clark says out loud to the whole table, a line or two>
-aside: <one or two sentences, no more, that Clark says to the camera, talking the audience through the move. The other players can't hear it.>
-whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>
+diary: <the entry, a few sentences>
+
 ```

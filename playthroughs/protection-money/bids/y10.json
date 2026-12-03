@@ -1,0 +1,8 @@
+{"step": 1,
+ "lots": [{"lot": "2:CH", "min": 9}, {"lot": "3:LD", "min": 10}, {"lot": "5:DJ", "min": 10}, {"lot": "6:WB", "min": 2}],
+ "bids": {
+  "Paddy": {"6:WB": {"ceiling": 140}},
+  "Reina": {"2:CH": {"ceiling": 50}, "5:DJ": {"ceiling": 50}, "6:WB": {"ceiling": 12}},
+  "Silke": {"3:LD": {"ceiling": 230, "keep": {"Clark": 260}}, "6:WB": {"ceiling": 280, "keep": {"Paddy": 300}}},
+  "Clark": {"2:CH": {"ceiling": 55, "keep": {"Reina": 65}}, "3:LD": {"ceiling": 80}, "5:DJ": {"ceiling": 55, "keep": {"Reina": 60}}},
+  "Rob": "pass"}}

@@ -39,38 +39,46 @@ The narrator's lines, chapter by chapter: the chapter title, each year's opening
 
 ## Chapter 4
 
-- Title: **Chapter Four: A Grievance with a Number on It.**
+- Title: **Chapter Four: That's Your Receipt.**
 
-- (090) Year 7: The sixth year of Rich's reign. A good harvest, a breach in a Wall nobody has built, and a crown that begins the year with nothing and owes the Official thirty at its end.
-- (094) The crown digs on the silk coast for the first time in the reign. Silke says so in front of the Official's book, and adds that the Wall line is still empty.
-- (099) Year 7 ends with the reserve at 14, the first year in three that the crown keeps anything. The desert's last soldier stands two squares of sea from the silk coast's Scroll, with his legs bandaged.
-- (099) Year 8: The seventh year of Rich's reign. Good times and careless people: every player at the table pays for a misfortune, and the desert is forbidden to take anything at all.
-- (105) Two links of the Great Wall go up over the Emperor's own province. The Official's empty line now has ink on it, and a province number.
-- (108) Year 8 ends with the reserve at 48 and the desert's soldier one square of sea from the silk coast's Scroll. The coast farms thirty-five squares between two peasants; no revolt has been called.
+- (090) Year 7: The sixth year of Rich's reign. The harvest is good, the horsemen are through the Wall, and the crown opens the year on zero with the Official owed thirty.
+- (095) The crown digs in the silk coast at last, forty grain of salt water, and buys itself a square of sea besides.
+- (099) Two hands reach for R28 in the same breath; the coast's goes first, and the rice farmer plants on the desert edge instead. The sea has room for fewer fields every year.
+- (100) Year 7 ends with the reserve at 24, the Official paid thirty for the sixth time, and W2 two steps from the last piece Rob needs.
+- (100) Year 8: The seventh year of Rich's reign. Careless Prosperity: a good harvest, a disaster for everyone, and for once no soldier may raid anybody.
+- (103) The crown finishes the silk coast's canal, both stretches, and promises the rice coast's out loud. The Official writes it down and hands the rice farmer a receipt.
+- (105) The silk coast plants its sixteenth field and runs out of shore. Every grain she earns from here has nothing left to buy but pottery.
+- (108) The rice farmer buys back his Customs House for forty, four times what he first paid. Year 8 ends with the reserve at 136, the most since Year 3, and a soldier standing one step off the silk coast's Scroll.
 
 ## Chapter 5
 
-- Title: **Chapter Five: A Very Short Rental.**
+- Title: **Chapter Five: Admiring Costs Nothing.**
 
-- (114) Year 9: The eighth year of Rich's reign. A fine crop and a fine season for raiders; the desert's last soldier stands one square of sea from the silk coast's Scroll.
-- (123) The last two links go up over Province 1. The Wall over the Emperor's province is finished; over the Official's and the Gentry's, nothing yet.
-- (125) The coast buys a soldier from the desert for twenty, and the desert's soldier walks up to it. Year 9 ends with W2 off the board, the Scroll unguarded on P25, and the crown on 23.
-- (125) Year 10: The ninth year of Rich's reign. The river floods the Official's fields and the silk coast's, waters the Emperor's, and the crown begins the year with 23 and owes 30.
-- (130) Two links of Wall go up over the Official's province, three years after he opened the line for them. He writes them down as paid.
-- (135) The Emperor buys a soldier from the desert and stands it beside the desert's own. It lasts until the march. Year 10 ends with the crown on 188, the Scroll guarded again, and two soldiers four rounds from it; no revolt has been called in ten years.
+- (114) Year 9: The eighth year of Rich's reign. Storms and Raiders: a good harvest, a disaster for the north and the desert, and no ban on any soldier's walk.
+- (117) The crown digs the rice coast's second stretch, as promised, a year to the day. The Official crosses out the receipt.
+- (121) The desert takes its fourth and last piece, the silk coast's Scroll, from the square it has stood on since Year 1. The Warlord's objective is complete, and every seat at the table, the throne included, is now within his reach.
+- (125) The Warlord empties his tent in a single sitting: two hundred grain for three pieces, every one of them taken for nothing.
+- (126) The rice farmer, who won his first piece in Year 3 after seven lots, uses his first set on the Official's chair. Clark's set, loaded beside the throne for eight years and never fired, goes back to stock, and its owner goes down to the coast with sixty grain and ten fields.
+- (128) Year 9 ends with the Official paid thirty for the eighth year, though not the same Official, the reserve at 258, and five pieces back in stock for the first auctions since Year 3.
+- (129) Year 10: The ninth year of Rich's reign. Spring Floods: the north-east, the north-west and the rice coast eat well; the Official's province, the silk coast and the desert go hungry. Five pieces wait in stock for the first auctions in seven years.
+- (133) The crown builds for itself at last: four links of Wall in one season, and five fields planted behind them. A hundred and sixty in stone, a hundred in land, and the reserve halved.
+- (140) The first auctions since Year 3. Two lots go by a single grain, fifty to fifty-one, the Scroll by another, and the Bowl goes for a hundred and forty-one, a grain over the Official's ceiling. The Pile takes three quarters of it all, as ever.
+- (142) The silk coast completes her set and spends it within the hour, on the Official's chair. Paddy, who waited seven years for his set and held the chair for one, goes down to the sea with sixty grain and sixteen fields. The chair has had three Officials in two years.
+- (144) Year 10 ends with the Warlord's soldier still one step from the Winter Palace, still admiring the masonry, and the crown paying the new Official thirty on the day it is due.
 
 ## Chapter 6
 
-- Title: **Chapter Six: I Never Sold You the House.**
+- Title: **Chapter Six: Two Grains Short.**
 
-- (142) Year 11: The tenth year of Rich's reign, and the table agrees it will be the second-to-last. The villages double again, to four hundred million, and every mouth at the northern tables doubles with them.
-- (145) The tea is poured at last. Thirty for the Customs House, four years after the purse first came round; then the desert's last two pieces go back to the Pile at two apiece, to feed an army on sand. Rob keeps his record and a grain and a half.
-- (153) The last two links go up over Province 2, eight years after the first stone over Province 1. The Official writes the line closed.
-- (159) The Pile auctions what the desert sold it for two. The Customs House goes for two; the Jar goes for three hundred and one, to a bidder who doesn't need it, against one who did.
-- (162) Year 11 ends with the crown on 443, the silk coast one Bowl short of a set, and the desert's soldiers four rounds from anything they want, with one march left.
-- (162) Year 12: The eleventh year of Rich's reign, and the last the table has agreed to play.
-- (167) Three hundred for a Bowl. The Official declines, and says why in a sentence the table will remember.
-- (169) Eleven years of thirty, counted twice and credited in ink. Then the Official closes his book and sits down in the Emperor's chair.
-- (176) The pieces the new Emperor gave back go up at thirteen apiece. The rice farmer buys two of them and climbs into the seat the old Emperor fell to an hour before.
-- (177) The silk coast completes its set for seventeen grain and climbs over him. Three changes of seat in one evening, and not a soldier involved in any of them.
-- (179) The twelfth and last year ends with Clark on the throne, Silke at his elbow with the largest purse the table has seen, and 310 of the works unbuilt. No revolt was ever called.
+- (150) Year 11: The tenth year of Rich's reign, and the second-to-last of the game. Population Doubles: four hundred million mouths, a good harvest for everyone, and both provinces under the unfinished Wall paying sixty into the Pile for the privilege.
+- (154) The crown waters the Official's province at last, thirty grain of irrigation, laid by the Official herself across the two squares in front of her Scroll and Bowl.
+- (161) The Scroll goes by a single grain again, two hundred and twenty-seven to two hundred and twenty-six, and the rice farmer writes the number down. The Jar goes for twenty-four.
+- (162) The Official completes her set and spends it within the hour, this time on the throne. Rich, who bought the chair for nineteen grain in Year 2 and paid for it every year since, goes to Province 2 with sixty. The chair has had one Emperor for ten years and a new one for the last.
+- (164) The Warlord's soldier, a step from the Winter Palace for three years, walks in on the new Emperor's first day. Twenty grain, and the masonry is still standing.
+- (165) Year 11 ends with a new Emperor paying the old one thirty as her Official, the reserve at 746, two Scrolls back in stock, and the silk and rice coasts each one Scroll short.
+- (165) Year 12: The first year of Silke's reign, and the last of the game. The seed rots, the rains come late, and the ox goes lame; four hundred million mouths eat what a bad harvest leaves them.
+- (166) The harvest leaves the old Emperor, ten years on the throne, fifteen grain in debt with nothing on the board to sell. The new one has seven hundred and thirty-six.
+- (170) The crown pays eighty grain for a Reservoir in Province 3, the first stone laid there in twelve years. It will water nothing before the table stops.
+- (176) The deed to Province 3 is priced at four hundred and five. The rice farmer's every grain but twenty comes to four hundred and three. For once nothing sells, and the Pile is not fed.
+- (177) The Warlord's third soldier, having toured the Winter Palace, tours the Marble Pagoda. Twenty grain, and it too is still standing.
+- (178) The table stops where it agreed to. An Emperor who drew the silk coast holds the throne with six hundred and twenty-nine; the Wall above two provinces is still sky, and two Scrolls, a Jar and a Bowl wait beside the board for a buyer who will not come.

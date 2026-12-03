@@ -1,0 +1,1 @@
+(Written by hand, not by briefs.py: the place tool would have called these the Harvest Pile's pieces. Table lines since 124; placement of Rob's Dragon Jar and Land Deed Scroll, bought for 60 each, with the two-round safe squares from Paddy's card; his set then complete with 86 grain: hold or use now on Clark, Reina or Silke, with the seat-change rule stated plainly.)

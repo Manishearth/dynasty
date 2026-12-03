@@ -1,0 +1,24 @@
+## At the table since your last turn
+
+Salaries: Rich pays Silke 30 as the Official, Clark 10 for the I Ching, and Paddy 15 for the part of the year he kept the book. Reserve 154.
+
+Catch-up, Years 9-10. Year 9: Storms and Raiders. Rich kept 30% and finished the Province 6 canal as promised. Rob's W2 took Silke's Scroll and completed his objective: he may change places with anyone, the throne included. He then sold all three of his pieces (Customs House to Silke for 80; Jar and Scroll to Paddy for 60 each). Paddy completed his set and took the Official's chair from Clark, whose set, loaded since Year 2, went back to stock.
+
+Catch-up, Year 10: Spring Floods (good for Provinces 1, 3, 6; bad for 2, 5 and the desert). Rich kept 30%, built all four Wall links above Province 1 (160) and bought five strip squares (100); Clark bought R11 and T11. The first auctions since Year 3: Clark took a Customs House and a Dragon Jar (51 each); Silke took the Scroll (81) and the Bowl (141), completed her set and took the Official's chair from Paddy, who is now the Silk Peasant with sixteen sea squares. Rich paid Silke 30, Clark 10, Paddy 15. Rob raided Silke and Clark 5 each; W1 is two steps from Silke's Scroll and Bowl, W3 one step from the Winter Palace.
+
+End of Year 10: Rich (Emperor) reserve 154; Silke (Official, Province 2) 828, Scroll I12 and Bowl J12; Reina (Gentry) 149, nothing; Paddy (Silk Peasant, Province 5) 75, nothing; Clark (Rice Peasant, Province 6) 146, Customs House R20 and Jar S21, one Scroll short; Rob 237.5. Stock for Year 11: Customs House (Province 2), Land Deed Scroll (3), Dragon Jar (5), Wooden Bowl (6). Works owed 430. Two years left.
+
+## Rich's diary
+
+The evening's chapter is over. Write Richard Baron's diary entry for Years 9-10: a few sentences in Rich's own voice, about what happened, what it cost, and what comes next. Nobody at the table reads it.
+
+## Your reply
+
+Reply in exactly this format:
+
+```
+diary: <the entry, a few sentences>
+
+```
+
+(Sent condensed by hand to save context: only the three closing catch-up lines, then the diary section and reply format; the catch-up covers the table talk between. Clark got the full prompt.)

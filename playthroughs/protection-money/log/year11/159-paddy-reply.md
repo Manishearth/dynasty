@@ -1,8 +1,12 @@
-move: raise to 300
-say: Silke, you don't need that Jar, and everybody here knows it. I do. I'll go one more step for it, and that's the last step, because I won't throw the whole rice harvest into the Pile over a pot. If you go past me, it's yours, and I'll say so plainly.
-aside: Silke's purse is twice mine, so if she really means to stop me she can, and I can't win a war with her. Three hundred tells her I'm serious, and it still leaves me two hundred and forty-five for a Scroll and my twenty, so I've a chance of finishing the set in Year 12 if she stays put.
+move:
+  2:CH: ceiling 50
+  3:LD: ceiling 140
+  5:DJ: minimum 10
+  6:WB: ceiling 50
+say: "I'll be straight with you all: I need three pieces and there are two years left, so I'm bidding on all three, and the Scroll's the one I want most. Reina, you need the Customs House and the Bowl the same as I do. If you outbid me fairly, they're yours and I won't hold it against you. Clark, I know you want that Scroll too. I'll go as high as I honestly can and no higher. My Jar starts at ten, and whoever wants it can have it at that."
+aside: "That's two hundred and forty spread across three lots and twenty-one kept back, like I've always done. If Clark outbids me on the Scroll I'll have lost by a grain again, and I'll tip my hat to him."
 whisper: none
+if I drop out: "That's past my ceiling. It's yours, and well bought."
 
 ---
-
-Ruling: Paddy's limit on the Jar is now 300; settled with Silke's answer.
+Ruling: sealed limits filed.

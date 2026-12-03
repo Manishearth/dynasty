@@ -1,0 +1,7 @@
+move: tax 30%; build Grand Canal in Province 5, first section (split: the crown pays all 40); salaries Official 30; land: 5 toward each peasant's square this year (any Province 4-8 square, Silke's and Paddy's alike), and one square for Province 1 at C25, 20, paid by the crown
+say: "Thirty percent, my friends, as I promised the day I sat down, and it stays thirty. Silke, the Gentry needn't speak up for the coast, because the crown heard you last year: the first stretch of the Province Five canal goes in this season, and the crown pays every grain of it. Clark, your thirty comes at the end of the year, not one grain short. As for the breach, the crown pays its two to the Pile, Clark, from a treasury that isn't empty this year."
+aside: "The canal is my price for Silke: she pays most of my tax, so if the water goes into her fields she stops counting out loud for a while. After the canal, Clark's thirty, the C25 square and the coast's land, there should be something like fifty left in the reserve. For the first time in three years I'll go to bed with a cushion."
+whisper: none
+
+---
+Ruling: tax 30% (Clark 6, Reina 6, Silke 66, Paddy 33; Rob's income is 0: 111). Project: the first section of the Grand Canal in Province 5, crown 40 (the Winter Palace stands). Land: C25 for Province 1, crown 20; 5 a square toward any other province's squares. Salaries Clark 30. Crown: 38 + 111 - 40 - 20 = 89 before the peasants' land; 59 after Clark if nobody buys.

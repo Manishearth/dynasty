@@ -1,143 +1,132 @@
+You're playing Robert Land ("Rob") at a recorded game night. The game is Dynasty, a 1969 board game about ancient China. Rob is the Warlord. He's realised he's the villain, and he's having a wonderful time. Rob is "he".
+
+This is a performance, so stay in Rob's voice. Use no tools and read no files; just write your reply. I'm the Storyteller: I'll message you again each time it's your turn, with what's been said at the table, so keep track of the game as it goes.
+
+## The table
+
+Six players, 12 rounds, then the table stops (Note 19). Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Silke Weber is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Paddy Doyle is the Silk Peasant (Province 5, the east coast). Clark Grafton is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
+
+Silke, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Reina, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). The Emperor appoints someone to read the I Ching card.
+
+**Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
+
+## Where Rob stands (the game's record so far)
+
+- **Year 3:** Passed on every lot ("only here for the snacks"). Marched W1 to H12 (5 from Clark), W2 to Q21 (5 from Paddy), and **W3 took Reina's Customs House** to N14: his first piece ("only borrowing"). 47 grain. Still to raid: Clark, Silke, Paddy.
+- **Year 4:** Bad harvest (-20). Marched W1 to H13 (5 from Clark, one from his Jar), W2 to R22 (5 from Paddy, two from his Customs House), W3 to L15 (5 from Reina). 42 grain. **Diary:** "When Rich's purse runs dry, someone will push, and I'll be standing right beside them."
+- **Year 5:** Bad harvest (-20). Marched W1 onto H14 and **took Clark's spare Jar** to M15 (second piece: Reina's and Clark's); W2 to S23 (5 from Paddy, one from his Customs House); W3 to L16 (5 from Reina). 32 grain. Aside thought Clark's set now had "a hole" (it doesn't: Jar on I16).
+- **Year 6:** Average harvest (-10) and the levy (2). **W2 took Paddy's Customs House** to T23 (third piece; only Silke's left, W2 three from her Scroll on P25). W1 onto Clark's Scroll on I15, took 5 not the piece ("put that in the book under 'restraint'"); aside thought he could still take it later (he can't: I15 is raided). W3 to L17 (5 from Reina). 30 grain.
+- **Year 7:** Good harvest (0). First disaster: no raids on 5-7. Marched W1 to H16 (5 from Clark, one from his Jar), W2 into the sea at R25 (two from Silke's Scroll), W3 to K18 (5 from Reina). No hire. 40 grain. Invited Paddy to talk about the Customs House.
+- **Year 8:** Good harvest (0), second disaster (5, no raids at all). W1 stays on H16, **W2 to Q26, one step from Silke's Scroll**, W3 to J19. **Sold Paddy his Customs House for 40** (the raid still counts). 75 grain.
+- **Year 9:** Good harvest (0), third disaster (half his grain, 37.5). **W2 took Silke's Scroll to T23: objective complete** (may change places with anyone, the throne included). W1 to H15 (5 from Clark), W3 to I20 (10 from the crown, 5 toll; one step from the Winter Palace). Took offers and **sold all three pieces**: Customs House to Silke 80, Jar and Scroll to Paddy 60 each. **247.5 grain**, the tent empty.
+- **Year 10:** Bad harvest (-20), no disaster. Passed on every lot ("only here to clap"; "I'd hate for anyone to have to swap places behind it"). Marched **W1 to I14** (5 from Silke, two steps from her Scroll and Bowl), W2 to Q24 (5 from Clark), W3 stays on I20 by the Winter Palace. No seat change. **237.5 grain**, the tent empty.
+
+- **Playing it** (the Director's note, from Chapter 5): An opportunist with a smile, holding the one threat at the table that can't be bought back: he lies freely, promises everyone everything, and knows a threat earns more held up than spent. A crown that pays him to stay in the desert is a crown worth keeping; the chair itself is a lot of work.
+- **Year 1:** Soldiers on G11 (the Wall strip between Clark and Rich) and O18 (desert by Silke). **Pays his tax** ("a nice clean reputation for the night I stop being nice"). Passed on every lot. Marched onto H10 (5 from Rich, taking Rich under the set's 20 grain: "Reina will think I did it for her") and P19 (5 from Silke). No hire yet. 40 grain. Army 2 of 3.
+- **Year 2:** Paid his tax again. Passed on every lot. Marched onto I11 (5 from Reina) and P20 (5 from Silke); **hired W3 on M15**, one step from Reina's Customs House; army full at 3. 37 grain. Raids so far: four squares, no pieces. **Diary:** "Whoever ends up in that chair next, I'll be standing close by with a soldier and a smile."
+
+## Rob's diary so far, in his own words
+
+## Years 1-2
+
+Two years in, and I've already put one Emperor out of a job without ever going near the palace. One five-grain visit to Rich's garden took his set away for a single harvest, and that was enough to make him panic. He grabbed the chair the moment the harvest made his set whole again, and poor Reina ended up running the Pile. I've paid my taxes both years, smiled every time, and Clark has it in writing, which will look very nice on my character reference later. It cost me twenty for the third soldier, and he's worth every grain: he's standing one step from Reina's Customs House, W1 is walking toward Clark's pretty little set, and W2 is going down the coast to Silke's Scroll. Clark is the one to watch now. He has a full set and sixty-three grain, and Rich just tripled his pay to keep him sweet, which tells me Rich is frightened. Whoever ends up in that chair next, I'll be standing close by with a soldier and a smile, and I won't need to push. Just help them along a bit.
+
+## Years 3-4
+
+Years 3-4. I passed on every lot, sat back, and watched Clark spend forty-four grain on a Jar and a Bowl he didn't even need, just to stop Reina finishing her set. Then I strolled onto M14 and took her Customs House anyway, so now it's sitting outside my tent on N14 and her set's broken for a good long while. The bad harvest cost me twenty into the Pile, but the walk paid for itself: five here, five there, and I'm still up to forty-two. Rich is the one I'm smiling at now. He's down to nineteen and a half in the reserve after the palaces, the pagoda and all those half-price fields, and he still owes Clark thirty a year. Clark has ninety-nine grain and a full set, and he writes down every step I take, which tells me exactly who's measuring the chair. W1 is one step from his Jar, W2 is two from Paddy's Customs House, and W3 is going for the Bowl. When Rich's purse runs dry, someone will push, and I'll be standing right beside them holding a piece of everybody's set, ready to offer a little help.
+
+## Years 5-6
+
+Years 5-6. Two years, two more pieces in my tent: Clark's spare Dragon Jar and Paddy's Customs House, so now I hold something of Reina's, Clark's and Paddy's, and the only one left is Silke's Scroll, three steps from W2. The bad harvest and the new utility levy took a bite out of me, but five grain here and five there off the road kept me at about twenty, which is all a man with three soldiers needs. I'll admit I got clever with Clark's Scroll. I stood on it and took the five to look restrained, and now the square's been raided, so it's safe from me for good. That's a lesson for the night: a threat only works while you can still carry it out. The real news is Rich. He's ended two years running on zero, he pays Clark thirty every year without fail, and the Wall's still waiting, while Clark writes every grain of it down in ink. Reina's on her last few grain, and she's started dropping hints about counting carefully. Somebody is going to call it soon. When they do, W3 will be standing near the Winter Palace looking helpful, and I'll be holding a piece of everybody's set and smiling at whoever counts the votes.
+
+## Years 7-8
+
+Years 7-8. The coast got rich and the desert got nothing. Two good harvests poured hundreds into Silke's and Paddy's purses while I collected a big round zero, and then the heavens slapped a ban on my raids two years running. So I did what a patient man does. I took my five off Clark and five off Reina while I still could, and then I went for a walk. W2 is standing in the water one step from Silke's Scroll, the last piece I need, and the ban lifts with the new year. W3 is outside the Winter Palace, and W1 is still one step from Clark's Jar, which is the piece that holds his set together. Best of all, Paddy paid me forty to buy back a Customs House I took off him for nothing, and the raid still counts. That's the best trade I've made all night, and he thanked me for it. I'm up to seventy-five. Rich has finally got grain in the till, Clark is up to a hundred and ninety-four and still writing everything down, and Silke has more grain than the rest of us put together. Four years left. One step to finish my set, and after that I'll go and stand near whoever looks most likely to need a friend with soldiers.
+
+## Years 9-10
+
+Years 9-10. W2 waded out of the sea, picked up Silke's Scroll, and that was the set done: one piece off every one of them, and now I can swap places with anybody at this table, the throne included. Then I did the clever bit and sold the lot straight back. Eighty from Silke, sixty and sixty from Paddy, for pieces I'd picked up for the price of a walk. I went into Year 9 with seventy-five and I've come out of Year 10 with two hundred and thirty-seven and a half, and the only thing it cost me was a bad harvest on the desert. The funny part is what they did with my pieces. Paddy used them to throw Clark out of the Official's chair, and then Silke spent the best part of two hundred at auction and threw Paddy out of it in the same year. Musical chairs, and I'm the one who sold the chairs. Silke sits in the book now with eight hundred grain, Clark's one Scroll short of loading up again, and Rich has a shiny new Wall and a hundred and fifty-four in the till. W3 is one step from his Winter Palace, W1 is two from Silke's Scroll and Bowl, and W2 is walking inland toward Clark. Two years left, and the right to sit on the throne is still in my pocket where Rich can see it. I haven't decided whether to use it or let him pay me to keep it there, and the longer I don't decide, the more nervous he'll get.
+
+
 ## Your board card (Year 11, from the engine)
 
 - **The short game:** Year 11 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
-- **Grain** 1.5. **Army** 3 of 3. **Objective:** raid one piece from each player in a realia-holding seat, not the Emperor. Raided so far: Reina's Customs House, Clark's Dragon Jar, Paddy's Customs House. Still to raid: Silke.
-- **Your soldiers:** W1 H17, W3 L21, W2 T24.
-- **Each piece, rounds from each soldier:** Clark's Land Deed Scroll I15: W1 2, W3 6, W2 11; Clark's Dragon Jar I16: W1 1, W3 5, W2 11; Clark's Wooden Bowl J16: W1 2, W3 5, W2 10; Clark's Wooden Bowl G15: W1 2, W3 6, W2 13; Silke's Land Deed Scroll P25: W1 8, W3 4, W2 4; Silke's Customs House P24: W1 8, W3 4, W2 4; Silke's Dragon Jar O25: W1 8, W3 4, W2 5; Paddy's Customs House R20: W1 10, W3 6, W2 4.
-- **Unraided palaces, rounds from each soldier:** Summer Palace G24: W1 7, W3 5, W2 13; Winter Palace H20: W1 3, W3 4, W2 12; Marble Pagoda G20: W1 3, W3 5, W2 13. A raid on one costs the Emperor 20.
+- **Grain** 197.5. **Army** 3 of 3. **Objective:** raid one piece from each player in a realia-holding seat, not the Emperor. Raided so far: Reina's Customs House, Clark's Dragon Jar, Paddy's Customs House, Silke's Land Deed Scroll. Still to raid: nobody. **Complete:** you may change places with any player, the throne included.
+- **Your soldiers:** W1 I14, W2 Q24, W3 I20.
+- **Each piece, rounds from each soldier:** Clark's Customs House R20: W1 9, W2 4, W3 9; Clark's Dragon Jar S21: W1 10, W2 3, W3 10; Silke's Land Deed Scroll I12: W1 2, W2 12, W3 8; Silke's Wooden Bowl J12: W1 2, W2 12, W3 8.
+- **Unraided palaces, rounds from each soldier:** Summer Palace G24: W1 10, W2 10, W3 4; Winter Palace H20: W1 6, W2 9, W3 1; Marble Pagoda G20: W1 6, W2 10, W3 2. A raid on one costs the Emperor 20.
 
 ## At the table since your last turn
 
-Paddy: "Thirty grain, Rob, and that's a fair number. It's the first one you've named in four years, and I'd have paid it in Year 7. Here it is, every grain counted out, and I'll thank you for the tea. Clark, once the harvest's in I'd like a word with you about that Jar and Scroll, out in the open, the same way."
+As the table agreed, the game stops after Year 12's salaries: two years are left, this one and the next. It is then scored from where everyone sits: each player's seat at the end against the seat they drew (a lower number is a win, the same seat a hold, a higher one a loss), with grain breaking ties.
 
-Paddy buys the Customs House from Rob for 30 and places it on R20 in Province 6. Rob then holds 37.5 against the harvest's 40, so he sells his other two pieces back to the Harvest Pile at 2 each (the Customs House from N14 and the Dragon Jar from M15) and covers it: he isn't in debt. The Pile auctions both at this year's auction. Rob's raids stay on his record; only Silke's piece is still to take.
+Clark: "Population Doubles. Fat years make large families. A good harvest for every province, and the counter goes from two hundred to four hundred million, so everyone reads the times-four row from now on. I read this same card in Year Three, and I'll note that the first time it came with a tax collector in the Official's chair. This time it comes with eight hundred grain sitting in one."
 
-The harvest (good, at x4): Silke +830, Paddy +370, Rich +100 (canals and eleven new squares), Clark -60, Reina -60, Rob -40. Grain now: Reina 64, Clark 168, Rich 288, Silke 1595, Paddy 741, Rob 1.5.
+Reina, the Gentry, pays out the harvest: a good harvest for everyone, at x4.
 
-Reina: "The Pile pays out to the grain: Silke eight hundred and thirty, Paddy three hundred and seventy, Rich a hundred, and Clark, Rob and I pay in. Now the rent. For eight years I've asked the coast for five or ten, and in the bad years I took the floor. Tonight Silke's holding sixteen hundred and Paddy seven hundred and forty, and my own province eats sixty more than it grows, so I'm asking fifty from Silke and twenty-five from Paddy. No conditions, the same as always, and I'm not asking you to promise me anything at the auction. If either of you thinks I haven't earned it, pay me five and say so in front of everyone, and I'll take it with good grace."
+Reina: "The Pile's paid to the grain: two hundred and eighty to Paddy, two hundred to Clark, and sixty out of my own pocket like everyone else under the Wall. Rent is ten each, the figure I said I wouldn't go past while the harvests stay good. It's a good year, so it's ten. If either of you wants to give the landlord who never squeezed you a little more for the last two years, I'll take it gladly. I won't ask for it."
 
-Rents: Silke and Paddy each pay Reina the minimum, 5; Reina asked Silke for 50 and Paddy for 25, so each may agree to more.
+(Storyteller's note: At x4 only Provinces 2 and 3 paid 60 into the Pile from under the Wall; Province 1 collected 40. Reina's 89 was already after her 60.)
 
-Silke: "Fifty, Reina, and it's earned. Eight years you asked for the floor when you could have asked for more, and you never once put a string on it. There's the other forty-five, counted out: you're at a hundred and nineteen and I'm at fifteen hundred and forty-five, and nobody here will say the coast starved its Gentry. Rob, that Customs House in the Pile is coming to Province 5 tonight, so bring what you've got. It's one and a half."
+Rents: Paddy and Clark each pay Reina the minimum, 5. Reina asked for 10; the other 5 is theirs to agree to.
 
-Silke pays Reina 45 more, freely: 50 in all.
+Rich: "Thirty percent, my friends, for the tenth year running. I said it in Year Two and I'm saying it now, with the counter at four hundred million and the fields fatter than any of us has seen. Silke, the crown has dug canals for the coast and walls for itself, and it's time your own province got water. Irrigation for Province Two, twenty from the crown and ten from you, and your thirty on salary day, as always. Ten a square to anyone who buys land, same as last year."
 
-Paddy: "Twenty-five it is, Reina, the whole of it. You've kept that Pile honest for eight years, and you've taken the floor from me in the lean ones when you could've asked for more. It wouldn't sit right with me to hold seven hundred and forty and pay you five."
+**Rich whispers to you** (passed on by the Storyteller): ""Your soldier has admired my masonry long enough, Robert. Name a figure for keeping all three of your men out of Province One and out of this palace through the end of Year Twelve. I'll pay half when you name it and half when the last salary's paid, to the grain and on the day, the way I've paid every promise at this table.""
 
-Paddy pays Reina 20 more, freely: 25 in all. Reina has 139.
+Rich declares a tax of 30%: 84 from Paddy and 60 from Clark; Silke's, Reina's and Rob's incomes are below zero, so they owe nothing. 144 in all. The crown offers the Province 2 Irrigation System, 30 (+10 harvest a year for Province 2), the crown paying 20 and Silke 10 if she agrees. New land: the crown pays 10 of every square another province buys this year.
 
-Rich: "Thirty percent, my friends, ten years running, through flood and fat years and families doubling. A crown that changes its word with the weather isn't worth bowing to. Clark, you can read out that second Wall line in your even voice, because tonight the last two links go up over Province 2, every grain of it the crown's, and your strip opens. Your thirty comes at the year's end as always, not one grain short. And the coast gets five a square, the same as last year. Silke, I've watched you buy mud like tea, so do try to leave me a little to build with."
+Silke: "Thirty percent, and here's the count. Paddy, eighty-four out of your three hundred and fifty. Clark, sixty out of your three hundred and forty-one. That's a hundred and forty-four to the crown, and the book shows mine and Reina's at nothing because our fields under the Wall came in below zero this year, not because anybody's being kind. Rich, I'll take the water and put in my ten. It comes back to me next harvest grain for grain, and it's the first thing the crown has ever offered my own province, so I'd be a fool to argue with it."
 
-Rich declares a tax of 30%: 249 from Silke, 111 from Paddy; Clark, Reina and Rob have negative incomes and owe nothing. 360 in all. The crown will build the last two Wall links above Province 2 (80, all the crown's), opening Clark's strip for new land, and pays 5 of every square another province buys. Clark's 30 at the year's end.
+Silke: "Right in front of my Scroll and Bowl, Rob. Any soldier who walks through my fields pays the province five a step for the privilege."
 
-Public works: Rich builds the last two links of the Great Wall above Province 2, Clark's, at the crown's whole cost of 80. All four links stand over Province 2, and its strip below the Wall opens for new land. 350 of the works are still owed.
+Silke collects the 144 for the crown. Public works: the Province 2 Irrigation System is built on I13 and J13, Rich paying 20 and Silke 10; it adds 10 to Province 2's harvest from next year. 400 of the works are still owed.
 
-Clark: "Silke, two hundred and forty-nine. Paddy, a hundred and eleven. Counted twice, three hundred and sixty to the crown, and nobody's touched a grain on the way. Rich, I said I'd read the second Wall line in an even voice, so here it is: four of four over Province 2, crown's cost, Year Eleven. The line's full, it's closed, and it's written in ink. Now, since the strip you've just opened is a strip you kept shut for ten years, I'll take three squares on the far side, F11, F12 and G11, and I'd call ten a square from the crown a fair way to settle the arrears. Paddy, my door's open after the auction, out in the open, as you said."
+Paddy: "There's no ground left for me to buy on the coast this year, Rich, so the crown keeps its ten. Reina, here's the other five. It's been ten every good year and I'm not going to start haggling with the landlord who never squeezed me, not with two years left. Silke, eighty-four to the grain, and I watched you count it."
 
-Clark collects 360 for the crown. He asks for three squares of the new strip, F11, F12 and G11, and asks the crown for 10 a square rather than 5.
+Clark: "Three squares, Rich, P11, R9 and T9, ten from me and ten from the crown on each, just as you offered, and I've written the offer down in the same hand as all the others. Reina, here's your other five. You asked for it politely and didn't squeeze, and that goes in the book too, in the column people forget I keep."
 
-Silke: "Ten more squares, Rich, at your five a square: a hundred and fifty from me, fifty from the crown, and that leaves you plenty to build with. Count the tax I just paid, though: two hundred and forty-nine. With your fifty that makes three hundred, so the coast is still paying for its own mud and your Wall too. Congratulations on the open strip, Clark. It took four links over your roof before the crown remembered there was a sea."
-
-New land: Silke buys F27-F30, M30, N30, O30, P27-P29 (15 hers, 5 the crown's on each); fifty-four sea squares.
-
-Paddy: "Four more fields down the far end, Rich, at your five a square, and thank you for keeping to it again. I'll leave Silke the rest of the mud, because I want my purse full for the auction tonight."
-
-New land: Paddy buys Q28, Q29, Q30, R28 (15 his, 5 the crown's on each); twenty-five squares.
-
-Rich: "Clark, my dear friend, you'll have your five a square the moment the ink's dry, the same five Silke had and the same five Paddy had. I said five for every province tonight, and a crown that pays one man double in front of the coast won't hear the end of it until the dynasty falls. Your strip is open, and that's the arrears settled: four links of Wall, every grain of it the crown's."
-
-New land: the crown holds at 5 a square, so Clark buys F11, F12 and G11 on Province 2's strip (15 his, 5 the crown's on each). Rich buys none for Province 1. The crown has 483.
-
-Clark: "Five a square, the same as the coast. I've written it down as fair, Rich, and I've also written down that I asked. I don't need either of these lots and I won't pretend I do. But I've spent a good deal of this game buying pieces I didn't need, and I'm not going to stop now. Paddy, the Jar's yours to fight for, and I won't stand in your way. Reina, I'm sorry to say I've still got a pencil behind my ear."
-
-Reina: "Silke, in Year 4 I told you that if we wanted the same piece we'd talk it over before the auction, so here's the talk: the Customs House is yours, and I won't bid a grain against you. All I ask in return is that you remember who stood aside when you're sitting at the next set. The Jar's another matter. Paddy, I'll bid you for it honestly, and whatever it goes for, three quarters goes into the Pile I keep."
-
-Silke: "That Customs House has been lying around this table for eleven years, and tonight it comes to the coast. Anyone who wants to bid it up is welcome, but three quarters of every grain goes into the Pile and the crown's works, so count what you're throwing away first. Paddy, you can have your Jar, but if you mean to climb, you'll climb past my Scroll, so don't plan on it coming cheap."
-
-Paddy: "I've got my Customs House, thanks to Rob, so the first lot's not mine to fight over and I'll sit on my hands for it. The Jar's a different matter. I've lost lots by a grain before, and I won't lose this one that way. Reina, no hard feelings whichever way it goes."
-
-Paddy: "Silke, you don't need that Jar, and everybody here knows it. I do. I'll go one more step for it, and that's the last step, because I won't throw the whole rice harvest into the Pile over a pot. If you go past me, it's yours, and I'll say so plainly."
-
-Silke: "Paddy, I mean no harm by it, but count the board with me: you have seven hundred and forty grain, a Customs House, and Clark's Scroll one handshake away. I don't sell my own ladder to the man standing beside me on it. If you outbid me, you'll have earned the Jar, and the Pile will have earned a good deal more."
-
-The auctions: the Harvest Pile's Customs House goes to Silke at 2 (no other bid). Its Dragon Jar: Reina dropped out at 80, Clark (bidding only to keep it from Reina) at 55; Paddy raised to 300 and Silke to 550, so Silke takes the Jar at 301. Both lots are the Pile's own, so it keeps the whole price.
-
-(Storyteller's note: Paddy has 545 grain, not seven hundred and forty; and on a lot the Harvest Pile sells, the Pile keeps the whole price, not three quarters.)
-
-Silke: "Thank you, Paddy, I'll take the correction gladly: five hundred and forty-five, and the Pile keeps all three hundred and one. That's the most grain this coast has ever put back into the common bank in one night, and I'll ask Reina to write it down. The Customs House goes on P24 and the Jar on O25, right beside my man on P25, so if anyone wants either of them, they come through him."
-
-Silke places the Customs House on P24 and the Dragon Jar on O25, beside her soldier on P25. She holds a Land Deed Scroll and a Customs House of her set and needs a Wooden Bowl.
+New land: Clark buys P11, R9 and T9 for Province 6, 10 each from him and 10 each from the crown. Province 6 now has fifteen squares. Paddy and Clark each pay Reina the other 5: rent is 10.
 
 ## The board now (after Year 11's steps so far)
 
-- **Grain:** Reina 139, Clark 123, Rich 483, Silke 843, Paddy 545, **you 1.5**. **Harvest Pile:** 365.5.
-- **Realia on the board:** Silke's Land Deed Scroll on P25; Clark's Land Deed Scroll on I15; Clark's Dragon Jar on I16; Clark's Wooden Bowl on J16; Clark's Wooden Bowl on G15; Paddy's Customs House on R20; Silke's Customs House on P24; Silke's Dragon Jar on O25.
-- **Still beside the board (unsold):** nothing.
-- **Soldiers:** W1 on H17, W3 on L21, Silke1 on P25 (Silke's), W2 on T24.
+- **Grain:** Reina 109, Clark 246, Rich 288, Silke 758, Paddy 261, **you 197.5**. **Harvest Pile:** 640.5.
+- **Realia on the board:** Clark's Customs House on R20; Clark's Dragon Jar on S21; Silke's Land Deed Scroll on I12; Silke's Wooden Bowl on J12.
+- **Still beside the board (unsold):** Silke: 1 Customs House; Reina: 1 Land Deed Scroll; Paddy: 1 Dragon Jar; Clark: 1 Wooden Bowl.
+- **Soldiers:** W1 on I14, W2 on Q24, W3 on I20.
 - **Provinces raided so far** (their bought soldiers may move): 1, 2, 3, 5, 6.
-- **Population** x4. **Public works still owed:** 350.
+- **Population** x4. **Public works still owed:** 400.
 
-## Your move: the march
+## Your move: this year's auctions, all at once
 
-Each soldier steps one square (diagonals allowed) or stands still. raid=5 (10 in Province 1) takes 5 from that province's player, or the piece standing there instead; '-' raids nothing. Tolls are 5 each, paid to the province.
+There are 4 lots this year, sold in this order. Give your limits for every lot now; the Storyteller settles them one after another as rising auctions and narrates each climb. If you win a lot, you'll be asked where to place it.
 
-**W1 on H17:**
-- G16 [2] raid=5 tolls=[(2, 'the north river')]
-- G17 [1] raid=10 tolls=[]
-- G18 [1] raid=10 tolls=[]
-- H16 [2] raid=- tolls=[(2, 'the north river')]
-- H18 [1] raid=10 tolls=[]
-- I16 [2] raid=5 piece=DJ tolls=[(2, 'the north river')]
-- I17 [1] raid=- tolls=[]
-- I18 [1] raid=10 tolls=[]
-- stay
+1. **`2:CH` Silke's Customs House** (1 in stock). Still needed by: Reina, Paddy. Minimum 2 unless Silke sets it higher; a ceiling under the minimum counts as a pass.
+2. **`3:LD` Reina's Land Deed Scroll** (1 in stock). Still needed by: Paddy, Clark. Minimum 2 unless Reina sets it higher; a ceiling under the minimum counts as a pass.
+3. **`5:DJ` Paddy's Dragon Jar** (1 in stock). Still needed by: Silke, Reina. Minimum 2 unless Paddy sets it higher; a ceiling under the minimum counts as a pass.
+4. **`6:WB` Clark's Wooden Bowl** (1 in stock). Still needed by: Reina, Paddy. Minimum 2 unless Clark sets it higher; a ceiling under the minimum counts as a pass.
 
-**W3 on L21:**
-- K20 [4] raid=- tolls=[]
-- K21 [4] raid=- tolls=[]
-- K22 [4] raid=- tolls=[]
-- L20 [4] raid=- tolls=[]
-- L22 [4] raid=- tolls=[]
-- M20 [4] raid=- tolls=[]
-- M21 [4] raid=- tolls=[]
-- M22 [4] raid=- tolls=[]
-- stay
+**You still need:** nothing for your own set. **Your grain:** 197.5. **Everyone's:** Reina 109, Clark 246, Rich 288, Silke 758, Paddy 261, Rob 197.5.
 
-**W2 on T24:**
-- S23 [6] raid=- tolls=[]
-- S24 [6] raid=- tolls=[]
-- S25 [6] raid=5 tolls=[]
-- T23 [8] raid=- tolls=[]
-- T25 [S] raid=- tolls=[]
-- U23 [8] raid=- tolls=[]
-- U24 [S] raid=- tolls=[]
-- U25 [S] raid=- tolls=[]
-- stay
+- **pass** on a lot, or a **ceiling**: the most you'll pay for it.
+- **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.
+- Your limits are settled lot by lot, in order. If you've already won an earlier lot, a later limit above the grain you have left is cut to it.
+- Most lots draw one or two serious bidders; passing is normal.
 
-**Taking a piece:** a step marked `piece=` raids a square with realia on it. You take the piece or the 5; to take the piece, add `take: <soldier> <square of your desert>`, where it will stand (an empty desert square).
-- Clark's Dragon Jar on I16 (W1 can step there): the nearest empty desert squares are M15, M16, M17, M18.
-
-**Your grain:** you hold 1.5 and no pieces. A toll or a hire you can't cover becomes a debt (Note 7), and a player in debt can't hire, buy or change seats; a hire costs 20.
-
-**Distances (rounds) from each piece to your soldiers:**
-- Silke's Land Deed Scroll (P25): W1 8, W3 4, W2 4
-- Clark's Land Deed Scroll (I15): W1 2, W3 6, W2 11
-- Clark's Dragon Jar (I16): W1 1, W3 5, W2 11
-- Clark's Wooden Bowl (J16): W1 2, W3 5, W2 10
-- Clark's Wooden Bowl (G15): W1 2, W3 6, W2 13
-- Paddy's Customs House (R20): W1 10, W3 6, W2 4
-- Silke's Customs House (P24): W1 8, W3 4, W2 4
-- Silke's Dragon Jar (O25): W1 8, W3 4, W2 5
-
-**Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
+**Auctions drain the table.** Three quarters of every price goes to the Harvest Pile and only a quarter to the seller, so a bidding war makes everyone poorer: grain that would have paid tax and built the works. Settling a contested piece by a public deal before the auction (one of you stands aside for a favour, or for first claim on the next piece) is legitimate (rulebook Section 8).
 
 ## Your reply
 
 Reply in exactly this format:
 
 ```
-move: W1 <square or stay>; W3 <square or stay>; W2 <square or stay>; take: <none, or soldier and desert square>; hire: <no, or a square>
+move:
+  2:CH: pass | ceiling <n>; keep from <name> up to <n> (optional)
+  3:LD: pass | ceiling <n>; keep from <name> up to <n> (optional)
+  5:DJ: pass | ceiling <n>; keep from <name> up to <n> (optional)
+  6:WB: pass | ceiling <n>; keep from <name> up to <n> (optional)
 say: <what Rob says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Rob says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>
+if I drop out: <one short line, used for any lot you drop out of>
 ```

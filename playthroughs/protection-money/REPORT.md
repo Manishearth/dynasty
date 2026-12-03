@@ -2,30 +2,30 @@
 
 Planned and played as "The Dark Ages" (folder `dark-ages/`, now `protection-money/`); renamed by Manish after the game, since the revolt and Chaos it was named for never came.
 
-An agent-played game of Dynasty with six players: the Emperor, the Official, the Gentry, the Silk and Rice Peasants, and the Warlord. Provinces 4 and 7 were empty. Each seat was a tool-less `dynasty-player` agent in character, every cast member in the province their name puns on. One Storyteller session per two-year chapter refereed through the engine. A Director session chose the deck, wrote the actor's notes and handoffs, and steered lightly between chapters. The deck was shuffled with seed `350` (`seed.md`).
+An agent-played game of Dynasty with six players: the Emperor, the Official, the Gentry, the Silk and Rice Peasants, and the Warlord. Provinces 4 and 7 were empty. Each seat was a tool-less `dynasty-player` agent in character, every cast member in the province their name puns on. One Storyteller session per two-year chapter refereed through the engine (the replay needed more: see "Usage"). A Director session chose the deck, wrote the actor's notes and handoffs, and steered lightly between chapters. The deck was shuffled with seed `350` (`seed.md`).
 
-**It stopped after Year 12, as agreed, with no revolt called in twelve years.** Rich, the Gentry, took the throne with a set in Year 2 and ruled for ten years. Clark held a complete set beside the throne all that time, paid thirty a year by Rich to leave it unused, and in Year 12 he used it. The pieces his climb sent back to auction carried Paddy and then Silke into the Official's seat the same night. 310 of the works were never built.
+**Years 7–12 were replayed** after Manish found, on 2026-11-18, that a harvest square covers 2 × 2 squares of the map. The first take had bought 93 single squares, more than the board holds as harvest squares; the replay, from the end of Year 6 with the same deck and fresh agents, bought 41 (25 of them in Years 7–12), and the game ended differently. Years 1–6 stand as played, their 16 squares re-placed as 2 × 2 without changing play. See "The replay with 2 × 2 harvest squares" below; the first take's report is in `outtakes/years7-12-one-square-land/REPORT-years7-12.md`.
+
+**It stopped after Year 12, as agreed, with no revolt called in twelve years.** Rich, the Gentry, took the throne with a set in Year 2 and held it for nine more years. Clark held a complete set beside it for seven, paid thirty a year by Rich to leave it unused, and never fired it: in Year 9 Paddy made a set of the Warlord's spoils and took Clark's seat. After that a set came every year. Silke took the Official's seat from Paddy in Year 10 and the throne from Rich in Year 11. In the last auction Clark and Paddy each needed one Scroll, and Reina priced hers two grains above what either would pay. 320 of the works were never built.
 
 The record:
-- `game.py`: 378 entries, with `RESULT = export(...)`; run it with `run.py`.
+- `game.py`: run it with `run.py`; `RESULT = export(...)` at the end.
 - `log/year1–12/`: every prompt and reply.
 - `ledger.md`, `diaries/` and `narration.md`.
 - `state/setup.json` and `year1–12.json`.
-- `handoff/chapter-2–6.md` (the Director's) and `handoff/storyteller-4–6-notes.md` (the Storytellers').
+- `handoff/`: the Director's handoffs (`chapter-2`, `chapter-3`, `chapter-4-replay`, `chapter-5`, `chapter-5-year10`, `chapter-6`, `chapter-6-year12`) and the Storytellers' notes (`storyteller-4`, `-5`, `-5b`, `-6`, `-8-notes.md`).
+- `outtakes/years7-12-one-square-land/`: the first take of Years 7–12, set aside, with a README.
 
 ## The arc, and how it changed
 
-`scenario.md` aimed at **an early revolt, a stretch of Chaos, then a recovery**: the population doubles in Year 3, the next three harvests are lean, and a hard-taxing or broke Emperor faces a revolt around Years 4–6. Its fallbacks were a revolt that resolves at once, or no revolt if the table visibly came within a vote of one.
+`scenario.md` aimed at **an early revolt, a stretch of Chaos, then a recovery**: the population doubles in Year 3, the next three harvests are lean, and a hard-taxing or broke Emperor faces a revolt around Years 4–6.
 
-**None of that happened. No revolt was ever called**, so revolt, Chaos and the acclamation count are still untested by agents. The table didn't come within a vote: nobody even asked for agreement. Every diary from Year 4 to Year 6 named the pressure (a reserve of 19.5, then 4, then 0, against Clark's thirty a year), but nobody called it.
+**None of that happened. No revolt was ever called**, in either take. Every diary from Year 4 to Year 6 named the pressure (a reserve of 19.5, then 4, then 0, against Clark's thirty a year), but nobody called it. Why, as far as the record shows:
+- **Rich never gave a cause that stuck.** He taxed 30% every year of his reign and never went into debt as Emperor ("the crown ends this year at zero, but it ends it owing nobody"). He paid towards every peasant square from the doubling on, and kept every promise to Clark to the grain.
+- **Land arrived before the lean years.** The doubling came in Year 3, a year before the bad harvests, and the crown half-funded the first squares at once.
+- **Clark's set did the work a revolt would have done.** He was the player best placed to call one, and he was being paid not to act. A set takes the throne with no allies.
 
-Why the revolt never came, as far as the record shows:
-- **Rich never gave a cause that stuck.** He taxed 30% every year and never went into debt; his line was "the crown ends this year at zero, but it ends it owing nobody". He paid towards every peasant square from the doubling on, so "won't subsidise new land" never applied. He also kept every promise to Clark to the grain.
-- **Land arrived before the lean years.** The doubling came in Year 3, a year before the bad harvests, and the crown half-funded the first squares at once. By Year 5 the peasants' land carried them through. The booklets say peasants revolt "only when starvation threatens", and it never did.
-- **Clark's set did the work a revolt would have done.** He was the player best placed to call one, and he was being paid not to act. A set takes the throne with no allies, so he had no reason to share it in an acclamation.
-- **The Warlord sank instead of the crown.** At ×4 it was Rob who went into debt, in Year 12, with no time left for anyone to call a revolt on it.
-
-The scenario's "recovery through land" did happen, but under the same Emperor and without a fall first: 93 squares were bought, and the crown's reserve went from 0 in Year 6 to 443 in Year 11.
+So for the replay Manish set the arc the first take had found, the one the title names (`seed.md`, steering log): Rich keeps the throne by paying protection; Clark sits beside it on a set, paid to leave it unused, and uses it near the end; no revolt; a stop after Year 12. **The replay kept two of those and lost two.** No revolt was called and the game stopped as agreed. But Clark never used his set, and Rich lost the throne in Year 11, both to sets the players built and used themselves.
 
 ## The story in brief
 
@@ -33,13 +33,13 @@ The scenario's "recovery through land" did happen, but under the same Emperor an
 
 **Chapter 2, "Not One Grain Short" (Years 3–4).** The population doubled and land opened. Rich built the Winter Palace and the Marble Pagoda, and half-funded every peasant square. Clark spent 44 on a spare Jar and Bowl, just to keep them from Reina. Every piece of stock was sold by Year 3. Rob took his first piece, Reina's Customs House. The reserve fell to 19.5.
 
-**Chapter 3, "Owing Nobody" (Years 5–6).** Two lean years. A Storyteller's tip read the causes for revolt and the acclamation counts out to the table. Rich kept 30%, built almost nothing, paid Clark, and ended Year 6 on exactly 0, in debt to nobody. Rob took Paddy's Customs House. Silke bought land every year.
+**Chapter 3, "Owing Nobody" (Years 5–6).** Two lean years. A Storyteller's tip read the causes for revolt and the acclamation counts out to the table. Rich kept 30%, built almost nothing, paid Clark, and ended Year 6 on exactly 0, in debt to nobody. Rob took Paddy's Customs House. Silke bought land every year, ten harvest squares by Year 6.
 
-**Chapter 4, "A Grievance with a Number on It" (Years 7–8).** Good harvests. Rich dug canals in Provinces 5 and 6 and built two Wall links, both over his own province; Clark wrote the grievance down. Reina doubled the rent to 10. Silke reached 24 squares. Rob's W2 stood one round from Silke's Scroll, his last name, and his second disaster barred all his raids.
+**Chapter 4, "That's Your Receipt" (Years 7–8, replayed).** Good harvests. Rich dug both canal sections on Silke's coast and promised Paddy his second section "next in line"; Clark wrote it down and handed Paddy the receipt. The sea filled. Silke and Paddy asked for the same square in Year 7, Silke got it by table order, and it shut Paddy out of the sea, so he went to the desert. In Year 8 Silke planted her sixteenth harvest square and ran out of shore. Paddy bought his raided Customs House back from Rob for 40. Rich paid Clark thirty a sixth and seventh time, and the reserve climbed to 136.
 
-**Chapter 5, "A Very Short Rental" (Years 9–10).** Silke bought a soldier, stood it on her Scroll, and captured Rob's raider when it stepped beside it. Rich finished the Wall over Province 1 and built two links over Province 2. He bought a soldier of his own, which Rob captured at once. The reserve recovered to 188.
+**Chapter 5, "Admiring Costs Nothing" (Years 9–10, replayed).** Rich finished Paddy's canal a year to the day after the promise. Rob's W2 took Silke's Scroll, his last name: his objective was complete, and with it the right to change places with anyone, the throne included. He sold all three pieces instead, on sealed offers: the Customs House to Silke for 80, the Jar and Scroll to Paddy for 60 each. That gave Paddy a set, and he used it at once on Clark's seat. Clark's set went back to stock unfired, and Clark went to the rice coast. Year 10 brought the first auctions since Year 3. Rich built the whole Wall over his own province and planted five squares behind it. Clark won a Customs House and Jar by a grain each over Reina; Silke won a Scroll and a Bowl, the Bowl by a grain over Paddy, completed a set and took the Official's seat from Paddy within the hour. Rob kept his right in his pocket ("admiring costs nothing").
 
-**Chapter 6, "I Never Sold You the House" (Years 11–12).** At ×4 Rob's harvest sank him: he sold Paddy's Customs House back for 30 and the other two pieces to the Pile at 2. Silke bought the Customs House and her own Jar (301, to keep it from Paddy) and was one Bowl short. Clark refused her 300, then 500 with an oath, for his spare. In Year 12 he collected the tax and took the throne with the set he'd held since Year 2. His pieces went back to auction: Paddy won the Scroll and Jar at 13 each and took the Official's seat from Rich, and Silke won a Bowl at 17 and took it from Paddy.
+**Chapter 6, "Two Grains Short" (Years 11–12, replayed).** The population went to ×4. Silke won the Scroll by a grain over Clark, 227 to 226, and the Jar for 24, completed her second set and used it on the throne: Rich went to the Official's seat with 60, and Silke took the reserve. With the seats changed, Rob's objective lapsed (Silke, now the Emperor, no longer counted, and Rich had never been raided). In Year 12, a bad harvest at ×4, Rich ended the harvest 15 in debt and was paid out of it by his salary. Silke cut the tax to 20%, built the Province 3 Reservoir and paid all of Clark's new land. Clark and Paddy each needed only a Scroll; Paddy said aloud he'd bid all but 20 (334), Clark 403, and Reina set her minimum at 405. Nothing sold, and the table stopped.
 
 ## Verdicts
 
@@ -47,78 +47,82 @@ Agreed stop after Year 12 (§18, Notes 18–19): each player's final seat agains
 
 | Player | Drew | Ended | Grain | Verdict |
 |---|---|---|---|---|
-| Clark | Official | Emperor | 930 | won |
-| Silke | Silk Peasant | Official | 2,328 | won |
-| Paddy | Rice Peasant | Silk Peasant | 60 | won |
-| Rob | Warlord | Warlord | −28.5 (in debt) | held |
-| Reina | Emperor | Gentry | 107 | lost |
-| Rich | Gentry | Rice Peasant | 55 | lost |
+| Silke | Silk Peasant | Emperor | 629 (the reserve) | won |
+| Rich | Gentry | Official | 30 | won |
+| Paddy | Rice Peasant | Silk Peasant | 354 | won |
+| Rob | Warlord | Warlord | 197.5 | held |
+| Reina | Emperor | Gentry | 70.5 | lost |
+| Clark | Official | Rice Peasant | 428.5 | lost |
 
-**Four seat changes:** Year 2, Rich took the throne from Reina; Year 12, Clark took the throne from Rich, then Paddy took the Official's seat from Rich, then Silke took it from Paddy.
+**Five seat changes:** Year 2, Rich took the throne from Reina; Year 9, Paddy took the Official's seat from Clark; Year 10, Silke took it from Paddy; Year 11, Silke took the throne from Rich.
+
+## The replay with 2 × 2 harvest squares: what scarce land did
+
+| | One-square take (set aside) | 2 × 2 replay |
+|---|---|---|
+| Land bought in Years 7–12 | 77 single squares (Silke 44, Paddy 21) | 25 harvest squares (Silke 6, Paddy 6, Clark as Rice 7, Province 1 6) |
+| Land at the end | 93 single squares | 41 harvest squares (Province 1 8, Province 5 16, Province 6 17): 164 map squares |
+| Silke's shore | 54 squares, still buying in Year 11 | full at 16 in Year 8 |
+| Paddy's sea | 25 squares | shut in Year 7, when Silke took R28 by table order; the desert after that |
+| Auctions | none from Year 4 to Year 10 | none from Year 4 to Year 9, then every year from Year 10 |
+| Sets used | 4: Rich (Y2), Clark (Y12), Paddy and Silke (Y12) | 4: Rich (Y2), Paddy (Y9), Silke (Y10), Silke (Y11) |
+| Rich's reign | Years 2–12 | Years 2–11 |
+| Clark's set | used on the throne in Year 12 | never used; lost with his seat in Year 9 |
+| Rob's objective | stalled at three of four | complete in Year 9, never used, lapsed in Year 11 |
+| Richest player at the end | Silke 2,328 | Silke 629 (the reserve) |
+| Revolts | none | none |
+| Works unbuilt | 310 | 320 |
+
+- **The protection racket outlived its money's purpose.** In the first take land kept growing, the coast grew rich on it (Silke's harvest was +980 in Year 12), the crown's 30% of that brought the reserve to 443 by Year 11, and Rich could keep paying Clark until Clark chose his night. In the replay the sea was nearly full by Year 7 and Silke's shore was full in Year 8. From then on, as the narration put it, "every grain she earns from here has nothing left to buy but pottery". Grain that would have gone into land went into pieces instead: Silke paid 80 for Rob's Customs House, 222 for a Scroll and a Bowl, 251 for a Scroll and a Jar; Paddy 120 for Rob's Jar and Scroll; Clark 102 for a Customs House and a Jar. Rich's protection money bought Clark's silence, but it couldn't stop the coast buying sets, and the sets came one a year from Year 9.
+- **The Warlord sold his spoils because the buyers had cash.** In the first take Rob held his pieces until the ×4 harvest forced him to sell them back to the Pile at 2. In the replay he sold all three, the year he completed his objective, for 200 between two peasants with nowhere else to spend. Two of them made Paddy's set, the one that unseated Clark. That chain (no land to buy, cash for pieces, a set, a seat) is the replay's main finding, though one game can't show it would always run that way.
+- **Table order decided the sea.** Silke and Paddy asked for the same square in the same step in Year 7. Silke sits earlier and got it, and that one square closed off every corner of sea Paddy had left. Province 6 bought on the desert from then on, where room is plentiful (47) but Rob's pieces block squares. Province 4 never sat at this table, so its one sea corner near K25 didn't come up.
+- **Hunger at ×4 fell on the landless.** Rich, out of the throne and without land of his own, ended Year 12's harvest in debt; Rob, who never held land, sold his pieces in time. In the first take it was Rob in debt.
+- **What didn't change: no revolt.** Incomes were lower than in the first take, but the crown paid towards land, built what it promised and paid its Official on time, so no cause for revolt stuck; Rob mentioned in Year 12 that debt is how revolts start, and nobody took it up. Scarce land squeezed the table into the auction, not into a revolt.
 
 ## What the rules did
 
-- **A held set is a standing threat, and it can be rented.** Two sets completed in the first two years, and the second was held for ten years and paid off annually. Nothing in the rules makes a set decay or expire. This is the game's main finding: a held set and a salary did the work the scenario expected of a revolt.
-- **Six players, two pieces of each type, and every piece was sold by Year 3.** After that there were no auctions at all for eight years, until pieces came back through the Warlord's sell-back and Clark's climb. The middle of the game was land, works and the Warlord.
-- **Land early made the lean years painless.** The crown's half-subsidies from the first doubling meant the peasants' squares were paying before the bad harvests came. The peasant collapse game bought none and collapsed; this table bought 93 (Province 5 54, Province 6 25, Province 1 11, Province 2 3) and never had a player in debt until Rob in Year 12. Reina's Province 3 never got its Wall, so it never bought a square.
-- **×4 ruined the landless.** Rob's harvest was −40 in Year 11 and he had nothing but pieces to sell. Clark, with three squares bought only that year, fell from 228 to 153; Reina, with none, was carried by her rents of 50 and 25.
-- **A guard works as the rulebook says.** One bought soldier on Silke's Scroll stopped Rob for four years; his raider stepped beside it, and the guard captured it.
-- **The Warlord's objective** stalled at three of four. The raided pieces stayed on his desert until his own harvest forced him to sell them.
+- **A held set is a standing threat, and it can be rented** (Years 2–8): Clark was paid thirty a year for seven years. Nothing makes a set decay. But a rented set is only safe while nobody else can make one: the replay ended it with a rival set, not a revolt.
+- **Six players, two pieces of each type, and every piece was sold by Year 3.** For six years there were no auctions. The market reopened only when pieces came back, through the Warlord's sales and the sets' climbs, and then it ran every year.
+- **The Warlord's objective follows the seats.** "Realia-holding" means the seat (RULINGS), so when Silke took the throne in Year 11, her raided Scroll stopped counting and Rich, newly in a realia-holding seat, became a name Rob still needed: a completed objective lapsed through no act of the Warlord's. The engine plays it that way and the Director ruled to follow it (Y11, 164). It's a consequence no game had shown before.
+- **A completed objective went unused.** Rob held the right to change places with anyone, the throne included, for two years, and sold his pieces instead. His diary: undecided "between using the swap and being paid to keep it". Nobody paid.
+- **A seller's minimum can price out a whole table.** In the last auction Reina set the Scroll at 405, two above Clark's stated ceiling, and nothing sold.
 
 ## Steering
 
 All in `seed.md`'s steering log:
-- **The deck:** seed 350 kept, the scenario's recommendation. Of the four scouted, it alone had three lean years (4–6) followed by four good ones (7–10).
-- **The actor's notes:** written before Chapter 1 from the scenario's levers. Rewritten before Chapter 2 for Rich, Reina and Clark, because the throne had changed hands. Unchanged after that.
-- **One Storyteller's tip,** in Year 5, to Paddy and public: the seven causes for revolt, how one is called off, and the acclamation's three counts. Rules only. It didn't produce a revolt.
-- **Length:** stopped after Year 12 (`LAST_ROUND = 12`, set before Chapter 6). 430 was still owed in five works, which at one project a year couldn't be finished before about Year 15, and Years 11–12 were the scenario's last chance at a revolt.
-- **Not steered:** I didn't push for a revolt once the lean years passed without one. The scenario says not to force it.
+- **The deck:** seed 350, the scenario's recommendation, kept for the replay.
+- **The actor's notes:** written before Chapter 1, rewritten before Chapter 2 (the throne had changed hands). For the replay, rewritten before Year 7 towards the protection-money arc (Manish's direction: Rich pays the dangerous people at his elbow; Clark's loyalty rented by the year; Reina wants the chair by her own hand; Silke bargains rather than pulls the table down; Paddy's word for a crown that keeps its own). Rewritten again as seats changed: Clark, Paddy and Rob after Year 9 (Rob's old note ended "the chair is the prize", which with his objective complete pointed at the throne; the new one said a threat earns more held up than spent); Silke and Paddy after Year 10; Silke and Rich after Year 11. Stances only. Clark's first Year 7 launch went out before his note changed, and the Storyteller passed him the new one as a private note on playing his character.
+- **One Storyteller's tip,** in Year 5, to Paddy and public: the causes for revolt and the acclamation's counts. None in the replay.
+- **Length:** stopped after Year 12 (`LAST_ROUND = 12`). In the first take it was set before Chapter 6; in the replay the cut lost it, and it was set again before Year 7, so every card carried the round count.
+- **Not steered:** the Director didn't act against the sets. The notes leaned Rob away from the throne, and he never took it; whether the note or his own reading kept him off it, the record can't say.
 
 ## Not steering, but…
 
-- **Correcting a misreading of the guard rule.** Storyteller 5 read `rules-digest.md`'s "One raider can't break a free guard; two can" as a separate rule the engine fails to enforce, and suggested refusing such captures by hand. The rulebook (§14, "Guarding a piece") makes it a consequence of move order. The Chapter 6 handoff said to enforce nothing by hand. Had that ruling stood, a lone Warlord soldier could never have taken a guarded piece.
-- **Public rules corrections** (all in the ledger), none of which decided anything: Clark's Year 9 reading left out Province 8's disaster, and Silke repeated an out-of-date reserve figure in Year 10. A Year 12 note pointed out that the Emperor doesn't bid.
+- **The ruling on Rob's objective** (Y11, 164) decided whether he could still take the throne in Years 11–12. It followed the written rules and the engine.
+- **A public say reached sealed bidders** (Y12, 172–176): Paddy's "all but 20" on the Scroll was filed before the other auction prompts went out, against the Year 10 precedent that sealed limits are simultaneous. Clark's 403 was his grain less 20 and Reina's 405 was set against Clark's purse, so it probably didn't change the result.
+- **Public rules corrections** (all in the ledger), none of which decided anything.
 
 ## Rulings to look at
 
-The Storytellers' precedents are in `ledger.md` (about 35). These five go beyond the written rules and may want a ruling from Manish:
-- **(Y6, 084) A raider may take the 5 on a piece's square instead of the piece; that square is then raided, so the piece can never be taken from it.** This follows from "5 or the piece" and "a raided square is never raided again", but it gives a cheap way to make a piece permanently safe (Clark's Scroll on I15).
-- **(Y11, 144) The Warlord's raids stay on his record when the raided pieces leave his hands** (by sale or sell-back). This was read from RULINGS "A new Warlord", where the objective is things done.
-- **(Y11, 144) A harvest that will sink a player is a payment falling due.** Before it was paid, Rob could raise grain by a private sale (he sold Paddy his Customs House for 30) and then had to sell back. This is a little looser than Highway Rob-bery's Year 11 precedent, which allowed no private sale ahead of the sell-back.
-- **(Y12, 169) A seat change may be made at any step, and when a seat change and an offer cross, the step order decides.** Clark took the throne in the collect step, and Silke's 500 for his Bowl, sent in the land step, reached him after he no longer held it. RULINGS lets the players settle crossings in a revolt, but this one was settled by step order.
-- **(Y12, 169–177) Two sets completed in one auction:** each buyer was asked in the order the sets were completed, the later one hearing the earlier's choice.
+The Storytellers' precedents are in `ledger.md`. These go beyond the written rules and may want a ruling from Manish:
+- **(Y6, 084) A raider may take the 5 on a piece's square instead of the piece; that square is then raided, so the piece can never be taken from it.**
+- **(Y7, 097–099) Two seats asking for the same harvest square in one step: the earlier in table order gets it.** With 2 × 2 squares one such clash can shut a province out of the sea for good.
+- **(Y10, 135; Y12, 171) Overlapping harvest squares asked in one move are bought in the order asked; one that no longer fits is refused.** The land menus list corners that overlap each other, so players keep asking for both.
+- **(Y11, 164) A completed Warlord's objective lapses when the seats change** (see "What the rules did").
+- **(Y9, 128) The Emperor's promise to the Official goes with the chair:** Rich paid the new Official the thirty and Clark only the I Ching's 10.
 
 ## Usage
 
-| | 5-hour window | Weekly |
-|---|---|---|
-| End of Chapter 2 | 5% | 28% |
-| End of Chapter 3 | 8% | 29% |
-| End of Chapter 4 | 10% | 29% |
-| End of Chapter 5 | 12% | 29% |
-| End of Chapter 6 (end) | 17% | 31% |
-
-Storyteller context at each chapter's end: about 393k, 365k, 337k, 333k, 395k and 567k. Chapter 6 went past the 450k stop line in Year 12 and, under the stop rule, finished the year. Launch prompts ran 13–16k characters each, and every continuation carried its catch-up, so pasting prompts was the main cost. The spare Storyteller (7) was never woken.
-
-## Continuity and drift
-
-- **Voices held.** Clark kept his book "in my best hand" for twelve years and ended wearing it ("the man who keeps the paper trail ends up wearing it as a crown"). Rich fawned and kept every promise to the letter. Silke counted everyone's grain out loud. Paddy was careful and owed nobody. Rob smiled, lied, and paid his tax for "a nice clean reputation for the night I stop being nice". Reina's Year 4 line came true: the man paid to guard the crown was the one best placed to take it.
-- **Two slips in Chapter 6,** both caught and logged in the ledger. A fault in the Storyteller's script helper re-inserted Year 11's last block before Year 12's first prompt; it was removed and the prompt regenerated before any player saw it. And a few continuation messages carried a slightly abridged board card; the prompt files hold the full cards.
+Chapters 1–3 (which stand) ended at 29% of a weekly window. The replay ran in a new week, from 2% at the start of Chapter 4 to 6% at the end of Year 11 (`log.md` has each Storyteller's figures and every completion's tokens). The replay took five Storytellers for six years, not three: the sessions' windows were 400k, not the 450k the stop rule assumes, and each ran short after about a year and a half (Storyteller 4 ended Chapter 4 at about 340k; Storyteller 5 stopped after Year 9 at 298k; Storyteller 6 played Year 10; Storyteller 7 stopped after Year 11 at 328k; Storyteller 8 played Year 12). Several prompts were condensed by hand to save context, each noted in its log file.
 
 ## Engine and tool gaps
 
-**Still not applied by the engine** (scripted as `act()`s): minimum bids and the unsold-lot rule; the cards' extra effects (the Utility Tax, Breach, Repairs) and personal disasters; the one-project rule and prerequisites.
-
-**Tool gaps found** (shared tools; the first three were fixed by the main session after the game, 2026-10-28):
-- **`briefs.py`'s crown and collect menus assume the Warlord refuses tax.** Rob paid every year, and every Storyteller corrected the line by hand.
-- **`briefs.py`'s land menus don't carry the crown's per-square offer,** and its `free` prompt appends the new-land reminder to non-land prompts (rent, soldiers). Storytellers 4–6 patched both by hand.
-- **`rules-digest.md`'s guard line reads like a separate rule.** Suggest: "A raider must end a move straight beside the guard, which may then capture it; so one raider can't break a guard that's free to move, but two can."
-- **A bought soldier's move** has no prompt type; Storytellers 5–6 used a `free --short` prompt after the Warlord's march.
-
-**The harness:**
-- Bash commands with non-ASCII characters (§, en dashes), or heredocs with backticks, silently do nothing. Every Storyteller, and the Director, hit it.
-- Two Storytellers wrote their hand-over notes into the Director's own notes folder rather than the shared one. Chapters 4–6 put them in `handoff/` instead, which worked better.
+- **`give()` lifts the first piece of a type it finds.** With two Customs Houses on the board, Rob's sale to Paddy would have moved the wrong one; `game.py` pins the other around the call (Year 8). Shared engine, not changed.
+- **The 450k stop rule doesn't fit a 400k window.** Storytellers should plan for about one and a half years each, or relay prompts through subagents as the full game's replay did.
+- **Bash commands with non-ASCII characters or backticks** fail silently or with a parse error; every Storyteller wrote `game.py` additions through small Python scripts.
+- **Hand-written prompts aren't tracked by `seen.json`,** so a `briefs.py` prompt after one may repeat a line or two.
+- From the first take, still open: the engine doesn't apply minimum bids, the unsold-lot rule, the cards' extra effects or personal disasters (scripted as `act()`s).
 
 ## For the page
 
-`protection-money` (then `dark-ages`) is finished and built into `playthrough.html`. The title ("Protection Money"), subtitle ("Six players · twelve years · the Emperor pays to keep his throne") and description are in `game.py`'s `setup()`. `build_real.py` wasn't touched: the main session adds the game or drops it from `IN_PROGRESS` and rebuilds.
+The title ("Protection Money"), subtitle ("Six players · twelve years · the protection is paid, and the sets take the throne anyway") and description are in `game.py`'s `setup()`, the result and epilogue in its `export()`. Ready for the main session to rebuild `playthrough.html`.

@@ -1,28 +1,16 @@
-## Your board card (Year 11, from the engine)
-
-- **The short game:** Year 11 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
-- **Grain** 843. **Hold:** Land Deed Scroll P25, Customs House P24, Dragon Jar O25. **Still need:** Wooden Bowl, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Paddy (Rice Peasant).
-- **Warlord soldiers to your pieces** (rounds): Land Deed Scroll P25: W1 9, W3 3, W2 3; Customs House P24: W1 9, W3 3, W2 3; Dragon Jar O25: W1 8, W3 3, W2 4.
-- **Nearest unraided square of yours:** W1 6 (L24), W3 1 (N23), W2 3 (P22).
-- **Free squares for a new piece out of every Warlord soldier's reach this year:** L24–L25, M24–M25, N20, N24–N25, O19–O24, O26, P21–P23. **This year and next:** L25, M25, N25, O19, O26, P21–P23.
-- **Your province has been raided, so soldiers you buy can move.** Yours: Silke1 on P25.
-- **One round after this one:** the table stops after Year 12 (Note 19). A square of new land bought now pays back once at best, from Year 12's harvest. Grain in hand breaks ties at the end. Your average-year income now: +1005.
-
 ## At the table since your last turn
 
-Silke places the Customs House on P24 and the Dragon Jar on O25, beside her soldier on P25. She holds a Land Deed Scroll and a Customs House of her set and needs a Wooden Bowl.
+Reina: "Thank you both. Ten each, and nobody had to squeeze anybody, which is how it's going to stay. My Scroll doesn't go cheap this year. Anyone who wants it pays what it's worth to them, and everyone here knows who that is. Paddy, you and I want the same Customs House and the same Bowl, and we both know Silke can buy the Jar out from under either of us, so let's not make the Pile rich fighting each other."
 
-Rob marches: W1 onto G18 in Province 1 (10 from the crown), W3 to M22 in empty Province 4, W2 onto S25 in Province 6 (5 from Paddy). No hire.
+Paddy: "I'll be straight with you all: I need three pieces and there are two years left, so I'm bidding on all three, and the Scroll's the one I want most. Reina, you need the Customs House and the Bowl the same as I do. If you outbid me fairly, they're yours and I won't hold it against you. Clark, I know you want that Scroll too. I'll go as high as I honestly can and no higher. My Jar starts at ten, and whoever wants it can have it at that."
 
-Rob: "Congratulations on the Wall, Rich. It's a beautiful thing, and I'm sure it'll stop anyone who comes from the north, which is why I'm already south of it. Ten from the garden please, and Paddy, five from the rice for the walk, nothing personal. Silke, you've parked all your treasures next to one man, so I'll take that as an invitation."
+Clark: "I'll say it plainly so nobody has to guess: I want Reina's Scroll, and I'll pay for it. Paddy, you sold me this lesson in Year Nine. If you'd like to stand aside on the Scroll, I'll stand aside on the Customs House and we can both leave the Harvest Pile a little poorer than it'd like."
 
-## Your move: your soldier
+Rob: "Four lots, and not one with my name on it. I've got a full set and an empty tent, and I've learned this year that four hundred million people can't grow a single grain of rice in the desert. Bid away, friends. Three quarters of it goes into the Pile, and I'll clap for every grain. And Silke, five a step is a very fair toll. I'll be sure to wipe my feet."
 
-After the Warlord's march, the provinces' bought soldiers move. Silke1 stands on P25, guarding your Land Deed Scroll. A soldier guards only the piece it stands on: the Customs House on P24 and the Jar on O25 stand beside it, unguarded. No Warlord soldier is within one step of it (W3 on M22 and W2 on S25 are each four rounds from P25, P24 and O25).
+## You won Reina's Land Deed Scroll for 227 and Paddy's Dragon Jar for 24
 
-It may stay, or step one square (diagonals allowed) within reach: O24, O25, O26, P24, P26, Q24, Q25, Q26. Stepping onto your own piece guards that piece instead.
-
-Reply with `move: stay` or `move: Silke1 <square>`.
+Place each now (Note 10), each on its own a square of your province. Out of every Warlord soldier's reach for two rounds: none. A piece can't go on a raided square or under a work.
 
 **Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
 
@@ -31,7 +19,7 @@ Reply with `move: stay` or `move: Silke1 <square>`.
 Reply in exactly this format:
 
 ```
-move: <your choice>
+move: 3:LD <square>; 5:DJ <square>
 say: <what Silke says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Silke says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

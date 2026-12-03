@@ -1,0 +1,52 @@
+## Your board card (Year 9, from the engine)
+
+- **The short game:** Year 9 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
+- **Grain** 206. **Hold:** Customs House S20. **Still need:** Land Deed Scroll, Dragon Jar, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Silke (Silk Peasant).
+- **Warlord soldiers to your pieces** (rounds): Customs House S20: W1 11, W2 5, W3 10.
+- **Nearest unraided square of yours:** W1 9 (Q19), W2 1 (Q24), W3 8 (Q19).
+- **Free squares for a new piece out of every Warlord soldier's reach this year:** Q19–Q20, Q22–Q23, R19–R21, R23–R24, S19, S21–S22, S25. **This year and next:** Q19–Q20, Q22, R19–R21, S19, S21–S22, S25.
+- **Your province has been raided, so soldiers you buy can move.**
+- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +215; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
+
+## At the table since your last turn
+
+Rob: "Silke, darling, you said you'd pay honest grain, so I've brought your Scroll somewhere safe where we can talk about it properly: T23, lovely sea view. As for N14, Reina, Silke, Paddy, all three of you want one Customs House, and I've only got the one, so I'll hear offers once the Pile's settled. Highest friend wins. Rich, ignore the fellow by your Winter Palace. He's only admiring the brickwork."
+
+Rob's objective is complete: he has raided a piece from each of Reina, Clark, Paddy and Silke. From now on he may change places with anyone at the table, the throne included.
+
+Rob's march: W2 took Silke's Land Deed Scroll from P25 to T23 on the desert; W1 raided 5 from Clark on H15; W3 crossed into Province 1 at I20, one step from the Winter Palace, raiding 10 from the crown and paying it 5 in river toll.
+
+## Your move: an offer to Rob (optional)
+
+Rob has asked for offers, now, after the march. On his desert he holds three pieces, any of which he may sell for whatever he agrees (a private deal, paid grain to grain; no deal is binding until it's paid):
+- **Customs House on N14** (Reina's old piece).
+- **Dragon Jar on M15** (Clark's old spare).
+- **Land Deed Scroll on T23** (Silke's, taken this year).
+
+A piece bought from him goes at once onto a free, unraided square of your own province. His raids still count toward his objective whatever he sells.
+
+Name an offer for any piece you want (a price in grain, and anything else you're offering), or none. Rob hears every offer and chooses.
+
+Reply in exactly this format:
+
+```
+move: offer <piece> <n>[, <piece> <n>] | none
+say: <what you say out loud to the whole table, a line or two>
+aside: <one or two sentences to the camera>
+whisper: <"none", or "To Rob: ..." (a private offer)>
+```
+
+**Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
+
+## Your reply
+
+Reply in exactly this format:
+
+```
+move: <your choice>
+say: <what Paddy says out loud to the whole table, a line or two>
+aside: <one or two sentences, no more, that Paddy says to the camera, talking the audience through the move. The other players can't hear it.>
+whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>
+```
+
+(Sent with the Year 9 card lines and the table lines trimmed to what this player hadn't heard; the three offers were asked at the same time, as sealed offers.)

@@ -1,8 +1,7 @@
 move: rent 10 from each peasant
-say: "Good harvest everywhere, five hundred and ten to the silk coast and two-fifty to the rice, all paid out to the grain, and you can count it while I watch. Ten from each of you, no conditions, same as last year. I could ask for more in a year like this, and I'm not going to. And Silke, here's some free advice from your landlord: the desert's one Scroll short of a set, and W2 is standing on your doorstep. Keep that Scroll somewhere he can't reach it."
-aside: "Ten grain off seven hundred and fifty is nothing to Silke, and that's why I'm asking for so little. Everyone at this table can see which landlord didn't get greedy in a fat year. The real point was the Scroll warning: if Rob completes his set, every set on this board goes through his hands, so Silke keeping hers safe protects me too."
+say: "Good harvest, so it's paid out to the grain: Rich sixty, Clark twenty, me twenty, Silke three hundred and sixty, Paddy one hundred and ninety, Rob nothing. Rent's ten each, same as last year. I said I wouldn't ask more while the harvests stay good, and they have, so I'm not. Rob, once the Pile's settled I'd like a word about what that Customs House on N14 costs, before Paddy's forty becomes the price everyone pays."
+aside: "Silke's sitting on seven hundred grain and I could squeeze her for a lot more than ten, but a promise kept in front of Clark's book is worth more to me than whatever I'd squeeze out of her. With a hundred and twenty-one in hand I can start pricing the set back off the desert, and Rob's down to thirty-seven, so he needs to sell more than I need to buy."
 whisper: none
 
 ---
-
-Ruling: rent above the minimum is a negotiation (precedent Y8, 102-103): each peasant owes 5 and gets a free prompt to agree to 10. Both asked at once.
+Ruling: rent 5 owed by each peasant now; the other 5 is put to Silke and Paddy with their land prompts (as Year 8). Aside misstates her grain: 81 now, 101 with both rents at 10, not 121; stated plainly in her next prompt.

@@ -1,8 +1,10 @@
 ## At the table since your last turn
 
-Rob marches, raiding nothing: W1 stands on H16; W2 wades to Q26, one square from Silke's Scroll on P25; W3 walks into empty Province 4 at J19, two from the Winter Palace. No hire. Salaries: Rich pays Clark 30, as promised. The crown ends Year 8 with 48.
+Rob marches, raiding nothing: W1 stays on H16; W2 to sea at Q26, one step from Silke's Scroll on P25; W3 to J19 in empty Province 4.
 
-Year 8 ends. Grain: Reina 66, Clark 194, Rich 48, Silke 243, Paddy 109, Rob 35. Two links of the Great Wall stand above Province 1; works still owed 590. Silke farms twenty-four sea squares, Paddy eleven, Rich four. Rob holds three pieces and needs only Silke's Scroll. No revolt has been called.
+Paddy: "Forty it is, Rob, and here it is counted out, so nobody owes anybody anything. I won it for nine and I'm buying it back for forty, and I'd rather pay you fair than spend five years glaring at your tent. It's going on S20, well up the coast, and I'll thank your soldiers to admire it from a distance."
+
+Paddy buys his old Customs House back from Rob for 40 and puts it on S20; the raid still counts toward Rob's objective. Salaries: Rich pays Clark 30, as promised, a seventh year. Year 8 ends: Reina 71, Clark 194, Rich 136, Silke 354, Paddy 105, Rob 75; the Harvest Pile 1565.
 
 ## Rob's diary
 

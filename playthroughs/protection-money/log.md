@@ -110,104 +110,117 @@ Usage, Chapter 3 Storyteller: start 122k context (5-hour 6%, weekly 28%).
 | 090 | Paddy | Diary | log/year6/090-paddy-* | 14,780 |
 
 Usage, Chapter 3 Storyteller: start 122k context (5-hour 6%, weekly 28%); end 337k context (5-hour 8%, weekly 29%).
-| 091 | Clark | I Ching (The Wall Is Breached) (launch) | log/year7/091-clark-* | 8,715 |
-| 092 | Reina | Rent: Paddy 5, asks Silke 10 (launch) | log/year7/092-reina-* | 9,109 |
-| 093 | Silke | Rent above the minimum: pays 10 (launch) | log/year7/093-silke-* | 8,938 |
-| 094 | Rich | Crown: 30%, Province 5 canal, 5 a square, Clark 30 (launch) | log/year7/094-rich-* | 10,448 |
-| 095 | Clark | Collect | log/year7/095-clark-* | 11,335 |
-| 096 | Silke | New land: six squares | log/year7/096-silke-* | 11,456 |
-| 097 | Paddy | New land: three squares (launch) | log/year7/097-paddy-* | 9,963 |
-| 098 | Rich | Province 1's square: E24 (F21 was its own) | log/year7/098-rich-* | 12,156 |
-| 099 | Rob | March: no raids on 5-7; W2 to R25 (launch) | log/year7/099-rob-* | 11,789 |
-| 100 | Clark | I Ching (Careless Prosperity) | log/year8/100-clark-* | 13,568 |
-| 101 | Reina | Rent: asks both peasants 10 | log/year8/101-reina-* | 12,394 |
-| 102 | Silke | Rent above the minimum: pays 10 | log/year8/102-silke-* | 13,913 |
-| 103 | Paddy | Rent above the minimum: pays 10 | log/year8/103-paddy-* | 12,109 |
-| 104 | Rich | Crown: 30%, two Wall links over Province 1, 5 a square, F25, Clark 30 | log/year8/104-rich-* | 15,547 |
-| 105 | Clark | Collect | log/year8/105-clark-* | 15,641 |
-| 106 | Silke | New land: eight squares | log/year8/106-silke-* | 15,886 |
-| 107 | Paddy | New land: four squares | log/year8/107-paddy-* | 14,278 |
-| 108 | Rob | March: no raids; W2 to Q26 | log/year8/108-rob-* | 16,191 |
-| 109 | Rob | Diary | log/year8/109-rob-* | 17,073 |
-| 110 | Reina | Diary | log/year8/110-reina-* | 14,581 |
-| 111 | Rich | Diary | log/year8/111-rich-* | 17,313 |
-| 112 | Clark | Diary | log/year8/112-clark-* | 17,195 |
-| 113 | Silke | Diary | log/year8/113-silke-* | 17,254 |
-| 114 | Paddy | Diary | log/year8/114-paddy-* | 15,270 |
 
-Usage, Chapter 4 Storyteller: start 127k context (5-hour 9%, weekly 29%); end 333k context (5-hour 10%, weekly 29%).
-| 115 | Clark | I Ching (Storms and Raiders) (launch) | log/year9/115-clark-* | 9,432 |
-| 116 | Reina | Rent: asks both peasants 10 (launch) | log/year9/116-reina-* | 9,691 |
-| 117 | Silke | Rent above the minimum: pays 10 (launch) | log/year9/117-silke-* | 9,730 |
-| 118 | Paddy | Rent above the minimum: pays 10 (launch) | log/year9/118-paddy-* | 9,257 |
-| 119 | Rich | Crown: 30%, last two Wall links over Province 1, 10 a square, Clark 30 (launch) | log/year9/119-rich-* | 11,232 |
-| 120 | Clark | Collect | log/year9/120-clark-* | 11,747 |
-| 121 | Silke | New land: ten squares; buys a soldier for the Scroll | log/year9/121-silke-* | 12,366 |
-| 122 | Paddy | New land: six squares | log/year9/122-paddy-* | 11,470 |
-| 123 | Rich | Province 1's squares: D24, E25, F26 (F22, G23 were its own) | log/year9/123-rich-* | 13,290 |
-| 124 | Rob | March: W1 raids Province 1, W2 beside Silke's guard (launch) | log/year9/124-rob-* | 12,782 |
-| 125 | Silke | Soldier: captures W2 | log/year9/125-silke-* | 14,480 |
-| 126 | Clark | I Ching (Spring Floods) | log/year10/126-clark-* | 14,614 |
-| 127 | Reina | Rent: asks both peasants 10 | log/year10/127-reina-* | 13,148 |
-| 128 | Silke | Rent above the minimum: pays 10 | log/year10/128-silke-* | 16,219 |
-| 129 | Paddy | Rent above the minimum: pays 10 | log/year10/129-paddy-* | 13,937 |
-| 130 | Rich | Crown: 30%, two Wall links over Province 2, 5 a square, Clark 30 | log/year10/130-rich-* | 17,494 |
-| 131 | Clark | Collect | log/year10/131-clark-* | 16,773 |
-| 132 | Silke | New land: ten squares | log/year10/132-silke-* | 18,471 |
-| 133 | Paddy | New land: four squares | log/year10/133-paddy-* | 16,109 |
-| 134 | Rich | Province 1's squares: four; buys a soldier on H17 | log/year10/134-rich-* | 19,500 |
-| 135 | Rob | March: W1 captures Rich's soldier; hires W2 on T24 | log/year10/135-rob-* | 17,566 |
-| 136 | Silke | Soldier: back onto the Scroll | log/year10/136-silke-* | 20,431 |
-| 137 | Rob | Diary | log/year10/137-rob-* | 18,497 |
-| 138 | Reina | Diary | log/year10/138-reina-* | 15,803 |
-| 139 | Rich | Diary | log/year10/139-rich-* | 21,131 |
-| 140 | Clark | Diary | log/year10/140-clark-* | 18,608 |
-| 141 | Silke | Diary | log/year10/141-silke-* | 21,315 |
-| 142 | Paddy | Diary | log/year10/142-paddy-* | 17,775 |
-| 143 | Clark | I Ching (Population Doubles, x4) (launch) | log/year11/143-clark-* | 10,540 |
-| 144 | Rob | Harvest due at -40: offers Paddy T23 for 30 (launch) | log/year11/144-rob-* | 10,866 |
-| 145 | Paddy | Buys the Customs House from Rob for 30, on R20 (launch) | log/year11/145-paddy-* | 10,053 |
-| 146 | Reina | Rent: asks Silke 50, Paddy 25 (launch) | log/year11/146-reina-* | 11,147 |
-| 147 | Silke | Rent above the minimum: pays 50 (launch) | log/year11/147-silke-* | 11,342 |
-| 148 | Paddy | Rent above the minimum: pays 25 | log/year11/148-paddy-* | 11,969 |
-| 149 | Rich | Crown: 30%, last two Wall links over Province 2, 5 a square, Clark 30 (launch) | log/year11/149-rich-* | 12,575 |
-| 150 | Clark | Collect; land F11, F12, G11, asks 10 a square | log/year11/150-clark-* | 14,240 |
-| 151 | Silke | New land: ten squares | log/year11/151-silke-* | 13,702 |
-| 152 | Paddy | New land: four squares | log/year11/152-paddy-* | 13,771 |
-| 153 | Rich | Holds at 5 a square for Clark | log/year11/153-rich-* | 14,971 |
-| 154 | Clark | Auctions: keeps from Reina only | log/year11/154-clark-* | 17,215 |
-| 155 | Reina | Auctions: stands aside on the Customs House, 80 on the Jar | log/year11/155-reina-* | 14,997 |
-| 156 | Silke | Auctions: 600 on the Customs House, keeps the Jar from Paddy to 200 | log/year11/156-silke-* | 16,633 |
-| 157 | Paddy | Auctions: 200 on the Jar | log/year11/157-paddy-* | 16,503 |
-| 158 | Silke | Live raise on the Jar: 550 | log/year11/158-silke-* | 18,316 |
-| 159 | Paddy | Live raise on the Jar: 300 | log/year11/159-paddy-* | 18,001 |
-| 160 | Silke | Places the Customs House (P24) and Jar (O25) | log/year11/160-silke-* | 19,424 |
-| 161 | Rob | March: W1 raids Province 1, W2 raids Province 6 | log/year11/161-rob-* | 17,208 |
-| 162 | Silke | Soldier: stays on the Scroll | log/year11/162-silke-* | 20,482 |
-| 163 | Clark | I Ching (Bad Harvest) | log/year12/163-clark-* | 20,038 |
-| 164 | Reina | Rent: asks Silke 50, Paddy 25 again | log/year12/164-reina-* | 18,205 |
-| 165 | Silke | Rent: pays 50; offers Clark 300 for his spare Bowl | log/year12/165-silke-* | 23,052 |
-| 166 | Paddy | Rent: pays 25 | log/year12/166-paddy-* | 20,807 |
-| 167 | Clark | Refuses Silke's 300 for the Bowl | log/year12/167-clark-* | 22,465 |
-| 168 | Rich | Crown: 30%, second Province 5 canal section, 5 a square, Clark 30 | log/year12/168-rich-* | 19,916 |
-| 169 | Clark | Collects 414, then takes the throne with his set | log/year12/169-clark-* | 24,964 |
-| 170 | Silke | No land; offers 500 for the Bowl (too late) | log/year12/170-silke-* | 25,767 |
-| 171 | Paddy | No land | log/year12/171-paddy-* | 22,763 |
-| 172 | Reina | Auctions: Scroll at 10, passes on the rest | log/year12/172-reina-* | 22,138 |
-| 173 | Silke | Auctions: Jar at 2, 1459 on the Bowl | log/year12/173-silke-* | 28,731 |
-| 174 | Paddy | Auctions: 375 on the Scroll, 400 on the Jar, Bowl at 2 | log/year12/174-paddy-* | 26,115 |
-| 175 | Rich (Official) | Auctions: 12, 12, 16 | log/year12/175-rich-* | 23,202 |
-| 176 | Paddy | Places Scroll and Jar; replaces Rich as Official | log/year12/176-paddy-* | 28,275 |
-| 177 | Silke | Places the Bowl; replaces Paddy as Official | log/year12/177-silke-* | 31,459 |
-| 178 | Rob | March: W1 raids Province 1, W2 raids Province 6 | log/year12/178-rob-* | 23,197 |
-| 179 | Clark (Emperor) | Salaries: Silke 30 | log/year12/179-clark-* | 28,434 |
-| 180 | Rob | Diary | log/year12/180-rob-* | 24,364 |
-| 181 | Reina | Diary | log/year12/181-reina-* | 24,681 |
-| 182 | Rich | Diary | log/year12/182-rich-* | 25,919 |
-| 183 | Clark | Diary | log/year12/183-clark-* | 29,416 |
-| 184 | Silke | Diary | log/year12/184-silke-* | 33,271 |
-| 185 | Paddy | Diary | log/year12/185-paddy-* | 30,299 |
+## Chapter 4
 
-Usage, Chapter 5 Storyteller: start 138k context (5-hour 10%, weekly 29%); end 395k context (5-hour 12%, weekly 29%).
+| # | Seat(s) | Step | Files | Tokens |
+|---|---|---|---|---|
+| 091 | Clark | I Ching (The Wall Is Breached) (launch) | log/year7/091-clark-* | 8,921 |
+| 092 | Reina | Rent: asks 10 each (launch) | log/year7/092-reina-* | 9,468 |
+| 093 | Silke | Rent above the minimum: pays 10, asks the Gentry to speak for the coast (launch) | log/year7/093-silke-* | 9,227 |
+| 094 | Paddy | Rent above the minimum: pays 10 (launch) | log/year7/094-paddy-* | 8,833 |
+| 095 | Rich | Crown: 30%, Province 5 canal, C25, 5 a square, Clark 30 (launch) | log/year7/095-rich-* | 10,860 |
+| 096 | Clark | Collect (111) | log/year7/096-clark-* | 11,540 |
+| 097 | Silke | New land: C27, C29, E29, P29, R28 | log/year7/097-silke-* | 11,716 |
+| 098 | Paddy | New land: asks R28 and T19; T19 bought | log/year7/098-paddy-* | 11,078 |
+| 099 | Paddy | New land: T17 in R28's place | log/year7/099-paddy-* | 12,565 |
+| 100 | Rob | March: H16, R25, K18 (launch) | log/year7/100-rob-* | 12,073 |
+| 101 | Clark | I Ching (Careless Prosperity) | log/year8/101-clark-* | 13,524 |
+| 102 | Reina | Rent: 10 each again, will speak for the coast | log/year8/102-reina-* | 12,604 |
+| 103 | Rich | Crown: 30%, finishes the Province 5 canal, 10 a square, Clark 30 | log/year8/103-rich-* | 15,009 |
+| 104 | Clark | Collect (156); writes down Paddy's canal promise | log/year8/104-clark-* | 15,318 |
+| 105 | Silke | New land: A28; rent 10 | log/year8/105-silke-* | 14,671 |
+| 106 | Paddy | New land: T15, T21; rent 10 | log/year8/106-paddy-* | 15,415 |
+| 107 | Rob | March: no raids; offers Paddy the Customs House at 40 | log/year8/107-rob-* | 14,723 |
+| 108 | Paddy | Buys his Customs House back from Rob (40), on S20 | log/year8/108-paddy-* | 16,701 |
+| 109 | Rob | Diary | log/year8/109-rob-* | 15,628 |
+| 110 | Reina | Diary | log/year8/110-reina-* | 14,449 |
+| 111 | Rich | Diary | log/year8/111-rich-* | 16,661 |
+| 112 | Clark | Diary | log/year8/112-clark-* | 16,948 |
+| 113 | Silke | Diary | log/year8/113-silke-* | 16,212 |
+| 114 | Paddy | Diary | log/year8/114-paddy-* | 17,452 |
 
-Usage, Chapter 6 Storyteller: start 121k context (5-hour 12%, weekly 30%); end 567k context (5-hour 17%, weekly 31%).
+Usage, Chapter 4 Storyteller: start 132k context (weekly 2%); end about 340k context (weekly 3%). Diary prompts 109-114 and the march prompt 107 were sent condensed by hand (card left out of the diaries).
+
+## Chapter 5
+
+Usage, Chapter 5 Storyteller: start 145k context (weekly 4%).
+
+| # | Seat(s) | Step | Files | Tokens |
+|---|---|---|---|---|
+| 115 | Clark | I Ching (Storms and Raiders) (launch) | log/year9/115-clark-* | 9,542 |
+| 116 | Reina | Rent: 10 each again (launch) | log/year9/116-reina-* | 9,721 |
+| 117 | Rich | Crown: 30%, finishes the Province 6 canal, 10 a square, Official 30 (launch) | log/year9/117-rich-* | 11,017 |
+| 118 | Clark | Collect (177) | log/year9/118-clark-* | 11,252 |
+| 119 | Silke | New land: none left; rent 10 (launch) | log/year9/119-silke-* | 10,214 |
+| 120 | Paddy | New land: T13, U23; rent 10 (launch) | log/year9/120-paddy-* | 10,628 |
+| 121 | Rob | March: takes Silke's Scroll to T23 (objective complete), H15, I20 (launch) | log/year9/121-rob-* | 11,276 |
+| 122 | Reina | Offer to Rob: CH 35, DJ 25 | log/year9/122-reina-* | 12,289 |
+| 123 | Silke | Offer to Rob: CH 80, LD 50 | log/year9/123-silke-* | 12,055 |
+| 124 | Paddy | Offer to Rob: DJ 60, LD 60 | log/year9/124-paddy-* | 12,376 |
+| 125 | Rob | Sells CH to Silke (80), DJ and LD to Paddy (60 each) | log/year9/125-rob-* | 13,796 |
+| 126 | Paddy | Places DJ, LD; uses his set on Clark (126b: places them in Province 2) | log/year9/126-paddy-*, 126b | 14,686 |
+| 127 | Silke | Places CH on M24 | log/year9/127-silke-* | 13,011 |
+| 128 | Rich | Salaries: Paddy 30, Clark 10 for the I Ching | log/year9/128-rich-* | 14,598 |
+| 129 | Clark | I Ching (Spring Floods), still the appointee (launch); Storyteller 5b takes Year 10 | log/year10/129-* | 11,837 |
+| 130 | Reina | Rent: 10 each (launch) | log/year10/130-* | 11,415 |
+| 131 | Rich | Crown: 30%, all four Province 1 Wall links (160), 10 a square, Official 30 (launch) | log/year10/131-* | 11,537 |
+| 132 | Paddy | Collect (171) (launch) | log/year10/132-* | 10,950 |
+| 133 | Rich | New land: C21, C23, D15, D17, D19 on the strip (100) | log/year10/133-* | 14,216 |
+| 134 | Silke | Rent 10; no land (launch) | log/year10/134-* | 12,020 |
+| 135 | Clark | Rent 10; land R11, T11 (S11, U11 overlapped) | log/year10/135-* | 14,641 |
+| 136 | Paddy | Auctions: CH min 9; WB 140 | log/year10/136-* | 14,394 |
+| 137 | Reina | Auctions: CH 50, LD min 10, DJ 50, WB 12 | log/year10/137-* | 15,484 |
+| 138 | Silke | Auctions: LD 230 (keep 260), DJ min 10, WB 280 (keep 300) | log/year10/138-* | 15,126 |
+| 139 | Clark | Auctions: CH 55 (keep 65), LD 80, DJ 55 (keep 60), WB min 2 | log/year10/139-* | 17,899 |
+| 140 | Rob | Auctions: passes on all four (launch) | log/year10/140-* | 12,566 |
+| 141 | Clark | Places CH R20, DJ S21 | log/year10/141-* | 19,783 |
+| 142 | Silke | Places LD, WB; uses her set on Paddy (142b: places them on I12, J12) | log/year10/142-*, 142b | 17,315 + 17,966 |
+| 143 | Rob | March: W1 I14 (5 from Silke), W2 Q24 (5 from Clark), W3 stays | log/year10/143-* | 16,867 |
+| 144 | Rich | Salaries: Silke 30, Clark 10, Paddy 15 | log/year10/144-* | 18,804 |
+| 145-150 | all | Diaries, Years 9-10 (condensed prompts but Clark's) | log/year10/145-* to 150-* | Clark 22,032; Reina 16,792; Rich 20,267; Silke 19,745; Paddy 15,731; Rob 18,389 |
+
+## Chapter 6
+
+Usage, Chapter 6 Storyteller (Years 11 so far): start 136k context (weekly 5%).
+
+| # | Seat(s) | Step | Files | Tokens |
+|---|---|---|---|---|
+| 151 | Clark | I Ching (Population Doubles, x4), still the appointee (launch) | log/year11/151-* | 10,366 |
+| 152 | Reina | Rent: 10 each (launch) | log/year11/152-* | 10,724 |
+| 153 | Rich | Crown: 30%, Province 2 Irrigation (crown 20, Silke 10), 10 a square, Official 30; whisper to Rob (launch) | log/year11/153-* | 12,188 |
+| 154 | Silke | Collect (144); pays 10 of the Irrigation (launch); 154b: sites it on I13:J13 | log/year11/154-*, 154b | 11,349 + 12,456 |
+| 155 | Paddy | No land (none open); rent 10 (launch) | log/year11/155-* | 11,093 |
+| 156 | Clark | Land P11, R9, T9 (10/10); rent 10 | log/year11/156-* | 13,456 |
+| 157 | Silke | Auctions: CH min 40, LD 250, DJ 320 | log/year11/157-* | 15,591 |
+| 158 | Reina | Auctions: CH 43, LD min 97, DJ 23, WB 37 | log/year11/158-* | 14,431 |
+| 159 | Paddy | Auctions: CH 50, LD 140, DJ min 10, WB 50 | log/year11/159-* | 13,848 |
+| 160 | Clark | Auctions: LD 226, WB min 2 | log/year11/160-* | 15,843 |
+| 161 | Rob | Auctions: passes on all four; whisper to Rich, 160 to stay out (launch) | log/year11/161-* | 12,448 |
+| 162 | Silke | Places LD G12, DJ G13; uses her set on Rich: Silke Emperor | log/year11/162-* | 17,367 |
+| 163 | Paddy | Places CH O19, WB O20 | log/year11/163-* | 15,287 |
+| 164 | Rob | March: W1 J14 (5 from Rich), W2 P23 (5 from Paddy), W3 the Winter Palace (20); objective lapsed (Director's ruling); whisper to Rich | log/year11/164-* | 16,410 |
+| 165 | Silke | Salaries as Emperor: Rich 30, Clark 10 | log/year11/165-* | 18,882 |
+
+Usage at the end of Year 11 (Storyteller 7): 328k context (weekly 6%). Year 12 goes to a fresh Storyteller (handoff/storyteller-6-notes.md).
+
+Usage, Year 12 Storyteller (Storyteller 8): start about 60k context.
+
+| # | Seat(s) | Step | Files | Tokens |
+|---|---|---|---|---|
+| 166 | Clark | I Ching (Bad Harvest, x4), still the appointee (launch) | log/year12/166-* | 12,114 |
+| 167 | Reina | Harvest paid (Rich 15 in debt); rent 10 each (launch) | log/year12/167-* | 10,693 |
+| 168 | Silke | Crown: 20%, Province 3 Reservoir paid in full, land paid in full, Official 45 (launch) | log/year12/168-* | 12,143 |
+| 169 | Rich | Collect (88), in debt (launch) | log/year12/169-* | 14,421 |
+| 170 | Reina | Sites the Reservoir on K9:L11 | log/year12/170-* | 12,661 |
+| 171 | Clark | Land P7, R7, crown paying (Q7 overlapped); rent 10 | log/year12/171-* | 15,398 |
+| 172 | Paddy | Auctions: LD 334 (all but 20, said aloud), DJ min 2; rent 10 (launch) | log/year12/172-* | 13,623 |
+| 173 | Reina | Auctions: LD min 405, passes DJ, WB | log/year12/173-* | 15,684 |
+| 174 | Rich | Auctions: passes all (in debt) | log/year12/174-* | 16,981 |
+| 175 | Clark | Auctions: LD 403, WB min 2; nothing sells | log/year12/175-* | 17,974 |
+| 176 | Rob | Auctions: passes all (launch) | log/year12/176-* | 12,918 |
+| 177 | Rob | March: W1 K15 (5 from Reina), W2 Q23 (5 from Clark), W3 the Marble Pagoda (20) | log/year12/177-* | 15,755 |
+| 178 | Silke | Salaries: Rich 45 (15 to the debt), Clark 10; said 654 (629, corrected). The table stops | log/year12/178-* | 15,315 |
+| 179-184 | all | Diaries, Years 11-12 | log/year12/179-* to 184-* | 15,785-19,939 each |
+
+Snapshot `state/year12.json`. The game ends at the agreed stop: Silke Emperor (win), Rich Official (win), Paddy Silk (win), Reina Gentry (loss), Clark Rice (loss), Rob Warlord (hold). Owed 320.

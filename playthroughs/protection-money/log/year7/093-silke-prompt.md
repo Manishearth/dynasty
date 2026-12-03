@@ -4,7 +4,7 @@ This is a performance, so stay in Silke's voice. Use no tools and read no files;
 
 ## The table
 
-Six players, about ten years. Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
+Six players, 12 rounds, then the table stops (Note 19). Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
 
 Clark, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Reina, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). The Emperor appoints someone to read the I Ching card.
 
@@ -12,12 +12,12 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 
 ## Where Silke stands (the game's record so far)
 
-- **Year 3:** Bought three sea squares N26, N27, O27 (30 hers, 30 crown): +60 a year from Year 4. Bid 8 for the Customs House (lost to Paddy at 9) and 4 for the Bowl. Jar sold to Clark at 29 (quarter 7). 19 grain. "Land is the one thing nobody can bid away from me."
-- **Year 4:** Good harvest (+80). Offered Reina 10 rent for a public promise; Reina declined, paid 5. Bought M26, M27 (20 hers, 20 crown): five squares, +100 a year from Year 5. Paid 24 of the 33 tax. 50 grain. Wants a Bowl off Clark "one way or another." Diary says W2 is on P21 (it's on R22).
-- **Year 5:** Bad harvest (+70). Paid Reina 10 rent freely ("the coast is holding up the north again"). Paid 21 of the 30 tax. Bought **L26** (15, crown 5) and **L27** (19.5, crown 0.5): seven squares. 54.5 grain. Aside: if the treasury empties and works stay unbuilt, "the table has a reason for revolt, and I'm the one with the grain to count."
-- **Year 6:** Average harvest (+135). Paid 40.5 of the 57 tax. Bought **K25** (15, crown 5), **K26, K27** (19.5 each, crown 0.5 each): **ten sea squares.** Public: the second canal section "had better have salt water in it." 88 grain.
+- **Year 3:** Bought three sea squares M26, N28, P27 (30 hers, 30 crown): +60 a year from Year 4. Bid 8 for the Customs House (lost to Paddy at 9) and 4 for the Bowl. Jar sold to Clark at 29 (quarter 7). 19 grain. "Land is the one thing nobody can bid away from me."
+- **Year 4:** Good harvest (+80). Offered Reina 10 rent for a public promise; Reina declined, paid 5. Bought K26, L28 (20 hers, 20 crown): five squares, +100 a year from Year 5. Paid 24 of the 33 tax. 50 grain. Wants a Bowl off Clark "one way or another." Diary says W2 is on P21 (it's on R22).
+- **Year 5:** Bad harvest (+70). Paid Reina 10 rent freely ("the coast is holding up the north again"). Paid 21 of the 30 tax. Bought **I26** (15, crown 5) and **J28** (19.5, crown 0.5): seven squares. 54.5 grain. Aside: if the treasury empties and works stay unbuilt, "the table has a reason for revolt, and I'm the one with the grain to count."
+- **Year 6:** Average harvest (+135). Paid 40.5 of the 57 tax. Bought **G27** (15, crown 5), **H29, E27** (19.5 each, crown 0.5 each): **ten harvest squares in the sea, each 2 × 2.** Public: the second canal section "had better have salt water in it." 88 grain.
 
-- **Playing it** (the Director's note): Sharp, counts everyone's grain out loud, and won't starve quietly: she pays what's fair and expects the crown to earn it, and she'd rather see grain go into land than into a palace she'll never sit in.
+- **Playing it** (the Director's note, from Chapter 4): Sharp, counts everyone's grain out loud, and won't starve quietly. She pays what's fair and expects the crown to earn it; she'd rather bargain hard with a crown that's paying than pull down the table she's getting rich at.
 - **Year 1:** Counts out loud (Reina 190, the Pile 2,160). Won Rich's Land Deed Scroll (6), on P25. Warned the table Rich could take any seat ("I'd count your throne cushions tonight"). Raided for 5 on P19. 15.5 grain. Wants the next stone to go into land. Called the Pile "Rich's pile" (corrected: it's the common bank).
 - **Year 2:** Counted the crown's 222.5 out loud ("a canal that waters only his own province"). Bid 8 and 7 for the Customs House and Bowl; won nothing. Raided again (P20). 33 grain. Got Reina's whisper too late to act on; diary: "a Gentry who just lost her own throne makes no promises that hold." Means to buy land the moment the population doubles.
 
@@ -38,6 +38,7 @@ Two years, and I have ten fields along the sea where I had five, and eighty-eigh
 
 ## Your board card (Year 7, from the engine)
 
+- **The short game:** Year 7 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
 - **Grain** 299. **Hold:** Land Deed Scroll P25. **Still need:** Customs House, Wooden Bowl, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Reina (Gentry), Paddy (Rice Peasant).
 - **Warlord soldiers to your pieces** (rounds): Land Deed Scroll P25: W1 10, W2 3, W3 8.
 - **Nearest unraided square of yours:** W1 5 (N20), W2 3 (P21), W3 3 (N20).
@@ -47,13 +48,15 @@ Two years, and I have ten fields along the sea where I had five, and eighty-eigh
 
 ## At the table since your last turn
 
-Clark: "The Wall Is Breached." Good harvest for every province, population holds at times two, so the counter reads 200 million and everyone reads the x2 row. Then the horsemen. Provinces 1, 2 and 3 have no wall above them, so Rich, Reina and I each pay 2 to the Harvest Pile after the harvest. Silke, Paddy and Rob, play the first personal disaster in your booklets. Province 4 is empty, so nobody pays there. For the record, Rich: seven years on the throne and not one link of wall over the north. I'll pay my two. I'll also write it down."
+Clark: "The Wall Is Breached." A good harvest in every province, and the horsemen came in with it. Three links breached: Provinces One, Two and Three each pay five for repairs, or two in damages to the Harvest Pile where no wall stands above them, and with no wall over my province that's two from me. Provinces Four through Eight each play a Personal Disaster, so Silke, Paddy and Rob, turn to the next page of your booklet. Population holds at two hundred million, times two, so read that row. And Rich, Province One owes five toward its own wall from a treasury of nothing. I'll be watching how the crown finds it."
 
-Reina pays out the good harvest: Silke +220, Paddy +110, Rich +40, Clark +20, Reina +20, Rob 0. The breach: Rich, Clark and Reina each pay 2 to the Pile. Disasters: Silke pays 4 (a storm wrecks her sons' boat), Paddy pays 4 (his water buffalo breaks a leg); Rob is wounded in the legs, so no raids on Provinces 5, 6 or 7 this year.
+(Storyteller's note: No Wall link stands above Province 1 either, so the crown pays 2 in damages to the Harvest Pile, like Provinces 2 and 3, not 5 for repairs.)
 
-Reina: "The Pile pays out a good year: Silke two hundred and twenty, Paddy one hundred and ten, Rich forty, Clark and I twenty each, Rob nothing, and the three of us under the broken Wall put our two back in. Paddy, it's the floor, five. Silke, I'm asking ten. It's the first good harvest the coast has had since I took this job, and I've taken the floor from you in every bad one. No conditions, and I won't ask for more than that this year."
+Harvest (good, x2): Rich +40, Clark +20, Reina +20, Silke +220, Paddy +110, Rob 0. The breach: Rich, Clark and Reina each pay 2 to the Harvest Pile. Disasters: Silke pays 4, Paddy pays 4; Rob's first disaster forbids raids on Provinces 5, 6 and 7 this year.
 
-Rents: Silke and Paddy each pay Reina the minimum, 5. Reina asks Silke for 10 with no conditions; Silke owes 5 and may pay more.
+Reina: "The Pile pays out in full: Rich forty, Clark twenty, me twenty, Silke two hundred and twenty, Paddy a hundred and ten, Rob nothing, and every grain of it counted twice. Silke, Paddy, it's the first good year the coast has had since I've held this Pile, and for four years I've taken the floor through the bad ones. I'm asking ten each this time, out of a harvest of hundreds. If either of you thinks that's squeezing, say so here, out loud, and we'll talk it over."
+
+Silke and Paddy each pay Reina the minimum rent, 5; the other 5 she asked is theirs to agree to.
 
 ## The board now (after Year 7's steps so far)
 
@@ -65,11 +68,9 @@ Rents: Silke and Paddy each pay Reina the minimum, 5. Reina asks Silke for 10 wi
 - **Population** x2. **Public works still owed:** 710.
 - **You hold:** Land Deed Scroll. **Still needed:** Customs House, Wooden Bowl, and 20 grain.
 
-## Your move: the rent
+**Rent above the minimum.** Reina asked you for 10 rent this year. You have paid the minimum 5, which you owed once she asked. The other 5 is a negotiation: pay it, pay part of it, offer it on a condition, or decline.
 
-You've paid your disaster (4) and the minimum rent of 5. Reina has asked you for 10 this year, with no conditions. Above the minimum, rent is a negotiation: you owe the 5 you've paid, and may give her more if you choose (rent isn't taxable). The crown's tax comes next.
-
-**Reply:** `move: pay <n> more` (0 to pay no more), then say, aside, whisper.
+Reply with `move: pay <n> more` (0 to decline), and any condition in your say.
 
 ## Your reply
 

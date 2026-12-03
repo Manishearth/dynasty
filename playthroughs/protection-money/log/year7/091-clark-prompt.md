@@ -61,18 +61,16 @@ You turn this year's card and read it aloud to the table:
 
 > The Wall Is Breached. The harvest is in, and so are the horsemen from the north. All provinces collect a good harvest. Three Great Wall links are breached. Provinces 1, 2, 3 each pay 5 million for repairs; a province with no wall built above it pays 2 million in damages to the Harvest Pile instead. Provinces 4, 5, 6, 7, 8 play a Personal Disaster.
 
-No Wall link stands above Provinces 1, 2 or 3, so Rich, you and Reina each pay 2 to the Harvest Pile, after the harvest. Silke, Paddy and Rob each play the first personal disaster in their booklets (Province 4 is empty). The population stays at x2: the counter reads 200 million. Announce the figure and the multiple, so everyone reads the right row of their income table.
+The population stays at x2: the counter reads 200 million. Announce the figure and the multiple, so everyone reads the right row of their income table. If the card names provinces that play a personal disaster, each plays the next one in their booklet.
 
 You do this as the Emperor's appointee, not as the Scholar: you're paid only what the Emperor chooses to pay you, at the end of the year.
-
-**Reply:** `move: read`, then say, aside, whisper.
 
 ## Your reply
 
 Reply in exactly this format:
 
 ```
-move: <your choice>
+move: read
 say: <what Clark says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Clark says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

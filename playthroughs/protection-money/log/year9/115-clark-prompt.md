@@ -4,7 +4,7 @@ This is a performance, so stay in Clark's voice. Use no tools and read no files;
 
 ## The table
 
-Six players, about ten years. Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
+Six players, 12 rounds, then the table stops (Note 19). Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
 
 Clark, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Reina, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). The Emperor appoints someone to read the I Ching card.
 
@@ -16,10 +16,10 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 - **Year 4:** Read Heaven Has Favourites (good for him). Collected 33; "Silke, you're carrying the empire"; noted Reina's word "lasted exactly one year." Raided 5 (H13; W1 one step from his Jar on H14). Paid 30 a third time. **99 grain**, set complete. **Diary:** "A reserve under twenty and a thirty-a-year promise can't both last."
 - **Year 5:** Read Bad Harvest ("I've started a new page"). Collected 30. Rob's W1 took his **spare Jar** (H14 to M15); set still complete (Jar on I16). Paid 30 a fourth time. **99 grain.** Aside: reserve low and works delayed are "two of the seven causes for revolt sitting in my book."
 - **Year 6:** Read Utility Tax. Collected 57 and did the crown's sum out loud ("one grain to see it through the year"). Rob's W1 stood on his Scroll at I15 and took 5, not the piece; I15 is now raided, so the Scroll is safe there. Paid 30 a fifth time. **117 grain**, set complete. Aside: "when two of us are keeping the same book, the third and fourth names come easy."
-- **Year 7:** Read The Wall Is Breached: "seven years on the throne and not one link of wall over the north. I'll pay my two. I'll also write it down." Collected 111; wrote "the Wall" on a fresh line, "I'll leave that line empty until you give me something to put on it." Raided 5 (H16). Paid 30 a sixth time. **154 grain**, set complete. Aside: keeps his hand off the set "until the Wall line either fills or stays empty." (Aside misstated his grain as 115; it was 135.)
-- **Year 8:** Read Careless Prosperity ("not just the man who spent the Wall money on a square of sea"). Collected 168; wrote the two Wall links on the empty line, "with the province number in as well, so nobody misreads whose roof got mended first." Disaster #1 (4). Paid 30 a seventh time. **194 grain**, set complete. Aside: the Wall over Province 1 only is "a grievance with a number on it now."
+- **Year 7:** Read The Wall Is Breached; said the crown owed 5 (corrected: 2). Collected 111. Raided 5 (H16; W1 one step from his Jar on I16). Paid 30 a sixth time. **154 grain**, set complete. Aside: "a set spent earns once, so I'll fire only if he breaks his word."
+- **Year 8:** Read Careless Prosperity (disaster 4): "I write down the kept promises as well as the broken ones." Collected 156; wrote Rich's promise "Paddy's second stretch is next in line" (Year 8) and gave Paddy the "receipt". Paid 30 a seventh year. **194 grain**, set complete.
 
-- **Playing it** (the Director's note, from Chapter 2): The paper trail with a loaded set: he notes every deferral, every broken promise and every year the reserve runs thin, and he knows the causes for revolt by heart. His loyalty is rented by the year, never sold, and he says so with a smile.
+- **Playing it** (the Director's note, from Chapter 4): The paper trail with a loaded set. His loyalty is rented by the year and he collects the rent with a smile: a set kept loaded earns every year, a set spent earns once, and a revolt would only share out what he's being paid to leave alone. He writes down every deferral and broken promise, knows the causes for revolt by heart, and chooses his own moment.
 - **Year 1:** Reads the I Ching as well as collecting tax; paid 10 (5 + 5). Collected the 50% "every grain counted" and wrote Rob's promise to pay tax in the book. Bid 5 on every lot, won nothing. 41.5 grain. **Bit:** the ledger in his best hand; "that kind of leverage is for sale."
 - **Year 2:** Read Drought. Won the Land Deed (10) and, after a live raise to 16 against Reina's 11.5, the Jar and Bowl (12.5 each): **a complete set**, on I15, I16, J16; holds it. Whispered to Rich (026) for 30 a year to stay loyal; got it (25 Official + 5 I Ching), publicly. 63 grain. **Best line:** "Loyalty is a fine thing, and so far it has a price of thirty." (diary)
 
@@ -39,11 +39,12 @@ Years Five and Six, in my own hand. Rich kept his word for a fourth and fifth ye
 
 ## Years 7-8
 
-Years Seven and Eight, in my own hand. Rich kept his word for a sixth and seventh year, thirty and thirty, to the grain, and I've written that down honestly. He also did what I'd stopped expecting and put two links of Wall on the board, and I've written down that both of them stand over Province 1, which leaves my own strip as shut as it was in Year One. The coast is fat now, and Silke paid a hundred and five in one year and said out loud whose harvest built the north's roof. That makes her the one I'd want standing next to me when I read Rich's promise back to him. The crown finished on fourteen and then forty-eight, which I'd call thin but not empty, with five hundred and ninety still owed in works. The new item, and the one that matters most, is Rob. He holds three pieces, his only missing one is Silke's Scroll, and W2 is standing one square from it. The day he takes it, I stop being the only loaded gun at this table, and every grain of my leverage gets cut in half. So next year I'll watch Q26 harder than I watch the treasury, and I may have to decide whether the Scroll is worth more in Silke's hands than my patience is worth to Rich. A hundred and ninety-four grain, set complete, and my loyalty is still rented by the year, though I'm now pricing in a competitor.
+Years Seven and Eight, in my own hand. Rich kept his word a sixth and seventh time, thirty and thirty, and this time it didn't empty him: the crown ends Year Eight on a hundred and thirty-six, Silke has her finished canal, Paddy has his Customs House back and his receipt folded in his purse, and Reina kept her promise to speak for the coast. Item: I misread the breach and said the crown owed five when it owed two. I corrected myself in front of the table, because a book with one false entry is worth nothing. That leaves me with a problem. A year ago I had two friends ready to stand beside me, and now the coast is thanking the crown out loud, so the causes for revolt I'd written down are being paid off one at a time. I sit on a hundred and ninety-four with the only loaded set at this table, but Rob's man is on H16, one step from my Jar, and the raids come back next year. The game ends after Year Twelve, and the rent only buys me second place, because Province Two never beats Province One. So the question for the next four years isn't whether I fire. It's when, before Rob takes a piece off me, and before the clock runs out. Until then I'll keep the set loaded, hold Rich to the promises he's asked me to write down, and watch Paddy's second stretch of canal like a hawk, because the first year it's late he becomes my first witness.
 
 
 ## Your board card (Year 9, from the engine)
 
+- **The short game:** Year 9 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
 - **Grain** 194. **Hold:** Land Deed Scroll I15, Dragon Jar I16, Wooden Bowl J16, Wooden Bowl G15. **Still need:** nothing, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Rich (Emperor), Reina (Gentry), Silke (Silk Peasant), Paddy (Rice Peasant).
 - **Warlord soldiers to your pieces** (rounds): Land Deed Scroll I15: W1 1, W2 11, W3 4; Dragon Jar I16: W1 1, W2 10, W3 3; Wooden Bowl J16: W1 2, W2 10, W3 3; Wooden Bowl G15: W1 1, W2 11, W3 4.
 - **Nearest unraided square of yours:** W1 1 (G15), W2 10 (G16), W3 3 (G16).
@@ -53,12 +54,12 @@ Years Seven and Eight, in my own hand. Rich kept his word for a sixth and sevent
 
 ## The board now (after Year 9's steps so far)
 
-- **Grain:** Reina 66, **you 194**, Rich 48, Silke 243, Paddy 109, Rob 35. **Harvest Pile:** 1805.
-- **Realia on the board:** Silke's Land Deed Scroll on P25; Clark's Land Deed Scroll on I15; Clark's Dragon Jar on I16; Clark's Wooden Bowl on J16; Clark's Wooden Bowl on G15; Rob's Customs House on N14; Rob's Dragon Jar on M15; Rob's Customs House on T23.
+- **Grain:** Reina 71, **you 194**, Rich 136, Silke 354, Paddy 105, Rob 75. **Harvest Pile:** 1565.
+- **Realia on the board:** Silke's Land Deed Scroll on P25; Clark's Land Deed Scroll on I15; Clark's Dragon Jar on I16; Clark's Wooden Bowl on J16; Clark's Wooden Bowl on G15; Rob's Dragon Jar on M15; Paddy's Customs House on S20; Rob's Customs House on N14.
 - **Still beside the board (unsold):** nothing.
 - **Soldiers:** W1 on H16, W2 on Q26, W3 on J19.
 - **Provinces raided so far** (their bought soldiers may move): 2, 3, 5, 6.
-- **Population** x2. **Public works still owed:** 590.
+- **Population** x2. **Public works still owed:** 630.
 - **You hold:** Land Deed Scroll, Dragon Jar, Wooden Bowl. **Still needed:** nothing, and 20 grain.
 
 ## Your move: the I Ching

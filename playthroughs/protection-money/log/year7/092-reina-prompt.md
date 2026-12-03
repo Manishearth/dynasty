@@ -4,7 +4,7 @@ This is a performance, so stay in Reina's voice. Use no tools and read no files;
 
 ## The table
 
-Six players, about ten years. Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
+Six players, 12 rounds, then the table stops (Note 19). Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
 
 Clark, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Reina, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). The Emperor appoints someone to read the I Ching card.
 
@@ -17,7 +17,7 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 - **Year 5:** Bad harvest (-30), down to 7. Rent 5 each; asked Silke for 10 "no conditions" and got it ("the Gentry hasn't squeezed the coast once"). Raided 5 (L16). **17 grain**, no pieces. Aside: in debt is a revolt clause, "I won't be the one who gives Clark that excuse."
 - **Year 6:** Average harvest (-5) and the levy (2). Rent the floor, 5 each ("the way I'll repay it is by not asking twice"). Warned Rich to count "more carefully than I am." Raided 5 (L17). **15 grain**, no pieces. Aside: in an acclamation "friends are all I have, and the coast is the only place I can make them."
 
-- **Playing it** (the Director's note, from Chapter 2): The deposed Empress turned landlord: still a builder at heart, now with a grievance. She means to have the chair back, remembers exactly who took it, and counts every grain the new crown spends on its own province and its friends.
+- **Playing it** (the Director's note, from Chapter 4): The deposed Empress turned landlord, with a grievance and a long memory. She means to have the chair back by her own hand, through pieces and a set, and she has no wish to start a scramble for the throne that someone else would win; meanwhile she counts every grain the crown spends on its own province and its friends.
 - **Year 1:** Appointed Clark to read the I Ching (pay hers to choose; gave him 5 for it on top of the Official's 5). Taxed 50% (150, Rob included): "the crown means to turn this good year into stone." Built the Summer Palace on G24, out of reach. Reserve 180.
 - **Year 2:** Lost the throne to Rich (his set, at the rent step); now the Gentry in Province 3, keeper of the Pile, 60 drawn. Bought the Customs House (9, on M14); raised to 11.5 on the Jar and Bowl and lost both to Clark at 12.5. Whispered to Silke (020): back on the throne, "the coast gets the first Canal in Province 5 and a light tax." Raided on I11; W3 hired on M15, one step from her Customs House. 38 grain. **Diary:** "I counted my reserve when I should have counted Rich's set." Hasn't asked rent yet as Gentry.
 
@@ -38,6 +38,7 @@ Two years and I've gone from thirty-seven grain down to single figures, and I di
 
 ## Your board card (Year 7, from the engine)
 
+- **The short game:** Year 7 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
 - **Grain** 33. **Hold:** nothing. **Still need:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Rich (Emperor), Clark (Official), Silke (Silk Peasant), Paddy (Rice Peasant).
 - **Nearest unraided square of yours:** W1 2 (J17), W2 7 (L18), W3 1 (K16).
 - **Free squares for a new piece out of every Warlord soldier's reach this year:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K15, L9–L14, M9–M13. **This year and next:** H9, H11, I8–I10, J9–J11, K9–K12, L9–L14, M9–M13.
@@ -46,9 +47,11 @@ Two years and I've gone from thirty-seven grain down to single figures, and I di
 
 ## At the table since your last turn
 
-Clark: "The Wall Is Breached." Good harvest for every province, population holds at times two, so the counter reads 200 million and everyone reads the x2 row. Then the horsemen. Provinces 1, 2 and 3 have no wall above them, so Rich, Reina and I each pay 2 to the Harvest Pile after the harvest. Silke, Paddy and Rob, play the first personal disaster in your booklets. Province 4 is empty, so nobody pays there. For the record, Rich: seven years on the throne and not one link of wall over the north. I'll pay my two. I'll also write it down."
+Clark: "The Wall Is Breached." A good harvest in every province, and the horsemen came in with it. Three links breached: Provinces One, Two and Three each pay five for repairs, or two in damages to the Harvest Pile where no wall stands above them, and with no wall over my province that's two from me. Provinces Four through Eight each play a Personal Disaster, so Silke, Paddy and Rob, turn to the next page of your booklet. Population holds at two hundred million, times two, so read that row. And Rich, Province One owes five toward its own wall from a treasury of nothing. I'll be watching how the crown finds it."
 
-Reina pays out the good harvest: Silke +220, Paddy +110, Rich +40, Clark +20, Reina +20, Rob 0. The breach: Rich, Clark and Reina each pay 2 to the Pile. Disasters: Silke pays 4 (a storm wrecks her sons' boat), Paddy pays 4 (his water buffalo breaks a leg); Rob is wounded in the legs, so no raids on Provinces 5, 6 or 7 this year.
+(Storyteller's note: No Wall link stands above Province 1 either, so the crown pays 2 in damages to the Harvest Pile, like Provinces 2 and 3, not 5 for repairs.)
+
+Harvest (good, x2): Rich +40, Clark +20, Reina +20, Silke +220, Paddy +110, Rob 0. The breach: Rich, Clark and Reina each pay 2 to the Harvest Pile. Disasters: Silke pays 4, Paddy pays 4; Rob's first disaster forbids raids on Provinces 5, 6 and 7 this year.
 
 ## The board now (after Year 7's steps so far)
 

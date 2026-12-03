@@ -4,7 +4,7 @@ This is a performance, so stay in Reina's voice. Use no tools and read no files;
 
 ## The table
 
-Six players, about ten years. Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
+Six players, 12 rounds, then the table stops (Note 19). Richard Baron is the Emperor (Province 1, the north-east, under the Great Wall). Clark Grafton is the Official (Province 2, the north, under the Great Wall). Reina Osorio is the Gentry (Province 3, the north-west, under the Great Wall and against the desert). Silke Weber is the Silk Peasant (Province 5, the east coast). Paddy Doyle is the Rice Peasant (Province 6, the south-east coast). Robert Land ("Rob") is the Warlord, holding the western and southern desert. Provinces 4, 7 are empty: nothing is owed there and nobody is paid.
 
 Clark, the Official, collects the tax for the crown; the Emperor pays the Official at least 5 a year for it. Reina, the Gentry, runs the Harvest Pile and pays out every harvest, and may ask each peasant for rent of at least 5 a year (unasked, it isn't paid). The Emperor appoints someone to read the I Ching card.
 
@@ -16,10 +16,10 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 - **Year 4:** Bad harvest (-30). Rent: Paddy 5; asked Silke 10, Silke offered it on condition she repeat "the Customs House is the coast's business"; **declined, took 5** ("I'm not going to promise away the one thing I need"). **Promise:** if she and Silke want the same piece, "we'll talk it over before the auction." Raided 5 (L15). 37 grain, no pieces. Aside misstated her grain as 2 (it was 32). **Diary:** "the crown is hollow and the man paid to guard it is the one best placed to take it."
 - **Year 5:** Bad harvest (-30), down to 7. Rent 5 each; asked Silke for 10 "no conditions" and got it ("the Gentry hasn't squeezed the coast once"). Raided 5 (L16). **17 grain**, no pieces. Aside: in debt is a revolt clause, "I won't be the one who gives Clark that excuse."
 - **Year 6:** Average harvest (-5) and the levy (2). Rent the floor, 5 each ("the way I'll repay it is by not asking twice"). Warned Rich to count "more carefully than I am." Raided 5 (L17). **15 grain**, no pieces. Aside: in an acclamation "friends are all I have, and the coast is the only place I can make them."
-- **Year 7:** Good harvest (+20), breach (2). Rent: Paddy 5; asked Silke 10 "no conditions" in "the first good harvest the coast has had"; Silke paid it. Raided 5 (K18). **37 grain**, no pieces. Aside: "once he moves I mean to have grain in hand and the coast still on my side."
-- **Year 8:** Good harvest (+20); disaster #1 (5). Asked both peasants for 10 "no conditions" (Paddy: "if you'd rather pay five, say so"); both paid it. Not raided (Rob's disaster). **66 grain**, no pieces. Aside: "letting the crown and Clark watch which of us the coast pays without being made to."
+- **Year 7:** Good harvest (+20), breach 2. **Asked 10 rent** each, "say so here, out loud"; Silke and Paddy both paid it. Raided 5 (K18). **42 grain**, no pieces.
+- **Year 8:** Good harvest (+20), disaster 5. Rent 10 each again; **kept Silke's condition** in public (the Gentry speaks for the coast) and promised not to ask more "while the harvests stay good". Not raided (Rob's disaster). **71 grain**, no pieces.
 
-- **Playing it** (the Director's note, from Chapter 2): The deposed Empress turned landlord: still a builder at heart, now with a grievance. She means to have the chair back, remembers exactly who took it, and counts every grain the new crown spends on its own province and its friends.
+- **Playing it** (the Director's note, from Chapter 4): The deposed Empress turned landlord, with a grievance and a long memory. She means to have the chair back by her own hand, through pieces and a set, and she has no wish to start a scramble for the throne that someone else would win; meanwhile she counts every grain the crown spends on its own province and its friends.
 - **Year 1:** Appointed Clark to read the I Ching (pay hers to choose; gave him 5 for it on top of the Official's 5). Taxed 50% (150, Rob included): "the crown means to turn this good year into stone." Built the Summer Palace on G24, out of reach. Reserve 180.
 - **Year 2:** Lost the throne to Rich (his set, at the rent step); now the Gentry in Province 3, keeper of the Pile, 60 drawn. Bought the Customs House (9, on M14); raised to 11.5 on the Jar and Bowl and lost both to Clark at 12.5. Whispered to Silke (020): back on the throne, "the coast gets the first Canal in Province 5 and a light tax." Raided on I11; W3 hired on M15, one step from her Customs House. 38 grain. **Diary:** "I counted my reserve when I should have counted Rich's set." Hasn't asked rent yet as Gentry.
 
@@ -39,12 +39,13 @@ Two years and I've gone from thirty-seven grain down to single figures, and I di
 
 ## Years 7-8
 
-Two good harvests running, and for the first time since I lost the chair my purse went up. I'm at sixty-six. I asked the coast for ten, said there were no conditions and meant it, and both of them paid it gladly in front of everyone, which matters more to me than the grain does. Rob still had five off me in Year 7, and the horsemen and my chef's send-off cost me a little more, but nothing I couldn't stand. Rich has finally started the Wall, two links, both over his own province, paid for out of Silke's tax, and she has noticed. Clark has noticed too, and he wrote the province number into his book. The man I ought to be watching now is Rob. He has three pieces and needs only Silke's Scroll, and W2 is one square away from it. If the desert takes the throne, every set on this board goes through his hands, and mine will be worth even less than it is. So next year I keep building up grain, I keep the coast thinking of me as the landlord who never squeezed, and I tell Silke plainly to guard that Scroll, because her safety and mine have become the same thing.
+Two good years and I'm at seventy-one grain, the most I've held since I lost the throne, and every grain of it came from the Pile honestly paid and from rent I asked for out loud. I asked the coast for ten instead of five, and they paid it without a quarrel. Silke tied a condition to hers and I kept it, so for once the book Clark keeps has me down as a woman who keeps her word. But I should be honest about the other side of it. Rich has taken the coast off me. He's finished Silke's canal, he pays ten a field, and he's paid Clark thirty for seven years running, so it's his name the peasants say with gratitude now, not mine. His till is full for the first time, and a crown that's solvent and keeps its promises is very hard to turn against. Meanwhile Paddy paid Rob forty to get his Customs House back, which tells me what the desert will charge me for mine: a Customs House and a Jar from Rob, a Bowl from Clark, and twenty grain in reserve on top. That's more than seventy-one buys, and there are four years left. Next year I keep the rent at ten as I promised, and I ask Rob his price before Paddy's forty becomes the going rate. And I stop waiting for Clark to move first, because he's never going to.
 
 
 ## Your board card (Year 9, from the engine)
 
-- **Grain** 76. **Hold:** nothing. **Still need:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Rich (Emperor), Clark (Official), Silke (Silk Peasant), Paddy (Rice Peasant).
+- **The short game:** Year 9 of 12. The table stops after Year 12 and scores from where everyone sits (Note 19, §18): a lower-numbered province than you drew wins, the same one holds, the Emperor wins by keeping the throne, and the larger grain surplus breaks ties.
+- **Grain** 81. **Hold:** nothing. **Still need:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Rich (Emperor), Clark (Official), Silke (Silk Peasant), Paddy (Rice Peasant).
 - **Nearest unraided square of yours:** W1 2 (J17), W2 8 (J18), W3 1 (J18).
 - **Free squares for a new piece out of every Warlord soldier's reach this year:** H9, H11, I8–I10, J9–J11, J17, K9–K17, L9–L14, L18, M9–M13. **This year and next:** H9, H11, I8–I10, J9–J11, K9–K16, L9–L14, M9–M13.
 - **Your province has been raided, so soldiers you buy can move.**
@@ -52,29 +53,27 @@ Two good harvests running, and for the first time since I lost the chair my purs
 
 ## At the table since your last turn
 
-Clark: "Storms and Raiders. Every province gets a good harvest. Provinces 4, 5, 6 and 7 pay 2 million each to repair their works, which means the coast mends its own roads again. Provinces 1, 2 and 3 each play a Personal Disaster. That's the whole north, me included, so I can't call it favouritism this time. Population stays at x2, counter on 200 million, so read the x2 row. And Rich, the card says 'the Warlord's sense of humour.' I've written that down too, under the heading of things the crown still hasn't answered."
+Clark: "Storms and Raiders." A good harvest for every province, and the counter stays at two hundred million, times two, so read the same row as last year. Provinces Four, Five, Six and Seven each pay two million to repair their works, so that's Silke and Paddy. Provinces One, Two and Three each play their next Personal Disaster, and that means Rich, Reina and yes, me. I'm writing my own name down in the book, in ink, so nobody can say I left it out."
 
-(Storyteller's note: The card names Province 8 as well: Rob plays a personal disaster too, his third.)
-
-Reina pays out the good harvest: Rich +80, Clark +20, Reina +20, Silke +510, Paddy +250, Rob 0. Silke and Paddy each pay 2 to repair their works. Disasters: Rich 10 (#2, a kitchen fire), Clark 10 (#2, a gale on the record office), Reina 10 (#2, bandits on her grain barge), Rob half his grain (#3, a sandstorm; 35 to 17.5).
+(Storyteller's note: The card names Provinces 1, 2, 3 and 8 for a personal disaster: Rob plays one too.)
 
 ## The board now (after Year 9's steps so far)
 
-- **Grain:** **you 76**, Clark 204, Rich 118, Silke 751, Paddy 357, Rob 17.5. **Harvest Pile:** 976.5.
-- **Realia on the board:** Silke's Land Deed Scroll on P25; Clark's Land Deed Scroll on I15; Clark's Dragon Jar on I16; Clark's Wooden Bowl on J16; Clark's Wooden Bowl on G15; Rob's Customs House on N14; Rob's Dragon Jar on M15; Rob's Customs House on T23.
+- **Grain:** **you 81**, Clark 204, Rich 186, Silke 712, Paddy 293, Rob 37.5. **Harvest Pile:** 986.5.
+- **Realia on the board:** Silke's Land Deed Scroll on P25; Clark's Land Deed Scroll on I15; Clark's Dragon Jar on I16; Clark's Wooden Bowl on J16; Clark's Wooden Bowl on G15; Rob's Dragon Jar on M15; Paddy's Customs House on S20; Rob's Customs House on N14.
 - **Still beside the board (unsold):** nothing.
 - **Soldiers:** W1 on H16, W2 on Q26, W3 on J19.
 - **Provinces raided so far** (their bought soldiers may move): 2, 3, 5, 6.
-- **Population** x2. **Public works still owed:** 590.
+- **Population** x2. **Public works still owed:** 630.
 - **You hold:** no realia. **Still needed:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain.
 
 ## Your move: the harvest and the rent
 
-**You pay out the harvest** from the pile (the engine's figures; negative incomes are paid into it): Rich +80, Clark +20, Reina +20, Silke +510, Paddy +250, Rob +0.
+**You pay out the harvest** from the pile (the engine's figures; negative incomes are paid into it): Rich +60, Clark +20, Reina +20, Silke +360, Paddy +190, Rob +0.
 
 **Rent.** You may ask each peasant (Silke, Paddy) for a rental of at least 5 this year. If you don't ask, it isn't paid. Raising it above 5 is a negotiation with the peasants, at any time. Rent isn't taxable income.
 
-Peasants' grain now: Silke 751, Paddy 357.
+Peasants' grain now: Silke 712, Paddy 293.
 
 ## Your reply
 

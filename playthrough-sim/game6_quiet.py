@@ -1,5 +1,4 @@
 # Game 6 — All's Quiet on the Western Front. Seven players, no Warlord, ten years.
-LAND_BLOCK = 1   # played before harvest squares were found to cover 2 x 2 map squares: one square each (engine buy_land)
 setup([1,2,3,4,5,6,7], "quiet", "All's Quiet on the Western Front",
       "Seven players · ten years · no Warlord",
       "Seven players and no Warlord: no raids, no soldiers, and nobody in the desert. Everything is fought over with grain instead: rents, retainers and minimum bids. The Emperor pays a man every year to keep one Dragon Jar off the market, the population doubles, the peasants farm the Warlord's empty land, and a silk farmer climbs twice to the throne.",
@@ -430,21 +429,22 @@ say("Reina","No system this year: the Marble Pagoda. And the crown pays a quarte
 build("Marble Pagoda", 20, {1:20}, key="Marble Pagoda", at="F18", hover=TH(
  ("Reina","F18, the north corner of the throne room. The building that does nothing, in the year everything else is land."),
  ("","Reina pays the 20.")))
-buy_land(1, ["F23","E23","G27","H25","I25","J25"], {1:120}, "New land: Reina buys six squares of sea for Province 1, along the coast at E23, F23, G27, H25, I25 and J25.", TH(
+buy_land(1, ["E23","E25","E27","G27","G29","H25"], {1:120}, "New land: Reina buys six harvest squares of sea for Province 1, each two map squares by two, off the coast north and east of the throne room, at E23, E25, E27, G27, G29 and H25. She stops short of J25.", TH(
  ("Reina","A hundred and twenty, all from the crown, because it's the crown's own land. A hundred and twenty a year from next year, and the throne room stops starving. The strip under the Wall stays shut to me until my own four links stand."),
  ("Noah","Six squares. She's bought exactly enough sea to turn minus eighty into plus forty on a good year. She's done the sum.")))
-buy_land(7, ["P12","Q12","R12","S12","T13"], {7:75, 1:25}, "New land: Graham buys five squares of the Warlord's desert for Province 7, at P12, Q12, R12, S12 and T13, the crown paying 25.", TH(
+buy_land(7, ["P11","R11","T13","T15","T17"], {7:75, 1:25}, "New land: Graham buys five harvest squares of the Warlord's desert for Province 7, two down the west side of the wheat at P11 and R11 and three along the south at T13, T15 and T17, the crown paying 25.", TH(
  ("Graham","Seventy-five from me. A hundred a year from next year, on ground that in any other game would have a soldier on it by spring. The western front. Nobody's there. Nobody's coming."),
  ("Paddy","He's farming the Warlord's front garden and the Warlord's not even in the building."),
  ("Clark","The quietest border in the history of the game, and he's ploughing it.")))
-buy_land(6, ["T19","T20","T21"], {6:45, 1:15}, "New land: Clark buys three squares of the Warlord's desert for Province 6, at T19, T20 and T21, the crown paying 15.", TH(
+buy_land(6, ["T19","T21","T23"], {6:45, 1:15}, "New land: Clark buys three harvest squares of the Warlord's desert for Province 6, along the south of the rice fields at T19, T21 and T23, the crown paying 15.", TH(
  ("Clark","Forty-five, almost all I have, for sixty a year. The Official never got land. The Rice Peasant gets the desert on the first morning. I've been demoted into the only good job in the country."),
  ("Silke","He's happy. He's actually happy.")))
-buy_land(5, ["P27","O27","N26"], {5:45, 1:15}, "New land: Rich buys three squares of sea for Province 5, at P27, O27 and N26, the crown paying 15.", TH(
+buy_land(5, ["O27","L26","O29"], {5:45, 1:15}, "New land: Rich buys three harvest squares of sea for Province 5, at L26, O27 and O29, the crown paying 15.", TH(
  ("Rich","Forty-five. Sixty a year from the sea. The Silk Peasant may take the sea, and the landlord may not take anything, because his Wall isn't built. I'm better off in the fields than I was in the chair."),
  ("Silke","He's right, and he'll still pay me eight.")))
-buy_land(4, ["K25","J26","K26"], {4:45, 1:15}, "New land: Noah buys three squares of sea for Province 4, at K25, J26 and K26, the crown paying 15.", TH(
- ("Noah","Forty-five, and sixty a year back. The arithmetic's been against the Scholar since the first card. It's finally on my side."),))
+buy_land(4, ["J25","J27","J29"], {4:45, 1:15}, "New land: Noah buys three harvest squares of sea for Province 4, at J25, J27 and J29, out from K25, the one place Province 4 touches the sea, the crown paying 15.", TH(
+ ("Noah","Forty-five, and sixty a year back. Province 4 touches the sea at one corner, and Reina left it open when she could have bought it. The arithmetic's been against the Scholar since the first card. It's finally on my side."),
+ ("Reina","The Scholar's word is the cheapest wall I own. I wasn't going to build over his only door to the sea.")))
 say("Paddy","And the Official's land is under the Wall, and the Wall's not built.", TH(
  ("Paddy","Four links above Province 2, a hundred and sixty, and not one of them standing. Silke's the same. The two of us who climbed are the two of us locked out."),
  ("Silke","The landlord's land is behind a Wall built against horsemen from the north, and there aren't any. It's a gate with nothing on the other side but my own fields.")))
@@ -491,7 +491,7 @@ say("Reina","My own canal. Two sections in Province 1, eighty.", TH(
  ("Clark","Minuted: the Grand Canal in Province 1. The crown, eighty. Everything on the list is built but the Wall."),
  ("Graham","Four hundred and eighty to go, all of it Wall, and not one link standing.")))
 build("Grand Canal in Province 1 — 2 sections", 80, {1:80}, canal={1:2})
-buy_land(7, ["T14"], {7:19, 1:1}, "New land: Graham buys a sixth square of desert for Province 7, at T14, the crown paying 1.", TH(
+buy_land(7, ["T11"], {7:19, 1:1}, "New land: Graham buys a sixth harvest square of desert for Province 7, at T11, below the one at R11, the crown paying 1.", TH(
  ("Graham","Nineteen from me, one from the crown. 'The cost must be shared.' One million in twenty is a share. It's the smallest share the booklet allows, and she's found it."),
  ("Reina","I've got forty-eight, and the retainer's twenty-five. One is what I have for him."),
  ("Clark","Minuted: one. With a drawing of a very small bag.")))
@@ -526,7 +526,7 @@ say("Reina","The Wall above Province 2. Four links, a hundred and sixty. Paddy, 
 build("Great Wall — the 4 links above Province 2", 160, {1:100, 2:60}, wall={2:4}, hover=TH(
  ("Clark","Minuted: the crown a hundred, the Official sixty. Four links of twelve, in year nine."),
  ("Graham","The first links of a Wall built against horsemen from the north, and there aren't any. The only thing it's ever kept out is Paddy, from his own strip. Now it lets him in.")))
-buy_land(2, ["F13","F14"], {2:38, 1:2}, "New land: with the four links above Province 2 standing, Paddy buys two squares of the strip below the Wall, F13 and F14, the crown paying 2.", TH(
+buy_land(2, ["E13","E15"], {2:38, 1:2}, "New land: with the four links above Province 2 standing, Paddy buys two harvest squares of the strip below the Wall, at E13 and E15, the crown paying 2.", TH(
  ("Paddy","Thirty-eight from me, one a square from the crown. Forty a year. It's the first thing I've bought in this chair that grows."),
  ("Reina","Two. The last two I'll spend as Emperor, probably.")))
 say("Reina","No retainer this year, Rich.", TH(

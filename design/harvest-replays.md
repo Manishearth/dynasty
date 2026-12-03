@@ -20,9 +20,8 @@ So in a long game land runs out. At ×6, breaking even in an average year takes 
 | Short game | 8 | 12 | **Re-placed**, play unchanged | Done |
 | Peasant draw | 12 | 22 | **Re-placed**, play unchanged | Done |
 | Peasant collapse | 8 | none | Unaffected | Done |
-| Scripted: game6 | 10 | 23, from Year 7 | Old rule | Rewrite Years 7–10 by hand |
+| Scripted: game6 | 10 | 23, from Year 7 | **Re-placed by hand**, play unchanged | Done |
 | Highway Rob-bery | 12 | 81, from Year 6 | Old rule | Replay Years 7–12 (Years 1–6 re-place cleanly) |
-| Protection Money | 12 | 93, from Year 3 | Old rule | Replay Years 7–12 (Years 1–6 re-place cleanly) |
 | All's Quiet on the Western Front | 13 | 199, from Year 4 | Old rule | Replay Years 7–13 (Years 1–6 re-place cleanly) |
 
 "Old rule" games set `LAND_BLOCK = 1` at the top of their script and still build and display as they were played.
@@ -43,7 +42,6 @@ The table's history up to Year N stays exactly as it was, so the replay needs no
 |---|---|---|
 | Full game | Years 12–13 | 49 |
 | Highway Rob-bery | Years 7–12 | 107 |
-| Protection Money | Years 7–12 | 95 |
 | Western Front | Years 7–13 | 164 |
 
 **Start with the full game and Peasant thrive.** Each is two or three years, and they're the cheapest way to see how a table copes when land runs short.
@@ -52,7 +50,7 @@ The table's history up to Year N stays exactly as it was, so the replay needs no
 
 ### 2. Rewrite by hand (scripted games)
 
-game6 is a scripted game, written start to finish by one agent. Nothing has to be replayed with players: Years 7–10 can be rewritten with the land re-placed and the incomes that follow from it.
+game6 is a scripted game, written start to finish by one agent, so nothing had to be replayed with players. Done on 2026-12-02: the tool's search failed from Year 8, but all 23 of its harvest squares fit as 2 × 2 blocks when placed by hand (the main fix was keeping Reina's sea off J25, Province 4's only way to the sea). Each still costs and yields 20, so the harvests, taxes, grain and ending are unchanged; only the squares named in the narration changed.
 
 ### 3. Cut the record short (cheapest, loses the endings)
 
