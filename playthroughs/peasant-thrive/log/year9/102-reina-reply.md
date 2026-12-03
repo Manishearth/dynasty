@@ -1,8 +1,3 @@
-move: read
-say: "Imperial Charity. Moved by the suffering of his people, the Emperor opens his purse. Slightly." Average harvest everywhere, population stays at two hundred million, so read your times-two row, and Paddy owes each of us two from the reserve. Slightly is right, but I'll take it, Paddy. And Silke, an average year is a good year for talking about Bowls and Vases.
-aside: An average harvest leaves everyone where they stand, and the clock keeps running, since the Pagoda is the only work left and the game ends the moment it goes up. I'm holding the Vase Silke needs and she's holding the Bowl I need, so I'm putting that on the table in front of everyone where it can't quietly go to someone else.
-whisper: none
-
+diary: Year 9, and the last one. Paddy built the Pagoda out of the crown's own purse while I was still talking about who'd be left holding the Bowl, and the game was over before the auction ever opened. So I finish where Paddy put me, the Silk Peasant on my own coast, with half a set and three hundred and thirty-nine grain. That's more than I ever held as Empress, and it still counts as a loss, because I drew the throne and I couldn't win it back. What it cost me was patience. I stopped at eighty-five on the Vase and waited for a Bowl that never came round, and that one grain to Graham was the whole game. Still, all five hundred and twenty is built, the Wall, the canals, the palaces and the Pagoda, and every one of us is still at the table. I said I'd see the Wall finished, not that I'd be wearing the crown when it was, and that is exactly how it went. Next time I bid the extra grain.
 ---
-
-Ruling: read as printed. Imperial Charity: an average harvest; Paddy pays Reina, Silke and Graham 2 each from the crown's reserve. Population x2. The aside is accurate.
+Ruling: filed word for word under ## Year 9 in diaries/reina.md.

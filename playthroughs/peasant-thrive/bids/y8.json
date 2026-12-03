@@ -1,8 +1,8 @@
 {"step": 1,
- "lots": [{"lot": "6:WB", "min": 60}, {"lot": "7:LD", "min": 20}],
+ "lots": [{"lot": "6:WB", "min": 210}, {"lot": "7:VA", "min": 40}],
  "bids": {
-  "Reina": {"6:WB": {"ceiling": 110}, "7:LD": {"ceiling": 123}},
-  "Graham": {"7:LD": {"ceiling": 0, "keep": {"Reina": 90}}},
-  "Silke": {"6:WB": {"ceiling": 165}}
+  "Reina": {"6:WB": {"ceiling": 105, "keep": {"Silke": 125}}, "7:VA": {"ceiling": 80, "keep": {"Graham": 85}}},
+  "Graham": {"7:VA": {"ceiling": 90, "keep": {"Reina": 110}}},
+  "Silke": {"6:WB": {"ceiling": 180, "keep": {"Reina": 202}}}
  },
- "note": "Ceilings from 092-094; minimums set by each seller in the same replies (Graham 60, Silke 20)."}
+ "note": "Ceilings and minimums from 090-092."}

@@ -1,10 +1,10 @@
 move:
   5:CH: ceiling 30
   6:BB: minimum 40
-  7:VA: ceiling 40
-say: "Forty for the Brush, as I said, and I'm glad you're not haggling, Reina. I'll take your Customs House at your price, and I'll owe you the favour. The Vase I want as well, I'll be honest about that. I'll go to forty and no further, so if you want it more than that it's yours, and the Pile gets nothing extra out of either of us."
-aside: "Nobody else needs the Customs House, so twenty-five should do it, and Reina will owe me for the Brush as well. On the Vase I've told the table my limit to the grain, because a war with Reina only pays the Harvest Pile, and there's no Jar in anyone's stock for me to finish the set with anyway."
+  7:LD: pass
+say: "I'm the only one at this table who needs that Customs House, Reina, so I'll pay a fair price for it and no more. Nobody gets rich bidding against me for something they'd only have to sell back. Silke's Deed I'll leave alone, I've got paper of my own. And the Vase can wait on the shelf, Silke. I know which trade you mean, and I know it's my seat you'd be trading for."
+aside: "The Customs House is a piece toward my set that nobody else wants, so there's no sense overpaying for it. What Silke's after is the Bowl, and while she sits on the Vase the Bowl stays on my shelf."
 whisper: none
-if I drop out: "That's past my number. It's yours, and I've written down what it cost you."
+if I drop out: "Then it's dearer than I'd counted, so I'll leave it."
 ---
-Ruling: legal. 5:CH ceiling 30; 6:BB minimum 40; 7:VA ceiling 40. "No Jar in anyone's stock": right; the only Dragon Jar is Silke's on S16.
+Ruling: legal. Ceilings into bids/y7.json; settled with the other two replies.

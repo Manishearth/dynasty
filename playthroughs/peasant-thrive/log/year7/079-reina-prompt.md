@@ -5,11 +5,13 @@
 
 ## At the table since your last turn
 
-Graham pays out an average harvest. Utility Tax: Provinces 5, 6 and 7 each pay Paddy 4.
+Graham pays out an average harvest. Utility Tax: Reina, Graham and Silke each pay Paddy 4 (2, and 2 more for their public works).
 
-Paddy: "Thirty percent, same for everyone, and I'll not go higher while the crown can carry itself. I'm finishing the canal Reina started up in my own province, and I'll pay half of any square of new land any of you buys this year. Buy before the x4 card comes, please, I'd sooner subsidise you now than watch you go into debt later. Your five apiece is coming too, as promised."
+(Storyteller's note: The 220 still owed is everything left, not the Wall alone: the four Wall links above Province 1 (160), Province 1's second canal section (40) and the Marble Pagoda (20).)
 
-Tax 30%: Reina 28.5, Graham 34.5, Silke 34.5 to the crown, collected by Silke. Paddy digs the second Grand Canal section in Province 1 (40); the Grand Canal is finished, 180 still owed. Paddy buys three squares of sea for Province 1, E23 to E25 (60, the crown's), and offers 10 of every square the provinces buy this year.
+Paddy: "Thirty percent, same for everyone. I'll take no more than I need. This year's work is the second canal section here at home, because it pays for itself, and the Wall comes after it, one link a year, as long as you'll hold me to it. Whatever land you buy, the crown pays three quarters of it, and Reina, Graham, Silke, your five apiece is set aside first, the same as I promised."
+
+Tax 30%, collected by Silke: Reina 28.5, Graham 34.5, Silke 34.5. Paddy digs the second canal section in Province 1 (40); 180 still owed, the four Wall links above Province 1 and the Marble Pagoda. Paddy buys three harvest squares of sea for Province 1 at C25, D29 and F29 (60, the crown's). The crown will pay 15 of every 20 for squares the provinces buy this year.
 
 ## The board now (after Year 7's steps so far)
 
@@ -21,9 +23,9 @@ Tax 30%: Reina 28.5, Graham 34.5, Silke 34.5 to the crown, collected by Silke. P
 
 ## Your move: new land (Section 13)
 
-New land is open to you this year, in the public works step. Each square costs 20 to the Harvest Pile and adds 20 to your harvest every year from next year, so it pays for itself in a single year. The cost is shared with the Emperor, who must pay some part of every square and may pay all of it; say what you'll pay and what you're asking the crown for. **The crown's offer this year:** 10 of every 20, half of each square.
+New land is open to you this year, in the public works step. Each square costs 20 to the Harvest Pile and adds 20 to your harvest every year from next year, so it pays for itself in a single year. The cost is shared with the Emperor, who must pay some part of every square and may pay all of it; say what you'll pay and what you're asking the crown for. **The crown's offer this year:** the crown pays 15 of every square (three quarters); you pay 5.
 
-**Squares you can buy now** (each must touch your province or land you've already bought, so buying opens the next ring): J25–J27, K27, L27, M27, N26–N27, O27, P27, Q27.
+**Squares you can buy now**, each named by its top-left corner (a harvest square covers 2 x 2 squares of the map, must touch your province or land you've already bought, and can't overlap another; buying opens the next ring): I28–I29, J29, K29, O29.
 
 Your board card above gives your own numbers. Buying nothing is also a choice.
 

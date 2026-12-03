@@ -1,6 +1,9 @@
-move: Put up the Vase, minimum 20. land T14, T20; I pay 20, asking the crown for 20
-say: "The Vase goes up, twenty to open, and it goes to whoever wants it. I've no favourites this year. And I'll take two squares on your half, Paddy, thank you. That's the tax book and the subsidy both kept honest by the same woman."
-aside: "I'm keeping the Deed back because I don't know yet whose set it finishes, and I'm not handing anyone a knife I can't see. Every grain the Vase brings in goes into the jar for the day Graham finally puts that Bowl on the table."
+move: Province 7's lot is the Land Deed Scroll, minimum 10. The Vase stays in my stock. Also land M15, M17; I pay 10, asking the crown for 30.
+
+say: "One Land Deed Scroll from Province 7, opening at ten, and it's honest paper. The Vase stays with me this year, Graham. Some things are worth more in a trade than at auction, and you know exactly which trade I mean. And Paddy, two squares at M15 and M17 on your terms, five from me and fifteen from the crown. I'll tax that harvest myself, so you know it gets counted."
+
+aside: "Graham's keeping the Bowl so he can watch me sweat over it. Fine. I'm keeping the Vase so he has something to sweat over too. Two squares of land for ten grain fill my jar slowly, and that's the only safe way to fill one at this table."
+
 whisper: none
 ---
-Ruling: legal. Province 7's lot: the Vase, minimum 20; the Land Deed Scroll held back (not held back before, so no floor). Two squares of the Warlord's desert for Province 7, T14 and T20, 40: Silke 20, the crown 20, at the crown's offer. Silke 105.5 - 20 = 85.5. The crown's land shares this year: 30 + 40 + 20 = 90.
+Ruling: legal. Lot 7: a Land Deed Scroll, minimum 10; the Vase stays in stock. Land: two harvest squares of desert for Province 7 at M15 and M17, from her menu, not overlapping; Silke pays 10, the crown 30, at the crown's public offer. The crown has now paid 150 toward land this year.

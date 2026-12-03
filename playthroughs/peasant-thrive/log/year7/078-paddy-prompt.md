@@ -15,8 +15,8 @@ The Emperor appoints someone to collect the tax, bank the Harvest Pile and read 
 - **Playing it** (the Director's note, from Chapter 4): Earnest and careful with every grain, and now an Emperor he never expected to be. He keeps his word, hates owing anybody anything, and means his reign to be remembered for finishing what Reina started.
 - **Took the throne in Year 6 (071):** bought the Brush (70, Year 5) and the Wooden Bowl (120, Year 6), both at Graham's minimum, "paid as I said I would", completed the Silk set and replaced Reina. Chose the throne over a peasant's seat: "I'm not taking a neighbour's seat. I'll keep the tax honest and get on with the works we still owe." Returned every piece to stock. Crown 118, then 103 after salaries.
 - **Appointments (072):** Graham banks the pile, Silke collects the tax, Reina reads the I Ching. 5 a year to each, "paid every year, because a job that's done ought to be paid for, even when nobody owes it." (A public promise.)
-- **The crown now:** Province 1 has five squares of new land and one canal section (+10 from Year 7). 220 still owed: the second canal section in Province 1, the four Wall links above it and the Marble Pagoda. Board card at the end of Year 6: average-year income +65; 3 more squares needed at x4.
-- **Land:** bought four squares of sea for Province 5 as the Silk Peasant (048); none in Year 6 ("My four squares cover me even if the x4 card comes").
+- **The crown now:** Province 1 has five squares of new land (E23, E25, F27, H26, D27) and one canal section (+10 from Year 7). 220 still owed: the second canal section in Province 1, the four Wall links above it and the Marble Pagoda.
+- **Land:** bought four squares of sea for Province 5 as the Silk Peasant (048), now Reina's; none in Year 6 ("My four squares cover me even if the x4 card comes").
 - Put up his Bowl, Brush, Customs House and the Dragon Jar at a minimum of 2, "so nobody's held to ransom by me" (028, 048, 064).
 
 ## Paddy's diary so far, in his own words
@@ -41,9 +41,13 @@ I read out the card that doubled the people and told everyone to buy land before
 
 ## At the table since your last turn
 
-Reina: "Utility Tax: 'a new levy, for the upkeep of things you may or may not have.' An average harvest for every province, and population stays at times two, two hundred million, so read the x2 row. Then every province pays the Emperor 2, and 2 more if it has a Public Works. I built a Public Works in every one of the four provinces we live in, so by my count that's 4 each, and Paddy, you're paying yourself. You're welcome, all of you."
+(Storyteller's note: Two rules for the table. A harvest square of new land covers 2 x 2 squares of the map and is named by its top-left corner; harvest squares can't overlap, and the board has only so much room for them. And once a revolt is called with two other players agreeing, play stops until it stands or is dropped: until then there is only talk, deals and the Emperor's answer, no step of the round and no seat change.)
 
-Graham pays out an average harvest. Utility Tax: Provinces 5, 6 and 7 each pay Paddy 4.
+Reina: "Utility Tax: a new levy, for the upkeep of things you may or may not have. Every province gets an average harvest. Every province pays the Emperor 2 million, and every province with a Public Works pays 2 million more. Population holds at times two, two hundred million on the counter, so read your times-two row. And yes, I notice the upkeep bill lands on canals and a reservoir I paid for myself. Paddy, I hope you'll spend it on the two hundred and twenty we still owe on the Wall, not on another palace."
+
+Graham pays out an average harvest. Utility Tax: Reina, Graham and Silke each pay Paddy 4 (2, and 2 more for their public works).
+
+(Storyteller's note: The 220 still owed is everything left, not the Wall alone: the four Wall links above Province 1 (160), Province 1's second canal section (40) and the Marble Pagoda (20).)
 
 ## The board now (after Year 7's steps so far)
 
@@ -71,6 +75,7 @@ Graham pays out an average harvest. Utility Tax: Provinces 5, 6 and 7 each pay P
 - **tax:** one rate for everyone, 10% to 90%.
 - **build:** one project, and the split if a province shares it (they must agree; the Storyteller asks them).
 - **new land:** the share you'll pay of other provinces' squares this year (you must pay some part of each, and may pay all), and any squares for Province 1. A rich Emperor does well to pay a large share: every square raises that province's taxable income for good. Refusing to subsidise new land is a cause for revolt (§16).
+  **Squares Province 1 can buy now**, by top-left corner (each covers 2 x 2 map squares and must touch the province or land it has already bought): B27–B29, C25, C29, D29, E29, F29, G29, H28–H29, I28.
 
 ## Your reply
 

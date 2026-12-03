@@ -16,7 +16,7 @@ The Emperor appoints someone to collect the tax, bank the Harvest Pile and read 
 - **Job:** tax collector (kept by Paddy, 072), 5 a year from Year 6.
 - **Displaced in Year 3 (032)** by Graham, who named his reason: the Brush she offered him and then outbid him for in Year 1. Took 60 and the Wheat seat, with the Province 7 Reservoir.
 - **Holds:** Bamboo Brush (S18), Customs House (S17, 19 in Year 5, over Graham's 18), Dragon Jar (S16, 53 in Year 6, over Graham's 52 after a live raise to 75). **Needs:** only the Wooden Bowl, in Graham's stock. **Stock to sell:** a Land Deed Scroll and the Vase (Province 7), returned when Paddy took the throne. Grain 29, the poorest at the table: "at this table a full jar draws the knife" (diary).
-- **Land:** five squares of desert, T15–T19 (050, 063).
+- **Land:** five squares of desert, T13, T15, T17, T19 and T21 (050, 063).
 - "Year One cost me one grain and Year Three cost me two lots, and I've decided the Jar is where I stop paying for them" (068). Turned down Graham's Jar-for-the-Customs-House offer: "I'd rather own the Customs House than be promised something" (056).
 - **Whispered to Paddy (037):** "If you won't sell him the way up, I'll back you on anything you want at this table." Paddy recalled it in public (064): "You offered to back me once, and I haven't forgotten."
 
@@ -42,25 +42,29 @@ Years 5–6. I bought five squares of desert while the crown was still paying fi
 
 ## At the table since your last turn
 
-Reina: "Utility Tax: 'a new levy, for the upkeep of things you may or may not have.' An average harvest for every province, and population stays at times two, two hundred million, so read the x2 row. Then every province pays the Emperor 2, and 2 more if it has a Public Works. I built a Public Works in every one of the four provinces we live in, so by my count that's 4 each, and Paddy, you're paying yourself. You're welcome, all of you."
+(Storyteller's note: Two rules for the table. A harvest square of new land covers 2 x 2 squares of the map and is named by its top-left corner; harvest squares can't overlap, and the board has only so much room for them. And once a revolt is called with two other players agreeing, play stops until it stands or is dropped: until then there is only talk, deals and the Emperor's answer, no step of the round and no seat change.)
 
-Graham pays out an average harvest. Utility Tax: Provinces 5, 6 and 7 each pay Paddy 4.
+Reina: "Utility Tax: a new levy, for the upkeep of things you may or may not have. Every province gets an average harvest. Every province pays the Emperor 2 million, and every province with a Public Works pays 2 million more. Population holds at times two, two hundred million on the counter, so read your times-two row. And yes, I notice the upkeep bill lands on canals and a reservoir I paid for myself. Paddy, I hope you'll spend it on the two hundred and twenty we still owe on the Wall, not on another palace."
 
-Paddy: "Thirty percent, same for everyone, and I'll not go higher while the crown can carry itself. I'm finishing the canal Reina started up in my own province, and I'll pay half of any square of new land any of you buys this year. Buy before the x4 card comes, please, I'd sooner subsidise you now than watch you go into debt later. Your five apiece is coming too, as promised."
+Graham pays out an average harvest. Utility Tax: Reina, Graham and Silke each pay Paddy 4 (2, and 2 more for their public works).
 
-Tax 30%: Reina 28.5, Graham 34.5, Silke 34.5 to the crown, collected by Silke. Paddy digs the second Grand Canal section in Province 1 (40); the Grand Canal is finished, 180 still owed. Paddy buys three squares of sea for Province 1, E23 to E25 (60, the crown's), and offers 10 of every square the provinces buy this year.
+(Storyteller's note: The 220 still owed is everything left, not the Wall alone: the four Wall links above Province 1 (160), Province 1's second canal section (40) and the Marble Pagoda (20).)
 
-Reina: "Three squares, J25 to J27, and I'll take your half gladly, Paddy. That's 30 from me and 30 from the crown. It's nice being on this side of the subsidy. And thank you for finishing my canal. That's two of my promises the new crown has kept for me."
+Paddy: "Thirty percent, same for everyone. I'll take no more than I need. This year's work is the second canal section here at home, because it pays for itself, and the Wall comes after it, one link a year, as long as you'll hold me to it. Whatever land you buy, the crown pays three quarters of it, and Reina, Graham, Silke, your five apiece is set aside first, the same as I promised."
 
-Reina buys three squares of sea for Province 5, J25 to J27, paying 30, the crown paying 30.
+Tax 30%, collected by Silke: Reina 28.5, Graham 34.5, Silke 34.5. Paddy digs the second canal section in Province 1 (40); 180 still owed, the four Wall links above Province 1 and the Marble Pagoda. Paddy buys three harvest squares of sea for Province 1 at C25, D29 and F29 (60, the crown's). The crown will pay 15 of every 20 for squares the provinces buy this year.
 
-Graham: "The Brush goes up this year, forty to open, and Reina, I'll say it before anyone else does: you're the one who needs it, so I've priced it for you and not for Paddy. The Bowl stays beside the board. And I'll take four squares on the crown's half, Paddy. Forty from me, forty from you. I've written your offer down, and this time it's in the right column."
+Reina: "Three squares on the coast, Paddy: I28, K29 and O29. My five a square, your fifteen, as you offered. Five for twenty a year is the best bargain on this board, and I should know, I'm the one who started offering it. I'm glad to see the crown kept the habit."
 
-Graham puts up the Bamboo Brush, minimum 40, and keeps the Wooden Bowl back. He buys four squares of sea for Province 6, P27, Q27, Q28 and R28, paying 40, the crown paying 40.
+Reina buys three harvest squares of sea for Province 5 at I28, K29 and O29, paying 15, the crown 45.
+
+Graham: "The Brush goes up this year, minimum forty. Reina, you know what it's worth to you. And one square of sea at T23, Paddy: five from me and fifteen from you, the same terms you gave Reina. The Bowl stays with me. Nobody needs to ask why."
+
+Graham puts up a Bamboo Brush this year, minimum 40, and keeps the Wooden Bowl in stock. He buys a harvest square of sea for Province 6 at T23, paying 5, the crown 15.
 
 ## The board now (after Year 7's steps so far)
 
-- **Grain:** Reina 97.5, **you 105.5**, Paddy 107.5, Graham 146. **Harvest Pile:** 2043.5.
+- **Grain:** Reina 112.5, **you 105.5**, Paddy 117.5, Graham 181. **Harvest Pile:** 1983.5.
 - **Realia on the board:** Silke's Bamboo Brush on S18; Silke's Customs House on S17; Graham's Land Deed Scroll on R22; Silke's Dragon Jar on S16.
 - **Still beside the board (unsold):** Reina: 1 Customs House; Graham: 1 Bamboo Brush, 1 Wooden Bowl; Silke: 1 Land Deed Scroll, 1 Vase.
 - **Population** x2. **Public works still owed:** 180.
@@ -70,7 +74,7 @@ Graham puts up the Bamboo Brush, minimum 40, and keeps the Wooden Bowl back. He 
 
 You must auction one piece from your stock this year, in Province 7's lot. You hold two: a Land Deed Scroll and the Vase. Name the one you put up and its minimum bid (at least 2). The other waits for a later year. The auctions follow the public works.
 
-**New land is open to you** this year (your card gives your numbers): squares you can buy now: N13–N18, O12–O13, O18, P12, Q12, R12, S12, T12–T14, T20, U14–U20. Add `land <squares>; I pay <n>, asking the crown for <n>` to your move if you want any. **The crown's offer this year:** 10 of every 20, half of each square.
+**New land is open to you** this year (your card gives your numbers): squares you can buy now: M15–M17, N11–N12, O11, P11, Q11, R11, S11, T11, U11. Add `land <squares>; I pay <n>, asking the crown for <n>` to your move if you want any. **The crown's offer this year:** the crown pays 15 of every square (three quarters); you pay 5.
 
 ## Your reply
 

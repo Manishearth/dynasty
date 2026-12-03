@@ -1,10 +1,10 @@
 move:
-  5:CH: minimum 25
-  6:BB: ceiling 40
-  7:VA: ceiling 50; keep from Graham up to 55
-say: "Graham, thank you. Forty for the Brush is a fair price and I'll pay it without haggling. The Vase is another matter: I'm in for it, and I'd rather we didn't feed the Harvest Pile by bidding each other up. My Customs House opens at twenty-five, and whoever buys it buys it from a woman who remembers favours."
-aside: "Graham's the one I'm watching. With my Customs House and Silke's Vase he'd be one step from a set and he has the most grain at the table, so I'm paying forty for my Brush and spending nearly everything else to keep the Vase out of his hands."
+  5:CH: minimum 8
+  6:BB: ceiling 48
+  7:LD: ceiling 18
+say: "My Customs House opens at eight. It's a good coast, and I'd know, I paid for its water. Graham, I'll meet your forty for the Brush, and Silke, ten for honest paper is fair. But nobody should mistake buying a Brush for a coronation. I need the Bowl and the Vase too, and you two are keeping both of them very close."
+aside: "Nobody else at the table needs the Brush or the Deed, so I set my ceilings just over the opening bids. I won't pour grain into the Harvest Pile bidding against nobody. The two pieces that decide whether I get the throne back are the Bowl and the Vase, and Graham and Silke both just told the whole table they're saving them for a trade."
 whisper: none
-if I drop out: "Well bid. I'll remember what it cost you."
+if I drop out: "Keep it, then. There'll be another year, and I'll still be here."
 ---
-Ruling: legal. 5:CH minimum 25; 6:BB ceiling 40; 7:VA ceiling 50, keep from Graham up to 55. "One step from a set": with the Customs House and the Vase Graham would still need the Dragon Jar, on Silke's S16; true as she means it.
+Ruling: legal. Ceilings into bids/y7.json.

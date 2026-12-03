@@ -1,21 +1,19 @@
 ## Your board card (Year 7, from the engine)
 
-- **Grain** 97.5. **Hold:** nothing. **Still need:** Land Deed Scroll, Bamboo Brush, Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Paddy (Emperor), Graham (Rice Peasant), Silke (Wheat Peasant).
+- **Grain** 112.5. **Hold:** nothing. **Still need:** Land Deed Scroll, Bamboo Brush, Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Paddy (Emperor), Graham (Rice Peasant), Silke (Wheat Peasant).
 - **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +155; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
 
 ## At the table since your last turn
 
-Reina buys three squares of sea for Province 5, J25 to J27, paying 30, the crown paying 30.
+Reina buys three harvest squares of sea for Province 5 at I28, K29 and O29, paying 15, the crown 45.
 
-Graham: "The Brush goes up this year, forty to open, and Reina, I'll say it before anyone else does: you're the one who needs it, so I've priced it for you and not for Paddy. The Bowl stays beside the board. And I'll take four squares on the crown's half, Paddy. Forty from me, forty from you. I've written your offer down, and this time it's in the right column."
+Graham: "The Brush goes up this year, minimum forty. Reina, you know what it's worth to you. And one square of sea at T23, Paddy: five from me and fifteen from you, the same terms you gave Reina. The Bowl stays with me. Nobody needs to ask why."
 
-Graham puts up the Bamboo Brush, minimum 40, and keeps the Wooden Bowl back. He buys four squares of sea for Province 6, P27, Q27, Q28 and R28, paying 40, the crown paying 40.
+Graham puts up a Bamboo Brush this year, minimum 40, and keeps the Wooden Bowl in stock. He buys a harvest square of sea for Province 6 at T23, paying 5, the crown 15.
 
-Silke: "The Vase goes up, twenty to open, and it goes to whoever wants it. I've no favourites this year. And I'll take two squares on your half, Paddy, thank you. That's the tax book and the subsidy both kept honest by the same woman."
+Silke: "One Land Deed Scroll from Province 7, opening at ten, and it's honest paper. The Vase stays with me this year, Graham. Some things are worth more in a trade than at auction, and you know exactly which trade I mean. And Paddy, two squares at M15 and M17 on your terms, five from me and fifteen from the crown. I'll tax that harvest myself, so you know it gets counted."
 
-Silke puts up the Vase, minimum 20, and keeps the Land Deed Scroll back. She buys two squares of desert for Province 7, T14 and T20, paying 20, the crown paying 20.
-
-The auctions: Reina's Customs House (Province 5), which Graham needs; Graham's Bamboo Brush, minimum 40, which Reina needs; Silke's Vase, minimum 20, which Reina and Graham both need. The Emperor doesn't bid.
+Silke puts up a Land Deed Scroll this year, minimum 10, and keeps the Vase in stock. She buys two harvest squares of desert for Province 7 at M15 and M17, paying 10, the crown 30. The auctions: Reina's Customs House (Province 5), Graham's Bamboo Brush (Province 6, minimum 40), Silke's Land Deed Scroll (Province 7, minimum 10). The Emperor doesn't bid.
 
 ## Your move: this year's auctions, all at once
 
@@ -23,9 +21,9 @@ There are 3 lots this year, sold in this order. Give your limits for every lot n
 
 1. **`5:CH` your own Customs House** (1 in stock). You can't bid on it. Set its minimum: 2, or more if you like. If nobody meets it, it must go up again next round at 2.
 2. **`6:BB` Graham's Bamboo Brush** (1 in stock). Still needed by: Reina. Minimum 2 unless Graham sets it higher; a ceiling under the minimum counts as a pass.
-3. **`7:VA` Silke's Vase** (1 in stock). Still needed by: Reina, Graham. Minimum 2 unless Silke sets it higher; a ceiling under the minimum counts as a pass.
+3. **`7:LD` Silke's Land Deed Scroll** (1 in stock). Still needed by: Reina. Minimum 2 unless Silke sets it higher; a ceiling under the minimum counts as a pass.
 
-**You still need:** Land Deed Scroll, Bamboo Brush, Wooden Bowl, Vase. **Your grain:** 97.5. **Everyone's:** Reina 97.5, Silke 85.5, Paddy 87.5, Graham 146.
+**You still need:** Land Deed Scroll, Bamboo Brush, Wooden Bowl, Vase. **Your grain:** 112.5. **Everyone's:** Reina 112.5, Silke 95.5, Paddy 87.5, Graham 181.
 
 - **pass** on a lot, or a **ceiling**: the most you'll pay for it.
 - **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.
@@ -44,7 +42,7 @@ Reply in exactly this format:
 move:
   5:CH: minimum <n>
   6:BB: pass | ceiling <n>; keep from <name> up to <n> (optional)
-  7:VA: pass | ceiling <n>; keep from <name> up to <n> (optional)
+  7:LD: pass | ceiling <n>; keep from <name> up to <n> (optional)
 say: <what Reina says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Reina says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

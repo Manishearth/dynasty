@@ -13,10 +13,10 @@ The Emperor appoints someone to collect the tax, bank the Harvest Pile and read 
 ## Where Reina stands (the game's record so far)
 
 - **Playing it** (the Director's note, from Chapter 4): The deposed Empress, now on the coast she watered herself. Still the manager: she wants the throne back, keeps a sharp eye on how the new crown spends, and expects the works she began to be finished.
-- **Lost the throne in Year 6 (071):** Paddy completed the Silk set and replaced her. She handed over the reserve (27.5), drew 60 and became the Silk Peasant of Province 5, with its two canal sections and four squares of new land. Paddy: "you've been a better Emperor than this table had any right to expect... you kept your word to the last grain."
+- **Lost the throne in Year 6 (071):** Paddy completed the Silk set and replaced her. She handed over the reserve (27.5), drew 60 and became the Silk Peasant of Province 5, with its two canal sections and four squares of new land (J25, K27, M26, M28, bought by Paddy in Year 5). Paddy: "you've been a better Emperor than this table had any right to expect... you kept your word to the last grain."
 - **Job:** I Ching reader from Year 7, 5 a year (Paddy's appointment, 072).
 - **Holds:** nothing. **Needs:** a Land Deed Scroll, the Vase, a Bamboo Brush and the Wooden Bowl; with them and 20 grain she may take the throne back. **Stock to sell:** a Customs House (Province 5). Grain 65.
-- **Her reign, Years 1–6:** taxed 30% (Years 1–4) and 40% (Years 5–6). Built the Province 7 Reservoir, the Winter Palace, the Grand Canal in 5 and 6, the Summer Palace (047) and the first canal section in Province 1 (060): 300 of 520. Bought five squares of sea for Province 1 (F23–F27) and paid 5 a square toward every province's land both years.
+- **Her reign, Years 1–6:** taxed 30% (Years 1–4) and 40% (Years 5–6). Built the Province 7 Reservoir, the Winter Palace, the Grand Canal in 5 and 6, the Summer Palace (047) and the first canal section in Province 1 (060): 300 of 520. Bought five squares of sea for Province 1 (E23, E25, F27, H26, D27) and paid 5 a square toward every province's land both years.
 - **Promises kept:** canals for 5 and 6 (012, 026, 034); five a square (051, 060); the 15.5 whispered to Graham, "counted out in front of everyone and before a single stone is laid" (060). Still standing: "I mean to see the Wall finished with every one of you still at the table" (001); her diary: "I promised to see the Wall finished, not that I'd be the one wearing the crown when it is."
 
 ## Reina's diary so far, in her own words
@@ -38,6 +38,10 @@ Two years of paying for everyone's fields, and the man I was watching took the t
 
 - **Grain** 65. **Hold:** nothing. **Still need:** Land Deed Scroll, Bamboo Brush, Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Paddy (Emperor), Graham (Rice Peasant), Silke (Wheat Peasant).
 - **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +95; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share.
+
+## At the table since your last turn
+
+(Storyteller's note: Two rules for the table. A harvest square of new land covers 2 x 2 squares of the map and is named by its top-left corner; harvest squares can't overlap, and the board has only so much room for them. And once a revolt is called with two other players agreeing, play stops until it stands or is dropped: until then there is only talk, deals and the Emperor's answer, no step of the round and no seat change.)
 
 ## The board now (after Year 7's steps so far)
 

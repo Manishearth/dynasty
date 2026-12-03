@@ -81,6 +81,27 @@ Every message the Storyteller sent and every reply, in order. Played in two-year
 | 074 | Silke | Diary, Years 5–6 | `log/year6/074-silke-*` | 20,258 |
 | 075 | Paddy | Diary, Years 5–6 | `log/year6/075-paddy-*` | 23,321 |
 | 076 | Graham | Diary, Years 5–6 | `log/year6/076-graham-*` | 20,396 |
+| 077 | Reina | Year 7 I Ching: Utility Tax (launch) | `log/year7/077-reina-*` | 8,169 |
+| 078 | Paddy | Year 7 crown: tax 30%, second canal section in Province 1, land C25, D29, F29, 15 a square offered (launch) | `log/year7/078-paddy-*` | 8,960 |
+| 079 | Reina | Year 7 land: I28, K29, O29 | `log/year7/079-reina-*` | 10,164 |
+| 080 | Graham | Year 7 lot pick: Bamboo Brush, min 40 (Bowl held); land T23 (launch) | `log/year7/080-graham-*` | 8,958 |
+| 081 | Silke | Year 7 lot pick: Land Deed Scroll, min 10 (Vase held); land M15, M17 (launch) | `log/year7/081-silke-*` | 9,183 |
+| 082 | Reina | Year 7 auctions, Customs House minimum 8 (bids/y7.json) | `log/year7/082-reina-*` | 12,485 |
+| 083 | Graham | Year 7 auctions | `log/year7/083-graham-*` | 11,015 |
+| 084 | Silke | Year 7 auctions | `log/year7/084-silke-*` | 11,131 |
+| 085 | Reina | Place Bamboo Brush O22, Land Deed Scroll O23 | `log/year7/085-reina-*` | 13,476 |
+| 086 | Graham | Place Customs House R23 | `log/year7/086-graham-*` | 11,896 |
+| 087 | Reina | Year 8 I Ching: Careless Prosperity | `log/year8/087-reina-*` | 14,835 |
+| 088 | Paddy | Year 8 crown: tax 20%, all four Wall links above Province 1, 15 a square offered (tip filed before it; prompt rebuilt once, unsent, for the tip's updated figures) | `log/year8/088-paddy-*` | 12,952 |
+| 089 | Silke | Year 8 land: N11, P11, R11, T11 (Provinces 5 and 6 had no squares within reach) | `log/year8/089-silke-*` | 14,140 |
+| 090 | Reina | Year 8 auctions (bids/y8.json) | `log/year8/090-reina-*` | 17,997 |
+| 091 | Graham | Year 8 auctions, Wooden Bowl minimum 210 (unsold) | `log/year8/091-graham-*` | 15,323 |
+| 092 | Silke | Year 8 auctions, Vase minimum 40 | `log/year8/092-silke-*` | 16,222 |
+| 093 | Graham | Place Vase R24 | `log/year8/093-graham-*` | 16,240 |
+| 094 | Reina | Diary, Years 7–8 | `log/year8/094-reina-*` | 19,383 |
+| 095 | Silke | Diary, Years 7–8 | `log/year8/095-silke-*` | 17,599 |
+| 096 | Paddy | Diary, Years 7–8 | `log/year8/096-paddy-*` | 14,829 |
+| 097 | Graham | Diary, Years 7–8 | `log/year8/097-graham-*` | 17,156 |
 
 Chapter 1 usage: start 5-hour 14%, weekly 30%, context 112k; end 5-hour 16%, weekly 31%, context 271k.
 
@@ -88,39 +109,19 @@ Chapter 2 usage: start 5-hour 16%, weekly 31%, context 116k; end 5-hour 18%, wee
 
 Chapter 3 usage: start 5-hour 19%, weekly 31%, context 108k; end 5-hour 21%, weekly 32%, context 380k. Year 6's script turned LF in the working copy after a `sed -i` (the repo stores `game.py` LF); kept LF.
 
-| 077 | Reina | Year 7 I Ching: Utility Tax (launch) | `log/year7/077-reina-*` | 7,835 |
-| 078 | Paddy | Year 7 crown: tax 30%, Grand Canal in Province 1 (second section), E23–E25 for Province 1, 10 a square offered (launch) | `log/year7/078-paddy-*` | 8,318 |
-| 079 | Reina | Year 7 land: J25, J26, J27 | `log/year7/079-reina-*` | 9,628 |
-| 080 | Graham | Year 7 lot pick: Bamboo Brush, min 40; land P27, Q27, Q28, R28 (launch) | `log/year7/080-graham-*` | 8,492 |
-| 081 | Silke | Year 7 lot pick: Vase, min 20; land T14, T20 (launch) | `log/year7/081-silke-*` | 8,641 |
-| 082 | Reina | Year 7 auctions, Customs House minimum 25 (bids/y7.json) | `log/year7/082-reina-*` | 12,074 |
-| 083 | Graham | Year 7 auctions | `log/year7/083-graham-*` | 11,048 |
-| 084 | Silke | Year 7 auctions | `log/year7/084-silke-*` | 11,021 |
-| 085 | Graham | Place Customs House R23 | `log/year7/085-graham-*` | 11,892 |
-| 086 | Reina | Place Bamboo Brush O20, Vase O21 | `log/year7/086-reina-*` | 13,069 |
-| 087 | Reina | Year 8 I Ching: Careless Prosperity | `log/year8/087-reina-*` | 14,444 |
-| 088 | Paddy | Year 8 crown: tax 30%, the Great Wall above Province 1 (all four links), 10 a square offered | `log/year8/088-paddy-*` | 12,027 |
-| 089 | Reina | Year 8 land: none | `log/year8/089-reina-*` | 16,167 |
-| 090 | Graham | Year 8 land: O27, O28, P28, S27 | `log/year8/090-graham-*` | 14,182 |
-| 091 | Silke | Year 8 land: T12, T13, T21 | `log/year8/091-silke-*` | 13,676 |
-| 092 | Reina | Year 8 auctions (bids/y8.json) | `log/year8/092-reina-*` | 18,788 |
-| 093 | Graham | Year 8 auctions, Wooden Bowl minimum 60 | `log/year8/093-graham-*` | 16,815 |
-| 094 | Silke | Year 8 auctions, Land Deed Scroll minimum 20 | `log/year8/094-silke-*` | 15,822 |
-| 095 | Silke | Place Wooden Bowl S15 | `log/year8/095-silke-*` | 16,661 |
-| 096 | Reina | Place Land Deed Scroll O22 | `log/year8/096-reina-*` | 19,985 |
-| 097 | Silke | Set complete: replaces Graham as the Rice Peasant | `log/year8/097-silke-*` | 18,748 |
-| 098 | Reina | Diary, Years 7–8 | `log/year8/098-reina-*` | 21,474 |
-| 099 | Silke | Diary, Years 7–8 | `log/year8/099-silke-*` | 19,862 |
-| 100 | Paddy | Diary, Years 7–8 | `log/year8/100-paddy-*` | 14,792 |
-| 101 | Graham | Diary, Years 7–8 | `log/year8/101-graham-*` | 18,876 |
+Chapter 4 usage (the replay with 2 x 2 harvest squares): start weekly 2%, context 144k; end weekly 3%, context 320k (no 5-hour window shown on this plan). Prompt 080 was first built as a plain `launch` with `--land`, which carried no land menu; it was never sent, and was deleted and rebuilt as `launch:free` with Graham's `seen.json` index reset. Prompt 088 was rebuilt likewise after the Director updated the tip's figures.
 
-Chapter 4 usage: start 5-hour 21%, weekly 32%, context 136k; end 5-hour 24%, weekly 33%, context 345k. Prompt 080 was first built with plain `launch --menu --land`, which dropped the land reminder; it was never sent, and was deleted and rebuilt as `launch:free` with Graham's `seen.json` index reset.
+## Chapter 5 (Year 9, the end)
 
-| 102 | Reina | Year 9 I Ching: Imperial Charity (launch) | `log/year9/102-reina-*` | 7,970 |
-| 103 | Paddy | Year 9 crown: tax 30%, the Marble Pagoda on G19; the game ends in survival (launch) | `log/year9/103-paddy-*` | 8,663 |
-| 104 | Reina | Diary, Year 9 | `log/year9/104-reina-*` | 9,050 |
-| 105 | Silke | Diary, Year 9 (launch) | `log/year9/105-silke-*` | 7,860 |
-| 106 | Paddy | Diary, Year 9 | `log/year9/106-paddy-*` | 9,523 |
-| 107 | Graham | Diary, Year 9 (launch) | `log/year9/107-graham-*` | 8,103 |
+| # | Player | What | Files | Tokens |
+|---|---|---|---|---|
+| 098 | Reina | Year 9 I Ching: Imperial Charity (launch) | `log/year9/098-reina-*` | 8,539 |
+| 099 | Graham | Year 9 banker: pays out the harvest; whispers Silke a Jar-for-Bowl trade (launch; table-job prompt from Year 9) | `log/year9/099-graham-*` | 9,254 |
+| 100 | Silke | Year 9 collector: ready to collect; whispers Graham back (launch; table-job prompt from Year 9) | `log/year9/100-silke-*` | 9,159 |
+| 101 | Paddy | Year 9 crown: tax 20%, the Marble Pagoda on G21; every work built, the game ends (Pagoda rule note filed before it) (launch) | `log/year9/101-paddy-*` | 9,442 |
+| 102 | Reina | Diary, Year 9 | `log/year9/102-reina-*` | 9,921 |
+| 103 | Graham | Diary, Year 9 | `log/year9/103-graham-*` | 10,868 |
+| 104 | Silke | Diary, Year 9 | `log/year9/104-silke-*` | 10,313 |
+| 105 | Paddy | Diary, Year 9 | `log/year9/105-paddy-*` | 10,422 |
 
-Chapter 5 usage: start 5-hour 25%, weekly 33%, context 115k; end 5-hour 26%, weekly 33%, context 187k. The game ended in Year 9 when the Marble Pagoda stood; Year 10 was not played. Before Paddy's crown prompt a rule note quoted the Emperor's booklet on the Pagoda (the handoff's instruction).
+Chapter 5 usage: start weekly 3%, context 105k; end weekly 4%, context 238k (no 5-hour window shown on this plan). Two whispers were filed with a stray quote mark (`heard` reads a whisper wrapped in quotes as addressed to `" Silke`); fixed by hand in `talk.jsonl`.

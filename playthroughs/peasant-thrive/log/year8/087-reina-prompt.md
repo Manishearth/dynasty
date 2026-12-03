@@ -1,13 +1,15 @@
 ## Your board card (Year 8, from the engine)
 
-- **Grain** 27.5. **Hold:** Bamboo Brush O20, Vase O21. **Still need:** Land Deed Scroll, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Paddy (Emperor), Graham (Rice Peasant), Silke (Wheat Peasant).
+- **Grain** 74. **Hold:** Bamboo Brush O22, Land Deed Scroll O23. **Still need:** Wooden Bowl, Vase, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Paddy (Emperor), Graham (Rice Peasant), Silke (Wheat Peasant).
 - **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +155; to break even you'd need 0 squares more than you have. If the next population card comes (x4), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share. **The game can end next year:** two projects are still owed, the Marble Pagoda (20) and the Great Wall (160), one a year (§12), and the game ends the moment the last is built (§18). A square of new land bought now pays back once if the game ends next year, and 20 more for every year it runs on.
 
 ## At the table since your last turn
 
-Graham: "R23, next to the Deed. Thank you, Reina, twenty-five as you said. And forty-one for the Vase is one more than my number, which tells me you counted mine as closely as I count everyone else's. I've written that down to your credit."
+Graham: "Twenty-six, and next to the Deed where it belongs. Silke, thank you for running the price up. I've written down the eighteen grain it cost me, and that it went to the Pile and none of it to you."
 
-Graham puts the Customs House on R23; Reina puts the Bamboo Brush on O20 and the Vase on O21. Paddy pays Reina, Graham and Silke 5 each for their jobs. Grain at the end of Year 7: Reina 27.5, Silke 100.5, Paddy 72.5, Graham 136.
+Graham puts the Customs House on R23; Reina the Bamboo Brush on O22 and the Land Deed Scroll on O23. Paddy pays Reina, Graham and Silke 5 each for their jobs.
+
+(Storyteller's note: A quarter of every auction price goes to the seller and three quarters to the Harvest Pile: of the 26 Graham paid for the Customs House, 6.5 went to Reina.)
 
 ## Your move: the I Ching
 

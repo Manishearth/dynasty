@@ -33,16 +33,16 @@ Each seat is one `dynasty-player` agent (`.claude/agents/dynasty-player.md`), la
 
 | Seat | Player | Agent id | Launched at |
 |---|---|---|---|
-| 5 | Reina | abc85d3a271abd553 | 077 |
-| 1 | Paddy | a0e9f4d87fd0b3442 | 078 |
-| 6 | Graham | a5ccb1eed69e5fdbd | 080 |
-| 7 | Silke | a1906f3e271660769 | 081 |
+| 5 | Reina | a1b08dec34d277907 | 077 |
+| 1 | Paddy | a3a598479df247837 | 078 |
+| 6 | Graham | a1db249ff2c270ab5 | 080 |
+| 7 | Silke | a9d3dfa3dc747dab5 | 081 |
 
 ## Chapter 5 (Year 9, the end)
 
 | Seat | Player | Agent id | Launched at |
 |---|---|---|---|
-| 5 | Reina | ae64dcb8fc25fd5a4 | 102 |
-| 1 | Paddy | a79dc9c869f5647e1 | 103 |
-| 6 | Silke | afe18d08f67ba716e | 105 |
-| 7 | Graham | a96573c6740b0aa62 | 107 |
+| 5 | Reina | a3323b64255a043b8 | 098 |
+| 6 | Graham | a45dba1b78c95ac2f | 099 |
+| 7 | Silke | aee6d2e9b47f73712 | 100 |
+| 1 | Paddy | a9430d0a9cb0af258 | 101 |

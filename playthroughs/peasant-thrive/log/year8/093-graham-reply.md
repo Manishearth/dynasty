@@ -1,9 +1,6 @@
-move:
-  6:WB: minimum 60
-  7:LD: pass; keep from Reina up to 90
-say: "The Bowl opens at sixty. It's the last one in the game and two of you need it, and sixty is a good deal less than Paddy paid me for it. After that it goes to whoever wants it most, and I've no favourites either, Silke. The Deed's none of my business. I've got one already."
-aside: "If Reina buys the Bowl and then the Deed she has the whole set, and the richest peasant at the table is sitting in the chair she'd be able to take. So I'll pay up to ninety for a Deed I don't need rather than hand her two hundred and forty grain and my seat."
+move: 7:VA R24
+say: "Eighty-six. Reina, you stopped one grain short and I'll give you credit for that, you said you would and you did. The Vase sits by the Deed and the Customs House now, three in a row. Silke, the only piece I still need is your Jar, and the only piece you still need is my Bowl. I think you and I ought to talk before next year."
+aside: "The Bowl has to go up at two next year, and Silke will take it cheap, so the next twelve months are all I've got. I've got three of the four, she's got three of the four, and my piece is the one that's leaving my hands, so I'll need to bargain better than I've counted."
 whisper: none
-if I drop out: "That's past my number. Take it, and I'll count what it cost you."
 ---
-Ruling: legal. 6:WB minimum 60; 7:LD pass, keep from Reina up to 90 (a bid only to stop Reina). "The Deed's none of my business" is table talk about intentions, not corrected.
+Ruling: legal. The Vase on R24, a free square of Province 6. Graham holds the Deed, the Customs House and the Vase; he needs only the Dragon Jar (Silke's, on S16).

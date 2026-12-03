@@ -5,46 +5,46 @@
 
 ## At the table since your last turn
 
-Tax 30%: Reina 28.5, Graham 34.5, Silke 34.5 to the crown, collected by Silke. Paddy digs the second Grand Canal section in Province 1 (40); the Grand Canal is finished, 180 still owed. Paddy buys three squares of sea for Province 1, E23 to E25 (60, the crown's), and offers 10 of every square the provinces buy this year.
+Tax 30%, collected by Silke: Reina 28.5, Graham 34.5, Silke 34.5. Paddy digs the second canal section in Province 1 (40); 180 still owed, the four Wall links above Province 1 and the Marble Pagoda. Paddy buys three harvest squares of sea for Province 1 at C25, D29 and F29 (60, the crown's). The crown will pay 15 of every 20 for squares the provinces buy this year.
 
-Reina: "Three squares, J25 to J27, and I'll take your half gladly, Paddy. That's 30 from me and 30 from the crown. It's nice being on this side of the subsidy. And thank you for finishing my canal. That's two of my promises the new crown has kept for me."
+Reina: "Three squares on the coast, Paddy: I28, K29 and O29. My five a square, your fifteen, as you offered. Five for twenty a year is the best bargain on this board, and I should know, I'm the one who started offering it. I'm glad to see the crown kept the habit."
 
-Reina buys three squares of sea for Province 5, J25 to J27, paying 30, the crown paying 30.
+Reina buys three harvest squares of sea for Province 5 at I28, K29 and O29, paying 15, the crown 45.
 
-Graham: "The Brush goes up this year, forty to open, and Reina, I'll say it before anyone else does: you're the one who needs it, so I've priced it for you and not for Paddy. The Bowl stays beside the board. And I'll take four squares on the crown's half, Paddy. Forty from me, forty from you. I've written your offer down, and this time it's in the right column."
+Graham: "The Brush goes up this year, minimum forty. Reina, you know what it's worth to you. And one square of sea at T23, Paddy: five from me and fifteen from you, the same terms you gave Reina. The Bowl stays with me. Nobody needs to ask why."
 
-Graham puts up the Bamboo Brush, minimum 40, and keeps the Wooden Bowl back. He buys four squares of sea for Province 6, P27, Q27, Q28 and R28, paying 40, the crown paying 40.
+Graham puts up a Bamboo Brush this year, minimum 40, and keeps the Wooden Bowl in stock. He buys a harvest square of sea for Province 6 at T23, paying 5, the crown 15.
 
-Silke: "The Vase goes up, twenty to open, and it goes to whoever wants it. I've no favourites this year. And I'll take two squares on your half, Paddy, thank you. That's the tax book and the subsidy both kept honest by the same woman."
+Silke: "One Land Deed Scroll from Province 7, opening at ten, and it's honest paper. The Vase stays with me this year, Graham. Some things are worth more in a trade than at auction, and you know exactly which trade I mean. And Paddy, two squares at M15 and M17 on your terms, five from me and fifteen from the crown. I'll tax that harvest myself, so you know it gets counted."
 
-Silke puts up the Vase, minimum 20, and keeps the Land Deed Scroll back. She buys two squares of desert for Province 7, T14 and T20, paying 20, the crown paying 20.
+Silke puts up a Land Deed Scroll this year, minimum 10, and keeps the Vase in stock. She buys two harvest squares of desert for Province 7 at M15 and M17, paying 10, the crown 30. The auctions: Reina's Customs House (Province 5), Graham's Bamboo Brush (Province 6, minimum 40), Silke's Land Deed Scroll (Province 7, minimum 10). The Emperor doesn't bid.
 
-The auctions: Reina's Customs House (Province 5), which Graham needs; Graham's Bamboo Brush, minimum 40, which Reina needs; Silke's Vase, minimum 20, which Reina and Graham both need. The Emperor doesn't bid.
+Reina: "My Customs House opens at eight. It's a good coast, and I'd know, I paid for its water. Graham, I'll meet your forty for the Brush, and Silke, ten for honest paper is fair. But nobody should mistake buying a Brush for a coronation. I need the Bowl and the Vase too, and you two are keeping both of them very close."
 
-Reina: "Graham, thank you. Forty for the Brush is a fair price and I'll pay it without haggling. The Vase is another matter: I'm in for it, and I'd rather we didn't feed the Harvest Pile by bidding each other up. My Customs House opens at twenty-five, and whoever buys it buys it from a woman who remembers favours."
+Graham: "I'm the only one at this table who needs that Customs House, Reina, so I'll pay a fair price for it and no more. Nobody gets rich bidding against me for something they'd only have to sell back. Silke's Deed I'll leave alone, I've got paper of my own. And the Vase can wait on the shelf, Silke. I know which trade you mean, and I know it's my seat you'd be trading for."
 
-Reina sets her Customs House's minimum at 25.
+Silke: "I've a Customs House already, Reina, so I've no use for yours. That doesn't mean I'll watch it go cheap to a man with a hundred and eighty grain who keeps a Bowl out of the market. The Brush is between you and Graham. And my Deed opens at ten, for anyone who wants an honest bit of paper."
 
-Graham: "Forty for the Brush, as I said, and I'm glad you're not haggling, Reina. I'll take your Customs House at your price, and I'll owe you the favour. The Vase I want as well, I'll be honest about that. I'll go to forty and no further, so if you want it more than that it's yours, and the Pile gets nothing extra out of either of us."
+The auctions settle. Customs House: Silke pushes Graham to 25 and drops out; Graham buys it at 26 (Reina keeps 6.5). Bamboo Brush: Reina alone, at Graham's minimum of 40 (Graham keeps 10). Land Deed Scroll: Reina alone, at Silke's minimum of 10 (Silke keeps 2.5).
 
-Silke: "I'm out of both of the first two. I've got my Brush and my Customs House and I won't pay twice for either. The Vase stays at twenty, as I said, and I'll be watching to see which of you thinks it's worth more than forty."
+Graham: "Twenty-six, and next to the Deed where it belongs. Silke, thank you for running the price up. I've written down the eighteen grain it cost me, and that it went to the Pile and none of it to you."
 
-The auctions settle. Reina's Customs House goes to Graham at her minimum, 25; nobody else bid. Graham's Bamboo Brush goes to Reina at his minimum, 40; nobody else bid. Silke's Vase: Graham stops at 40 and Reina takes it at 41. Reina keeps a quarter of 25 (6), Graham a quarter of 40 (10), Silke a quarter of 41 (10); the rest goes to the Harvest Pile. Grain: Reina 22.5, Silke 95.5, Paddy 87.5, Graham 131.
+Reina: "The Brush and the Deed, side by side on my coast, paid at the asking price and not a grain over. That's two pieces. Graham, Silke, I'm not in a hurry. When you're tired of holding the Bowl and the Vase as threats against each other, you know who pays fair and keeps her word."
 
-Graham: "R23, next to the Deed. Thank you, Reina, twenty-five as you said. And forty-one for the Vase is one more than my number, which tells me you counted mine as closely as I count everyone else's. I've written that down to your credit."
+Graham puts the Customs House on R23; Reina the Bamboo Brush on O22 and the Land Deed Scroll on O23. Paddy pays Reina, Graham and Silke 5 each for their jobs.
 
-Reina: "The Brush and the Vase, side by side on my own coast. Graham, thank you for stopping at forty and keeping your word on it, and I haven't forgotten I owe you for the Customs House. Two pieces down. The Deed and the Bowl are all I lack now."
+(Storyteller's note: A quarter of every auction price goes to the seller and three quarters to the Harvest Pile: of the 26 Graham paid for the Customs House, 6.5 went to Reina.)
 
-Graham puts the Customs House on R23; Reina puts the Bamboo Brush on O20 and the Vase on O21. Paddy pays Reina, Graham and Silke 5 each for their jobs. Grain at the end of Year 7: Reina 27.5, Silke 100.5, Paddy 72.5, Graham 136.
+Reina: "Careless Prosperity: good times make careless people. Every province collects a good harvest, and every player plays a Personal Disaster, so open your booklets and take the next one. Population holds at times two, two hundred million on the counter. And a word before anyone gets careless: two works are left, the Pagoda and the Wall, so this table may only have a year or two left. Whoever's still holding a Bowl or a Vase when the last link goes up has kept a souvenir, not a bargain."
 
-Reina: "Careless Prosperity: 'Good times make careless people.' Every province collects a good harvest, and then every player plays a Personal Disaster, the next one in your booklet. Population holds at times two, two hundred million, so read the x2 row. Enjoy the harvest, and then turn your page carefully."
+Graham pays out a good harvest. The disasters: Paddy's Prince breaks an ivory figure (10, from the crown's reserve); a flash flood takes Reina's irrigation ditch (10); fire takes Graham's house and grain reserve (10); Silke's blacksmith shop burns (5).
 
-Graham pays out a good harvest. The disasters, each seat's second: Paddy's Prince breaks a five-hundred-year-old ivory figure (10); a flash flood washes away Reina's irrigation ditch (10); fire takes Graham's house and grain reserve (10); Silke's blacksmith shop catches fire (5). Each pays the Harvest Pile.
+(Storyteller's note: Storyteller's tip, for Paddy: 180 is still owed: the four Wall links above Province 1 (160) and the Marble Pagoda (20). Only one project can be built a year, and the four Wall links count as one project however many go up together, so the works can all be standing in two years. The provinces may share the cost of the Wall with the crown.)
 
 ## Your move: the crown's year
 
-**Taxable income this year** (harvest income only; none is owed on a negative income): Reina +180, Graham +220, Silke +180.
-**The tax at each rate**: 20% 116, 30% 174, 40% 232, 50% 290, 60% 348.
+**Taxable income this year** (harvest income only; none is owed on a negative income): Reina +180, Graham +160, Silke +180.
+**The tax at each rate**: 20% 104, 30% 156, 40% 208, 50% 260, 60% 312.
 
 **Your reserve:** 222.5. **Works still owed:** 180. **One project a year** (any number of sections of one work counts as one):
 - Summer Palace: built, 20 (you).
@@ -60,6 +60,7 @@ Graham pays out a good harvest. The disasters, each seat's second: Paddy's Princ
 - **tax:** one rate for everyone, 10% to 90%.
 - **build:** one project, and the split if a province shares it (they must agree; the Storyteller asks them).
 - **new land:** the share you'll pay of other provinces' squares this year (you must pay some part of each, and may pay all), and any squares for Province 1. A rich Emperor does well to pay a large share: every square raises that province's taxable income for good. Refusing to subsidise new land is a cause for revolt (§16).
+  **Squares Province 1 can buy now**, by top-left corner (each covers 2 x 2 map squares and must touch the province or land it has already bought): B27–B29.
   **The game can end next year:** two projects are still owed, the Marble Pagoda (20) and the Great Wall (160), one a year (§12), and the game ends the moment the last is built (§18). A square of new land bought now pays back once if the game ends next year, and 20 more for every year it runs on. Keep enough in the reserve to build what's still owed: a crown in debt can't pay a share of a work (N7).
 
 **Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
