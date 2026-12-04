@@ -1,0 +1,8 @@
+move: Answer Paddy's offer with a trade instead of a sale. Paddy gives Rich his Land Deed Scroll (S24) and 15 grain. Rich gives no piece; he gives his word that if he takes the throne, Province 6 pays no tax for three years. If Paddy agrees, Rich puts the Scroll on G14 (out of every soldier's reach), which gives him the full set and 22.5 grain, and he changes seats with Reina for the throne this turn. If Paddy refuses, Rich passes.
+say: Paddy, you're very kind to worry about my pot, but a Jar I paid forty-seven for isn't going anywhere in a lean year. Your Majesty, I wouldn't dream of troubling the crown on a free turn. I'm only seeing what the coast might think of an old friend's word.
+aside: Paddy's Jar offer is only a polite way of asking me to give up, but his Scroll and fifteen grain would put me on the throne before Rob's rider takes those last two steps. I don't have a grain to spare, so I'm paying with the one thing I've never spent badly, which is a promise.
+whisper: To Paddy: The Jar isn't for sale, but I'll buy your Scroll. Give me S24 and fifteen grain this turn, and if I take the chair today, Province 6 pays no tax for three years of my reign. You know I keep my word to the letter: ask Clark about his canal.
+
+---
+
+Ruling: the reply opened with a summary paragraph and closed with a note after the format block; only the block is kept. Rich declines to sell the Jar and whispers a counter-offer to Paddy. Paddy is asked at once, in a short `free` prompt, since the offer is for this turn: if he agrees, the Scroll goes to G14 and Rich changes seats with Reina; if not, Rich passes.

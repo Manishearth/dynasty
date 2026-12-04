@@ -1,8 +1,5 @@
-move: W1 H15; W2 O23; W3 P21; take: none; hire: no
-say: Rich, your Bowl's in the far corner, and W1 is one step from it now, with five out of Province 2 for the walk. Clark, two men, five grain, one step from your Customs House. I named you last year, so nobody can call this a surprise. And congratulations, Paddy. The quiet corner is lovely. I'll be up to see it.
-aside: Next round W1 takes Rich's Bowl and W2 or W3 takes Clark's Customs House, which leaves me one name short. Paddy's new set is the real threat now, one Bowl from the throne, so W1 has more work up north after Rich.
-whisper: none
+diary: Two more years, and the chairs moved again without my touching them. This time it was the humble rice farmer, Paddy, who's lost every lot by a single grain since the game began. Rich sold him the Jar for sixty, and now Paddy's under the Wall running the Pile, while Silke wades about in his paddies with nothing to her name. The bad harvest cost me twenty into the Pile, which is the first grain I've paid this table in eight years, and I still haven't paid a grain of tax or bought a bowl. I'm at a hundred and ninety-two, and since the Empress spent her purse down to fifty-four on canals and kindness, I'm now the richest soul at the table, crown included. Clark offered me sixty for Paddy's old Scroll, which is the one piece that would let him climb clear of my lads, so I told him to ask again after I've visited his Bowl. Every soldier I have is one step from someone's shelf. Next year W1 takes Rich's Bowl and W2 takes Clark's, two names off the list in a single march. Then all that's left is Silke, who has nothing yet, and the crown, which has fifty-four grain and two palaces I haven't burned. A chair that poor won't be hard to tip over.
 
 ---
 
-Ruling: W1 to H15 raids Rich for 5; W2 to O23 and W3 to P21 each raid Clark for 5 (10 in all). No hire. Distances in the say are right (W1 1 from G16; W2 1 and W3 2 from P23). Say slip: Clark loses 10, not 5; a table note.
+Ruling: filed word for word under ## Years 7–8 in diaries/rob.md.

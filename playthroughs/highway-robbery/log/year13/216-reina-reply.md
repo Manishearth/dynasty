@@ -1,0 +1,8 @@
+move: tax 30%; build Province 3 Reservoir (split: the crown pays all 80, Paddy pays nothing); salaries Official 10 (Clark), plus 10 to Rob as I Ching reader as before; land: the crown pays the whole 20 of every square any province buys this year (none open for Province 1)
+say: "Thirty percent this year, friends. The coast can carry it, and I'd rather leave the grain in your barns than in mine. The Reservoir goes into Province 3 at the crown's whole cost, Paddy, so there's twenty more every harvest and you won't owe a grain of it. Any field anyone can find room for this year, the crown pays for in full. Clark, your ten as always. Rob, your ten too, and thank the river for me, since it's the only one who raided anybody this year."
+aside: "Two hundred grain in the reserve is a hoard, and I swore I'd never keep one, so it goes into the ground: a Reservoir for the man at the bottom of the hole and every new field at full price. Nobody's holding a set that can reach my chair, so I'll lower the tax and keep the coast happy while it lasts."
+whisper: none
+
+---
+
+Ruling: tax 30%: Clark 4.5 (of 15), Rich 52.5 (of 175), Silke 46.5 (of 155), 103.5 in all; Paddy and Rob negative, nothing owed. Build: the Province 3 Reservoir at the crown's whole cost (80); it's negotiated with Province 3, so Paddy is asked to agree and to choose the site (a 2 x 3 cut-out inside Province 3) in a short `free` prompt; a province in debt may agree to a work it pays nothing toward (179). Land: the crown pays all 20 of any square; only Province 6 has room (Silke); Paddy can't buy in debt (193) and his strip has none; Clark's strip and Rich's sea are full. Salaries at the year's end: Clark 10, Rob 10 (117).

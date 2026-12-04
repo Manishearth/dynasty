@@ -1,26 +1,18 @@
-## Your board card (Year 10, from the engine)
+## At the table since your last turn
 
-- **Grain** 156. **Hold:** Customs House O26, Wooden Bowl P26. **Still need:** Land Deed Scroll, and 20 grain. **With the set you may replace:** the Official, Gentry, Scholar or another peasant, not the Emperor (a peasant climbs to the upper class first): Clark (Official), Paddy (Gentry), Silke (Rice Peasant).
-- **Warlord soldiers to your pieces** (rounds): Customs House O26: W1 11, W2 3, W3 5; Wooden Bowl P26: W1 11, W2 3, W3 5.
-- **Nearest unraided square of yours:** W1 5 (N20), W2 1 (O22), W3 1 (N20).
-- **Free squares for a new piece out of every Warlord soldier's reach this year:** L25, N25, O19, O25, P19, P23–P24. **This year and next:** none.
-- **Your province has been raided, so soldiers you buy can move.**
-- **New land is open** (Section 13): 20 a square, and the Emperor may pay any part of it. Each adds 20 to every harvest from next year, so it pays for itself in one year. Your average-year income now: +575; to break even you'd need 0 squares more than you have. If the next population card comes (x6), you'd need 0 squares more than you have. Buy ahead: in debt you can't pay your share. **The game can end next year:** two projects are still owed, the Great Wall (320) and the Province 3 Reservoir (80), one a year (§12), and the game ends the moment the last is built (§18). A square of new land bought now pays back once if the game ends next year, and 20 more for every year it runs on.
+Paddy: "Thank you both for the rent, honestly. I'll pass on the Customs House, that one's for the coast. Rich, I'll ask you this in front of everyone: let me have Silke's Bowl this year. It's the last piece I need, and when I've got the set I'll go up to the throne, not into your seat or Silke's, and the Wall over Province 5 will be the next one the crown builds. You sold me the Jar and kept your word, so you know I'll keep mine."
 
-## Your move: a square for the Customs House
+Clark: "My Customs House opens at thirty. If you want it, Rich, you know what it's worth, and you sold it to me for two, which is still the only line on the 'gifts received' page. Silke's Bowl isn't my business, I've already got one, so Paddy and Rich can bid each other up for it and the Harvest Pile can thank them."
 
-Your Wooden Bowl goes on P26. **L30 can't take the Customs House:** it's new land, and realia go only on an empty, unraided square of the province's own land (Section 10, Note 14). Your card lists the free squares out of every soldier's reach this year. Name another square for the Customs House.
+Silke: "Rich, you've got a hundred and forty-seven grain and I've got a hundred and eighty-four. I counted them both twice, so you know how this ends if we fight over Clark's Customs House. Stand aside and I'll owe you a favour in public, or bid and make the Harvest Pile happy. And my Bowl starts at fifteen, Paddy, since you're the one short of one. That's about a third of your purse."
 
-Reply in exactly this format:
+Rob: "Pass, and pass. Ten years and I've never paid for a piece in my life. Go on, Rich, Silke, buy yourselves something pretty and put it on the board. My lads can't take what isn't there, and I've been waiting a long time for the two of you to give me something to visit."
 
-```
-move: 2:CH <square>
-say: <what Rich says out loud to the whole table, a line or two>
-aside: <one or two sentences, no more, that Rich says to the camera, talking the audience through the move. The other players can't hear it.>
-whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>
-```
+(Storyteller's note: Province 5 is on the coast and has no Wall: the Great Wall stands only above Provinces 1, 2 and 3. Above Province 3 none of its four links is built.)
 
-**New land is open to you** this year (your card gives your numbers): squares you can buy now: J25–J27, K27–K30. Add `land <squares>; I pay <n>, asking the crown for <n>` to your move if you want any. **The game can end next year:** two projects are still owed, the Great Wall (320) and the Province 3 Reservoir (80), one a year (§12), and the game ends the moment the last is built (§18). A square of new land bought now pays back once if the game ends next year, and 20 more for every year it runs on.
+## You won Silke's Wooden Bowl for 28
+
+Place it now (Note 10), on a square of your province. Out of every Warlord soldier's reach for two rounds: L25, N23, O23, P23. A piece can't go on a raided square or under a work.
 
 **Whispers** exist for a genuinely private deal, one that can't be made in public. They're still rare: most turns, write "none".
 
@@ -29,7 +21,7 @@ whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>
 Reply in exactly this format:
 
 ```
-move: <your choice>
+move: 6:WB <square>
 say: <what Rich says out loud to the whole table, a line or two>
 aside: <one or two sentences, no more, that Rich says to the camera, talking the audience through the move. The other players can't hear it.>
 whisper: <"none", or "To <name>: ..." (rare: only a genuinely private deal)>

@@ -1,18 +1,16 @@
 ## At the table since your last turn
 
-Rich puts the Customs House on L25 (L30, new land, can't take realia) and the Bowl on P26, and buys J25 to J27 for Province 5, 30 from him and 30 from the crown. He holds two of his three pieces and needs a Land Deed Scroll.
+Silke: "Seventy-six, Clark, the same number you paid for the Scroll, so write them side by side in the book. Rich, you went to seventy-five and stopped a grain short, which makes four lots now. The Customs House goes to R22, in the middle of my rice and well away from your lads, Rob. And I still have a hundred and eight grain, counted once."
 
-(Storyteller's note: Rich holds two pieces of his three. There are two Land Deed Scrolls on the board: Clark's on J14 and Rob's on O18.)
+Rob: "Since I always tell you where I'm going: W1 steps to I15, and Clark, that's five from you today and your Bowl next year. W2 goes to O26 and W3 to P20, so that's ten from the coast. Rich, I've packed a lunch for L25. Silke, the middle of your rice is three steps from my lads, which isn't very far away at all."
 
-Rob: "I told you, Clark. Whichever one you didn't move, I'd take, and you didn't move either. Your Land Deed Scroll goes into my sand at M15. That's three names down to two. Rich, you need a Scroll, and the only two left in China are both standing in my desert, so the price of climbing just went up. My men on your farm send their regards. One of them is two steps from that Customs House you weren't going to talk about."
+Reina: "Ten to my Official, Clark, for an honest count and a Wall that's finished at last. And ten to Rob, as every year, for reading the I Ching and for being such a polite neighbour to my palaces. Rob, I notice your lad at I15 is closer to the Winter Palace than he was last year. I'd like to go on paying for the quiet."
 
-Rob marches: W1 takes Clark's Land Deed Scroll from J14 to M15 in the desert, so Clark is raided and Rob needs only Rich and Silke; W2 to M24; W3 to P22, raiding Rich for 5. Both Land Deed Scrolls on the board now stand in Rob's desert.
+The auctions: Silke wins Clark's Customs House at 76 (Rich stopped at 75) and puts it on R22; Clark keeps 19 of it. Rich wins Silke's Wooden Bowl at 28 (Paddy stopped at 27) and puts it on L25; Silke keeps 7 of it. Nothing is left in stock.
 
-Reina: "Clark, your ten in full, as I said. Rob, twenty this year, because ten years of reading the stars and leaving my palaces alone has earned a raise, and I'd like the stars to stay this kind. And two more squares behind my Wall, C21 and C22, so the north-east feeds itself whatever the next card says."
+Rob marches: W1 onto I15 in Clark's Province 2 (5 from Clark), W2 onto O26 and W3 onto P20 in Rich's Province 5 (10 from Rich). W1 now stands 1 round from Clark's Bowl on I16 and Scroll on J16; W3 2 from Silke's Customs House on R22; W2 3 from Rich's Bowl on L25. No hire.
 
-Reina buys C21 and C22 for Province 1 (40, the crown). Salaries: Clark 10 as the Official, Rob 20 as the reader, doubled.
-
-Where Years 9 and 10 leave the table: Reina is Empress with 52, after the Wall above Province 1, the Marble Pagoda and half of everyone's land; 400 of works are still owed (the Great Wall above Provinces 2 and 3, and the Province 3 Reservoir). Clark is the Official again with 191.5 and holds a Bowl; he needs a Land Deed and a Dragon Jar. Paddy, the Gentry, has 53.5 and needs only a Bowl. Rich, now the Silk Peasant, has 121 and holds a Customs House and a Bowl; he needs a Land Deed. Silke, the Rice Peasant, has 164.5 and nothing on the board. Rob has 157 and both Land Deeds in his desert, and needs a raided piece from Rich and from Silke.
+Salaries: Reina pays Clark 10 as the Official and Rob 10 as the I Ching reader. Year 10 ends: Rob 162, Clark 115.5, Silke 115, Rich 109, Paddy 47, the crown 20.5. Works still owed: 290.
 
 ## Rich's diary
 

@@ -1,11 +1,11 @@
 move:
   2:CH: pass
-  6:WB: ceiling 33
-say: "I'll be plain, since I'm no good at the other thing: that Bowl is the last piece I need, and I've fifty-three and a half to my name. Rich, you've two hundred and fifty-one, and you need a Customs House as well as the Bowl, so here's a public offer. I'll stay out of the Customs House altogether, and if you leave the Bowl to me, I'll ask you for nothing past the five as long as I run the pile, and I give you my word I'll not come for the Silk Peasant's seat. Clark, thank you, but my Jar isn't for sale. It took me four tries."
-aside: "Thirty-three is as far as I can go and still keep the twenty grain the set needs, so if Rich wants that Bowl he can have it, and I can't stop him. I've offered him all I've got, which is my word, a light rent and a clear run at the Customs House, and I'm hoping a man who knows what it is to be down to nine grain will take it."
+  6:WB: ceiling 27
+say: "Thank you both for the rent, honestly. I'll pass on the Customs House, that one's for the coast. Rich, I'll ask you this in front of everyone: let me have Silke's Bowl this year. It's the last piece I need, and when I've got the set I'll go up to the throne, not into your seat or Silke's, and the Wall over Province 5 will be the next one the crown builds. You sold me the Jar and kept your word, so you know I'll keep mine."
+aside: "Twenty-seven is the most I can bid and still have the twenty I need to take the throne, and Rich could outbid me five times over, so it all depends on whether he takes the offer. I've lost four times by a single grain, so I'd rather ask him out loud than lose a fifth."
 whisper: none
-if I drop out: "Well. Five tries, then. I've been one grain short before, and I'll be at the next one."
+if I drop out: "Well, that makes five times. I'll keep the Pile counted honestly and wait for the next one."
 
 ---
 
-Ruling: passes on the Customs House; Bowl ceiling 33. His public offer to Rich came with the ceilings, so it doesn't reopen Rich's (049).
+Ruling: limits filed. His public ask of Rich comes after Rich's ceilings are in, so it doesn't reopen them (049). "The Wall over Province 5": Province 5 is on the coast and has no Wall (the Great Wall stands only above Provinces 1–3); a table note says so.

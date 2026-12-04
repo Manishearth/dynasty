@@ -1,8 +1,11 @@
-move: tax 30%; build Grand Canal in Province 6, second section (split: the crown pays all 40); salaries Official 10 (and Rob's reader pay stays at 10); land: the crown pays the full 20 of every square any province buys this year, and Province 1 buys three squares at G17, G18 and H17 (60 from the reserve)
-say: "Thirty percent, friends. A good harvest should be shared, not skinned. Paddy, your second canal section goes in this year at the crown's expense, and any of you who wants new land gets it free: I'll pay for every square. Rich, ten again for the collecting, and Rob, ten for the reading and the quiet road. Prosperity is only careless if nobody spends it on anything that lasts."
-aside: "Each square I pay for and each canal I dig raises the tax base for good, so in two years this generosity pays for itself and the reserve never piles up into a prize for whoever buys the Jar. Clark still has one Jar beside the board, so I'm watching his purse more than Rob's soldiers."
+move: tax 30%; build Great Wall above Province 1, all four links, 160 (split: the crown pays all 160); salaries Official 10 (and Rob 10 as I Ching reader, as before); land: the crown pays 15 of every 20 on any other province's squares this year, and Province 1 buys two squares at H27 and J25, paid in full from the reserve (40)
+
+say: "Thirty percent, and nobody grumbles. A careless year should still be a cheap one. This year the crown builds the whole Wall over Province 1, all four links, and pays for every stone itself. And whoever buys new land, I'll cover fifteen of every twenty. Silke, I'll count my own harvest, thank you; I'm told it's only in the purse once."
+
+aside: "I'm putting a hundred and sixty into a wall the next Emperor can't carry off, and it opens my strip for new land. I'm putting the rest into other people's fields, so nobody can say this Empress sat on a hoard. Rich has ninety-eight and Clark still has a Jar beside the board, so those are the two I'm watching."
+
 whisper: none
 
 ---
 
-Ruling: tax 30% (81, Rob's income is 0), the second Province 6 canal section at the crown's expense, Rich 10 and Rob 10 at the year's end, and the crown pays the whole of every square bought this year. G17, G18 and H17 are Province 1's own fields, not new land (Province 1 may take only the sea until its Wall stands), so Reina gets a short land prompt listing the squares she can buy. The engine runs clean.
+Ruling: tax 30% (81: Rich 6, Silke 6, Clark 36, Paddy 33; Rob refuses). All four links of the Great Wall above Province 1 count as one project, 160 from the crown. The crown buys H27 and J25 for Province 1 (40). The crown pays 15 of every 20 on other provinces' squares. Salaries at the year's end: Rich 10, Rob 10.

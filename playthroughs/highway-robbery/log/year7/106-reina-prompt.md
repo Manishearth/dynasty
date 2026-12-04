@@ -12,14 +12,12 @@ Rich, the Official, collects the tax for the crown; the Emperor pays the Officia
 
 ## Where Reina stands (the game's record so far)
 
-- **Playing it** (the Director's note): A gracious Emperor and a builder in a hurry: the reserve is for palaces and canals, and she would much rather pay the Warlord to go away than buy soldiers against him. Every bandit has a price.
+- **Playing it** (the Director's note): A gracious Emperor and a builder in a hurry: the reserve is for palaces, canals and walls, and she would much rather pay the Warlord to go away than buy soldiers against him. Every bandit has a price, and she'd rather finish the kingdom than hoard for whoever takes the chair next.
+- **Now:** Empress again since Year 6, reserve 182.5. Pays Rich 10 as the Official and Rob 10 as I Ching reader ("the cost of a quiet road past my palaces"). Province 1's land: four harvest squares of sea, E23, E25, F27 and H25 (bought by Silke as Empress in Year 6).
 - **Lost the throne to Rich (Y3, 038)** the year she built the Winter Palace. As Emperor she built the Summer Palace, both Province 1 canal sections and the Winter Palace.
-- **As Gentry:** rent 5 from each peasant in Year 4, as promised ("not a grain more"). 48.5 grain.
-- **Holds** Customs House M10, bought for 39 "mostly to keep Paddy from finishing his set" (Paddy stopped at 38). Lost the Jar and the Bowl to Clark at 26 each, stopping at 25. Still needs a Dragon Jar and a Wooden Bowl; both are back in stock for Year 5 (Clark's Province 5 and Paddy's Province 6).
-- **Offered Clark** a public split of the Jar and Bowl before the gavel (049); the bids were already in.
-- **Diary:** "Once I hold all three, the throne is the seat I'll take back."
-- **Year 5:** rent 5 again ("I squeeze nobody"). Put 20 on the Jar "to give her a small fright" and won Paddy's Wooden Bowl at 19 (Clark 18), on M12. Holds CH M10 and WB M12; needs a Dragon Jar (one in Province 5's stock for Year 6). 50.5 grain. W1 on J12 is 3 rounds from both pieces.
-- **Took the throne back from Silke (Y6, 095):** won Clark's Jar at 41 (Rich kept her from it up to 40), put it on M13, and changed seats at once: "I'll have the throne back, with thanks for keeping it warm." All three pieces went back to stock. Reserve 182.5 after salaries; Province 1 now has Silke's four sea squares. Pays Rich 10 and doubled Rob's reader pay to 10, "the cost of a quiet road past my palaces." **Diary:** she'll spend the reserve on canals and land "as fast as it comes in" rather than save a hoard for someone to inherit.
+- **As Gentry (Y4–5):** rent 5 from each peasant, as promised ("not a grain more"; "I squeeze nobody"). Bought the Customs House at 39 "mostly to keep Paddy from finishing his set", and Paddy's Bowl at 19.
+- **Took the throne back from Silke (Y6, 095):** won Clark's Jar at 41 (Rich kept her from it up to 40) and changed seats at once: "I'll have the throne back, with thanks for keeping it warm." All three pieces went back to stock. **Diary:** she'll spend the reserve on canals and land "as fast as it comes in" rather than save a hoard for someone to inherit.
+- **Best line:** "I'll have the throne back, with thanks for keeping it warm." (095)
 
 ## Reina's diary so far, in her own words
 
@@ -47,15 +45,11 @@ I took the throne back, and I did it the way it was taken from me: one polite se
 
 ## At the table since your last turn
 
-Rob: "Careless Prosperity. Good times make careless people." All provinces collect a good harvest, and every one of you plays a Personal Disaster, so turn to the next one in your booklet. The counter reads two hundred million, population times two, so read the x2 row. Do enjoy the harvest, friends. Careless people leave their bowls lying about, and Clark, yours is three steps from my man."
+Rob: "Careless Prosperity. Good times make careless people." The counter reads 200 million, so that's times two, everyone. Read your x2 row. Good harvest in every province, and every one of you plays a Personal Disaster, so turn to the next page in your booklets. And Clark, while you're getting careless, keep an eye on that Bowl at P26. W2 is three steps from it, and it's next."
 
-Rob reads Careless Prosperity: a good harvest everywhere at x2, and every seat plays its first Personal Disaster. Harvest: Reina +80, Clark +120, Paddy +110 (their canals and new land), Rich +20, Silke +20, Rob +0. Disasters: Reina, Rich, Clark and Paddy pay 4 each, Silke 5; Rob's men may raid nothing in Provinces 5, 6 and 7 this year.
+Silke: "Harvest's out of the pile: Reina eighty, Clark a hundred and twenty, Paddy a hundred and ten, Rich and I twenty apiece, Rob nothing. Let me count it for you: Reina three-thirty-eight and a half, Clark two-seventy-three and a half, Paddy two-twenty-four, Rob one-seventy-two, Rich one-eighteen, and me ninety-five. Clark, five rent, a bargain for the man with the Bowl. Paddy, ten, and before you start, you've just had a hundred and ten handed to you out of my pile. That's under ten percent of it."
 
-Silke: "Paying out: Reina eighty, Rich twenty, me twenty, Clark a hundred and twenty, Paddy a hundred and ten, Rob nothing, my condolences. Now, rent. Clark, that's a hundred and fifty-three and a half in your pocket and a hundred and twenty more out of my pile, so ten is cheap. Paddy, a hundred and fourteen plus a hundred and ten, and you're one Jar short of a set. Twenty, please. My pile fed those canals, and the landlord eats too."
-
-Rent: Clark and Paddy each pay Silke the 5 she may ask. She also asks Clark for 5 more and Paddy for 15 more; above 5, rent is a negotiation, so each answers at his next turn, and unagreed it isn't paid.
-
-(Storyteller's note: Clark's 153.5 and Paddy's 114 already include this year's harvest; there's nothing more to add on top. After the rent they hold 148.5 and 109.)
+(Storyteller's note: Silke's count adds the harvest twice: the purses already include it. After the harvest and the disasters: Reina 258.5, Clark 153.5, Rob 172, Paddy 114, Rich 98, Silke 75 (before rent).)
 
 ## The board now (after Year 7's steps so far)
 
@@ -69,7 +63,7 @@ Rent: Clark and Paddy each pay Silke the 5 she may ask. She also asks Clark for 
 ## Your move: the crown's year
 
 **Taxable income this year** (harvest income only; none is owed on a negative income): Rich +20, Silke +20, Clark +120, Paddy +110, Rob +0.
-**The tax at each rate** (the Warlord may refuse): 20% 54, 30% 81, 40% 108, 50% 135, 60% 162.
+**The tax at each rate**, with the Warlord's part, which the Warlord may refuse to pay: 20% 54 (Rob 0), 30% 81 (Rob 0), 40% 108 (Rob 0), 50% 135 (Rob 0), 60% 162 (Rob 0).
 
 **Your reserve:** 258.5. **Works still owed:** 650. **One project a year** (any number of sections of one work counts as one):
 - Summer Palace: built, 20 (you).
@@ -89,6 +83,7 @@ Rent: Clark and Paddy each pay Silke the 5 she may ask. She also asks Clark for 
 - **build:** one project, and the split if a province shares it (they must agree; the Storyteller asks them).
 - **salaries**, paid at the end of the year: at least 5 each to the Official (Rich).
 - **new land:** the share you'll pay of other provinces' squares this year (you must pay some part of each, and may pay all), and any squares for Province 1. A rich Emperor does well to pay a large share: every square raises that province's taxable income for good. Refusing to subsidise new land is a cause for revolt (§16).
+  **Squares Province 1 can buy now**, by top-left corner (each covers 2 x 2 map squares and must touch the province or land it has already bought): C25–C27, D27–D29, E29, F29, G29, H27–H29, I27, J25–J27.
 
 ## Your reply
 

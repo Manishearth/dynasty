@@ -1,8 +1,8 @@
-move: land T25, T26, U26, U27, U28, U29, U30; I pay 70, asking the crown for 70
-say: "Seven more squares down the coast, Your Majesty: a hundred and forty to the pile, seventy from me and seventy from the crown, and the sum is half, just as you said. Paddy, you'll have your five and that's all, and no, I'm not cross either. Rich, five hundred and ten less a hundred and eighty-four is three hundred and twenty-six, so I'd keep a close eye on those two soldiers walking across your farm."
-aside: "Each square costs me ten and pays twenty even if the game ends next year, which is the best price at this table, and it all sits at the far end of the coast, a long march from Rob's men. I've still got a hundred and fifty-six put by for the Customs House when it comes up."
+move: land U16; I pay 10, asking the crown for 10
+say: "U16, Your Majesty, ten from me and ten from the crown, as offered. And since we're counting: I paid thirty-six in tax, five in rent, and now ten for a field, so the coast has sent the kingdom fifty-one grain this year. Paddy, you'll get your rent at five, and you can remember that when you're sitting somewhere warmer."
+aside: "Twenty grain of land pays for itself in one harvest, and I'm sitting on a hundred and ninety-four, more than anyone at this table. I'm not touching any more of it until three pieces come up for sale, because this time I count my own grain first."
 whisper: none
 
 ---
 
-Ruling: seven squares, 70 from Silke and 70 from the crown. She declines Paddy's extra 10. Say slip: Rich paid 5 rent and 70 for land as well, so he holds 251, not 326; a table note.
+Ruling: U16 bought for Province 6, 10 from Silke and 10 from the crown; she holds 184. She declines Paddy's ask of 15 rent: 5 stands. Her 194 was before the square.

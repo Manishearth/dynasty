@@ -1,0 +1,8 @@
+move: tax 30%; build Marble Pagoda (split: the crown pays all 20); salaries Official 10; land: the crown pays the whole 20 of every square bought this year, any province; none for Province 1 (no room)
+say: "Thirty percent again, friends. Steady weather deserves a steady hand. This year the crown raises the Marble Pagoda on its own grain, and that leaves one work in the whole kingdom, Clark's Irrigation, so think about where you want to be standing when the last stone goes in. The offer on land stands: the crown pays the whole twenty for every field anyone can find room for. Clark, your ten as always, and Rob, your ten for the cards and the quiet road. I'd like to keep paying for it, and I'd like your lads to keep finding it worth their while."
+aside: "The Pagoda costs me twenty, it needs nobody's say-so, and it leaves one project between this table and the end of the game. Clark is a Jar away from my chair and has twenty-one grain, so the shorter the game, the safer the throne. Next year it's his Irrigation, if he wants his farmland watered more than he wants my seat."
+whisper: none
+
+---
+
+Ruling: tax 30% (115.5: Clark 4.5, Rich 52.5, Silke 58.5; Paddy and Rob negative). The Marble Pagoda at the crown's whole cost, 20; it needs a square in Province 1, which Reina didn't name: asked in a short follow-up (234). The whole 20 of any square (only Province 6 has room). Salaries: Clark 10, Rob 10 at the year's end (117). The aside's "twenty-one grain" for Clark is last year's figure; he holds 36 after the harvest: stated in her next prompt. With the Pagoda built, one project is owed (Irrigation 30), so the game can end in Year 15 at the earliest.

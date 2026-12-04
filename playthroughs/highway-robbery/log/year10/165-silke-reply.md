@@ -1,11 +1,11 @@
 move:
-  2:CH: ceiling 60
-  6:WB: minimum 30
-say: "Rich, you've two hundred and fifty-one and I've a hundred and fifty-six, so you can have the Customs House if you want it badly enough, but I'll make you pay for it. And my Bowl starts at thirty, Paddy. That's not aimed at you, it's what a Bowl costs, and you've got fifty-three and a half, so you can afford it."
-aside: "The Customs House is the first piece of my set and it sits safe at R22, so sixty is my limit, and anything above that just fills the pile. I've stopped trying to keep Paddy down; thirty on my Bowl is a fair price and a quarter of it comes to me."
+  2:CH: ceiling 60; keep from Rich up to 100
+  6:WB: minimum 15
+say: "Rich, you've got a hundred and forty-seven grain and I've got a hundred and eighty-four. I counted them both twice, so you know how this ends if we fight over Clark's Customs House. Stand aside and I'll owe you a favour in public, or bid and make the Harvest Pile happy. And my Bowl starts at fifteen, Paddy, since you're the one short of one. That's about a third of your purse."
+aside: "Every grain at this table is short of mine, so I can buy the Customs House and still make Paddy pay properly for my Bowl. The first piece comes home this year, then I go after the Scroll and the Jar."
 whisper: none
-if I drop out: "Go on, then, Rich. Three quarters of that comes back to my coast at the next harvest."
+if I drop out: "Fine, Rich, take it. I've written the number down, and you'll have less grain for the next one."
 
 ---
 
-Ruling: Customs House ceiling 60; Bowl minimum 30.
+Ruling: limits filed; the Bowl's minimum is 15.

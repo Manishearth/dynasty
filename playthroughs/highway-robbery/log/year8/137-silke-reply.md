@@ -1,0 +1,5 @@
+diary: Two years ago I said I'd count Paddy's grain out loud every year until I could buy my way back up. I counted it twice, the whole table laughed, and while I was busy counting he bought the one pot he needed and took my chair, my Harvest Pile and all sixty-four grain in my purse. I bid forty on that Jar and stopped, I asked fifteen rent of a man in a year when the rice rotted, and I offered Rich thirty when Paddy was whispering sixty, so every mistake was mine, and each one was a few grain too cheap. Now I'm the Rice Peasant with sixty grain, nothing on the board, and the best land on the coast: both canals dug, sea full, and a harvest that pays into my purse instead of out of it for once. Paddy's set is under the Wall now, Rich has a Bowl and Rob standing on his doorstep, and the Scroll is back in stock in Province 3, so next year I'm the one with the grain to bid for it. I said I'd climb before Paddy did, and I didn't. So I start again from his old fields, and this time I count my own grain first.
+
+---
+
+Ruling: filed word for word under ## Years 7–8 in diaries/silke.md.

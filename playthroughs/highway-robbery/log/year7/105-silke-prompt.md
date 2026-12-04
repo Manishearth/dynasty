@@ -13,12 +13,12 @@ Rich, the Official, collects the tax for the crown; the Emperor pays the Officia
 ## Where Silke stands (the game's record so far)
 
 - **Playing it** (the Director's note): Sharp, counts other people's grain out loud, and means to climb as high as a set will take her, before Paddy does: every piece he wins is one she can't have.
-- **Took the Official's seat from Clark (Y4, 055)** with her full set and 25 grain (her Jar sold for 26 and her quarter was 6.5): "I'll take the book, the seat, and your purse with it." Her Customs House went back to Province 2's stock.
-- **Holds** Land Deed H16, Wooden Bowl I16 (Clark's back row); needs a **Dragon Jar** for her new set (the one in Clark's Province 5 stock). 85.5 grain. Rob's W1 on I13 is three rounds from both pieces.
-- Asked Rich for "my ten a year"; he paid it.
+- **Now:** the Gentry since Year 6, 60 grain, nothing on the board. Runs the Harvest Pile and the rent.
+- **Took the Official's seat from Clark (Y4, 055)** with her full set and 25 grain: "I'll take the book, the seat, and your purse with it."
+- **Took the throne from Rich (Y5, 077)**: bought the Jar at 31, then "A full set takes the highest chair there is." Kept Rich's canal promise to Province 5 "because I keep the crown's word."
+- **As Empress (Y6):** 40% tax (said 24; it was 40), finished Clark's canal, bought four harvest squares of sea for Province 1 (E23, E25, F27, H25) and paid half of every other province's land. Lost the throne to Reina in the same auction step. **Diary:** she'll be "counting Paddy's grain out loud every year until I can buy my way back up."
 - **Running bit:** counts everyone's grain aloud.
-- **Took the throne from Rich (Y5, 077)**: bought the Jar at 31 (ceiling 82), then "A full set takes the highest chair there is." Her three pieces went back to stock. Reserve 325.5 after paying Rich 10 and keeping Rob as reader at 5. Kept Rich's canal promise to Province 5 "because I keep the crown's word."
-- **As Empress (Y6):** 40% tax (said 24; it was 40), finished Clark's canal, bought four sea squares for Province 1 (E23, F23 to F25) and paid half of every other province's land (Clark 4, Paddy 4). Lost the throne to Reina in the same auction step; now the Gentry in Province 3 with 60 and nothing on the board. **Diary:** she'll be "counting Paddy's grain out loud every year until I can buy my way back up."
+- **Best line:** "I'll take the book, the seat, and your purse with it." (055)
 
 ## Silke's diary so far, in her own words
 
@@ -45,9 +45,7 @@ Two years ago I was counting crockery. This year I sat on the throne with three 
 
 ## At the table since your last turn
 
-Rob: "Careless Prosperity. Good times make careless people." All provinces collect a good harvest, and every one of you plays a Personal Disaster, so turn to the next one in your booklet. The counter reads two hundred million, population times two, so read the x2 row. Do enjoy the harvest, friends. Careless people leave their bowls lying about, and Clark, yours is three steps from my man."
-
-Rob reads Careless Prosperity: a good harvest everywhere at x2, and every seat plays its first Personal Disaster. Harvest: Reina +80, Clark +120, Paddy +110 (their canals and new land), Rich +20, Silke +20, Rob +0. Disasters: Reina, Rich, Clark and Paddy pay 4 each, Silke 5; Rob's men may raid nothing in Provinces 5, 6 and 7 this year.
+Rob: "Careless Prosperity. Good times make careless people." The counter reads 200 million, so that's times two, everyone. Read your x2 row. Good harvest in every province, and every one of you plays a Personal Disaster, so turn to the next page in your booklets. And Clark, while you're getting careless, keep an eye on that Bowl at P26. W2 is three steps from it, and it's next."
 
 ## The board now (after Year 7's steps so far)
 

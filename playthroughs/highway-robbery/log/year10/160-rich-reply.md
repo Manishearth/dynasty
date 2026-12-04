@@ -1,8 +1,8 @@
-move: land K25, K26, L26, L27, L28, L29, L30; I pay 70, asking the crown for 70 | Paddy's extra rent: I pay the 5 already owed and decline the other 35
-say: "Seven squares, Your Majesty, K25 and K26 and L26 through L30, a hundred and forty to the pile. Seventy from me and seventy from the crown, which is half to the grain, and I have it in writing that the sum is half. Paddy, you'll have your five, as owed, with my warmest regards, but a man who came to the coast with nine grain will be forgiven for remembering how it felt."
-aside: "Each square costs me ten and pays twenty even if the game ends next year, so the crown is paying me to farm, and I'll bow to her for every one of them. The rest of the purse stays shut, because this year the Bowl and the Customs House both come up, and Paddy's forty would only go to outbidding me for the Bowl."
+move: land E29; I pay 10, asking the crown for 10
+say: "Ten from the coast and ten from the crown, Your Majesty, and gladly. One more field on the far end of Province 5, as far from the Warlord's boots as the province goes. You said the crown sends it back in fields, and I'll take that as written. Clark, write it in the book under 'peasants doing as they're told'."
+aside: "Half price for twenty a year from next harvest is the best bargain on this table, and E29 is the corner of my province that Rob's lads are furthest from. I'm sitting on a hundred and forty-seven and need only three pieces, so this year I grow the purse quietly and let Clark spend his on Walls."
 whisper: none
 
 ---
 
-Ruling: seven squares, 70 from Rich and 70 from the crown. He declines Paddy's extra 35, so it isn't paid. (The endgame line he heard was a year early; a public note has gone out.)
+Ruling: E29 bought for Province 5, 10 from Rich and 10 from the crown. He didn't answer Paddy's ask of 15 rent here; he's asked again in his next prompt's table talk, and silence at his next turn is a no (105). (Storyteller: his ledger "Now" line said he needs a Dragon Jar; his board card says Customs House, Land Deed Scroll and Wooden Bowl, which is right: the Jar is Province 5's own piece. Ledger to be corrected.)

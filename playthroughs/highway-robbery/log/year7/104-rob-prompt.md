@@ -12,13 +12,11 @@ Rich, the Official, collects the tax for the crown; the Emperor pays the Officia
 
 ## Where Rob stands (the game's record so far)
 
-- **Playing it** (the Director's note): A villain who has realised he's the villain and is enjoying it enormously: he names his next target to the table before he rides, and he means to have the throne itself, not some lesser seat. He has enjoyed watching the others knife each other for their chairs; now he means to collect, before the kingdom has nothing left worth ruling.
-- **First piece:** Paddy's Dragon Jar, now on T17 in the desert. Objective: one raided piece from each of Silke, Reina, Clark and Paddy; Paddy's done.
-- **Army 3 of 3:** W1 I13 (three rounds from Silke's Deed and Bowl), W2 M24, W3 Q20. 120 grain, second only to the crown. Eleven raids. Refused tax four years; bid on nothing ("I've never paid for a piece in my life").
-- I Ching reader under Rich at 5 a year.
-- **Says next:** Silke's back row, then Rich's palaces ("every palace I burn costs him twenty").
-- **Year 5:** took Paddy's Land Deed Scroll to O18 (it doesn't count toward his objective: "without it he can't climb"). Objective now Rich, Reina, Clark (Paddy done). W1 J12 (3 from Reina's two pieces), W2 L24 (heading for the Winter Palace), W3 Q19. 147 grain. Reader under Silke at 5.
-- **Year 6:** passed on every lot again ("not a grain spent on crockery"). Raided Rich, Clark and Paddy for 5 each. W1 J13, W2 M25 (3 rounds from Clark's Bowl P26, "next"), W3 R19. Reina doubled his reader pay to 10. 172 grain. Objective: Rich, Silke, Clark, none of whom but Clark holds a piece. Says next: Clark's Bowl, then the Winter Palace. **Diary:** "I've never been a man who stays bought... The throne's had three owners in two years, and I mean to be the fourth."
+- **Playing it** (the Director's note): A villain who has realised he's the villain and is enjoying it enormously: he names his next target to the table before he rides, and he means to have the throne itself, not some lesser seat. He has enjoyed watching the others knife each other for their chairs; now he means to collect, before the kingdom has nothing left worth ruling, and he knows a crown can come from soldiers and friends as well as from a full desert. Grain and spoils are only tools to him; the throne is the one thing he means to keep.
+- **Now:** 172 grain, second only to the crown. Army 3 of 3: W1 J13, W2 M25 (3 rounds from Clark's Bowl P26, "next"), W3 R19. On his desert: Paddy's Dragon Jar T17 and Land Deed Scroll O18. Objective: raided Paddy; still to raid **Rich, Silke and Clark**. I Ching reader under Reina at 10.
+- Refused tax every year; bid on nothing ("I've never paid for a piece in my life"; "not a grain spent on crockery").
+- **Year 4:** took Paddy's Jar. **Year 5:** took Paddy's Land Deed Scroll ("without it he can't climb").
+- **Year 6:** raided Rich, Clark and Paddy for 5 each. **Diary:** "I've never been a man who stays bought... The throne's had three owners in two years, and I mean to be the fourth."
 - **Best lines:** "Three Emperors in two years. I've never seen a chair so keen to be sat in." (096) "You'll get my tax the day you can come and collect it." (001) "Don't think of it as a raid. Think of it as a house call." (026) "That makes it my chair, warming up for me." (042)
 
 ## Rob's diary so far, in his own words
@@ -61,7 +59,7 @@ You turn this year's card and read it aloud to the table:
 
 The population stays at x2: the counter reads 200 million. Announce the figure and the multiple, so everyone reads the right row of their income table. If the card names provinces that play a personal disaster, each plays the next one in their booklet.
 
-The Emperor owes you a salary of at least 5 at the end of the year.
+You do this as the Emperor's appointee, not as the Scholar: you're paid only what the Emperor chooses to pay you, at the end of the year.
 
 ## Your reply
 

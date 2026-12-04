@@ -43,44 +43,73 @@ The narrator's lines, chapter by chapter: the chapter title, each year's opening
 
 ## Chapter 4
 
-- Title: **Chapter Four: A Grain Past Careful.**
+- Title: **Chapter Four: I Promise to Count It Once.**
 
-- (104) Year 7: The second year of Reina's second reign. Good times make careless people: a fat harvest, a small disaster for everyone, and the coast is suddenly the richest country in the kingdom.
-- (111) Twenty squares of new land in one afternoon, and the crown pays for nearly all of them. By the last square the reserve that began the year at 258 is down to 34 and a half.
-- (118) Thirteen for a Customs House, sixteen for a Bowl, and a Jar priced one grain above the purse of the only man who needs it most. Nobody buys the Jar.
-- (119) Year 7 ends with the crown at fourteen and a half, the Warlord at 187, and two soldiers two steps from Clark's house and one two steps from Rich's Bowl.
-- (120) Year 8: The third year of Reina's second reign. The seed rots, the coast's new land carries the kingdom anyway, and one Jar waits in the stock at two grain.
-- (131) Forty-six for the Jar, one grain past Silke, and after three Jars lost by a single grain Paddy carries his set up the steps to the Gentry's chair. Silke goes down to the paddies with sixty from the pile. The sixth seat change of the reign.
-- (133) Year 8 ends with the Warlord at 192, a soldier one step from Rich's Bowl, another one step from Clark's Customs House, and a Land Deed back in the stock that Clark needs to finish his set.
+- (104) Year 7: The second year of Reina's second reign. Careless Prosperity: a good harvest, a small disaster for everyone, and the first harvest from sixteen squares of sea.
+- (107) A wall goes up over Province 1, all four links in one season, for 160 of the crown's grain. Six squares of new land follow, three quarters of them paid by the crown, and the reserve that opened the year at 258 ends the works step at 49.
+- (116) Rich's Customs House goes to Clark for two grain, unopposed. Clark's Jar goes to Rich for 47, one grain past Paddy's 46. The chronicle has stopped counting Paddy's single grains and started keeping them.
+- (117) Year 7 ends with the crown at 29.5 and the Warlord at 187. Rich and Clark each hold two pieces of a set and need the same missing piece, a Land Deed Scroll, and the only spares lie in Paddy's paddies and Rob's sand. Two riders stand two rounds from Rich's new pieces and from both of Clark's.
+- (118) Year 8: The third year of Reina's second reign. The seed rots, the ox goes lame, and every purse under the Wall pays the Harvest Pile for the privilege of a harvest.
+- (121) The coast pays the whole tax, seventy-five grain, and the crown spends it on Paddy's last canal section before the ink is dry. Four hundred and fifty of the works still owed.
+- (124) Nothing is left to auction, so the table trades instead. Rich offers a promise for a Scroll; Paddy offers sixty for a Jar. Only one of those is grain.
+- (128) Sixty grain, a Jar, and the Rice Peasant walks under the Wall into Silke's chair with her purse. Eight years and four single grains later, the chronicle notes the square: M10.
+- (132) Year 8 ends with the Warlord richer than the crown, 192 to 54.5, and a rider standing one step from each of two Wooden Bowls. A Land Deed Scroll waits in Province 3's stock, and Paddy sets its price.
 
 ## Chapter 5
 
-- Title: **Chapter Five: Two Scrolls in the Sand.**
+- Title: **Chapter Five: A Wall the Coast Doesn't Have.**
 
-- (140) Year 9: The fourth year of Reina's second reign. The harvest is good and the families are large again: four hundred million mouths, and every field in the kingdom must now feed twice what it fed last year.
-- (151) One Scroll, one serious bidder. Thirty-one for Paddy's Land Deed, a grain past Silke, and Clark, who has furnished four other people's sets, finally finishes his own.
-- (152) And with the Scroll barely on the sand of O26, Clark carries his set back up to the Official's desk he lost in Year 4. Rich goes down to the coast with sixty from the pile. The eighth seat change of the game.
-- (155) Year 9 ends with the reserve at nothing, the Warlord at 172, a fresh Wall above the Empress's province, and a soldier standing one step from both of Clark's pieces.
+- (139) Year 9: The fourth year of Reina's second reign. Population Doubles: a good harvest, four hundred million mouths, and the men under the Wall pay the Harvest Pile sixty apiece for the privilege of eating.
+- (142) The crown lays two links of Rich's Wall at its own cost, eighty grain, and the north thanks it. Three hundred and seventy of the works still owed.
+- (150) Seventy-six for the Scroll, one past Silke's seventy-five. Clark takes Rich's chair, Rich takes the coast, and the Official's office now needs only a Dragon Jar to reach the throne. There are two on the board: one under Paddy's Wall, one in Rob's sand.
+- (152) Year 9 ends with the crown at 26.5 and every purse below it richer. A rider stands two steps from the Official's new shelf.
 
-- (156) Year 10: The fifth year of Reina's second reign, and the first with an empty treasury. The card promises more children; the kingdom has already had all it is allowed, so it gets only the good harvest.
-- (166) Sixty-one for the Customs House and thirty-four for the Bowl, both to the man who came to the coast last year with nine grain. Paddy loses a lot by one grain for the fourth time; the Jar stays in the sand at a hundred.
-- (169) And the second Scroll of the kingdom goes west into the sand, beside the first. Two names left on the Warlord's list, and both of the pieces one of them needs are his.
-- (170) Year 10 ends with the reader's pay doubled to twenty, both Land Deeds in the desert, and the Warlord two names from the throne. Four hundred grain of works are still owed.
+- (153) Year 10: The fifth year of Reina's second reign. Population Doubles, and can't: the counter holds at four hundred million, and the harvest comes in fat.
+- (158) The last two links of the Wall above Province 2 go up, sixty from the crown and twenty from the Official after a short haggle. The north opens for land, and Clark buys three squares of it the same afternoon. Two hundred and ninety of the works still owed.
+- (168) Seventy-six for the Customs House, one past Rich; twenty-eight for the Bowl, one past Paddy. The single grain goes against Paddy for the fifth time, and this time Rich is on the winning side of it.
+- (170) Year 10 ends with the crown at twenty and a half, the Warlord at 162, and a rider one step from the Official's Bowl and Scroll. Nothing is left in stock.
 
 ## Chapter 6
 
-- Title: **Chapter Six: Grain Doesn't Sit in a Chair.**
+- Title: **Chapter Six: Ask Me Again Once They've Been Round.**
 
-- (177) Year 11: The sixth year of Reina's second reign. A utility tax, an average harvest, and four hundred million mouths; for the first time in ten years, nobody has anything left to auction.
-- (178) The average year does what the bad ones couldn't. Paddy's fields cost him eighty-five, and the Customs House and the Jar he spent four tries on go back to the pile at two grain each.
-- (180) Eight links of Wall in one afternoon, and the kingdom owes one work: an eighty-grain Reservoir in the province of the only man at the table who is in debt.
-- (191) Two for the Customs House, a hundred and thirteen for the Jar. Silke loses her sixth piece by a single grain, this time to a man who has no use for it.
-- (192) And Rich's Customs House goes west into the sand, beside two Scrolls and a Jar. One name left on the Warlord's list, and her only piece is two rounds from his nearest man.
-- (192) Year 11 ends with the reserve at twenty-two, the Gentry in debt, and a single work owed that ends the game the moment it is built.
+- (177) Year 11: The sixth year of Reina's second reign. A new levy for the upkeep of things you may or may not have, an average harvest, and four hundred million mouths.
+- (178) The Gentry pays out the harvest and cannot pay his own: Paddy's Customs House and Jar go back to the Harvest Pile at two grain apiece, and he ends the morning twenty-six in debt.
+- (189) Two grain for the Customs House, unopposed: Rich wins a lot at last, by a hundred and eighty. Forty-seven for the Jar, one past Clark's forty-six, and Silke is the one with the single grain this time.
+- (190) Year 11 ends with both Scrolls in the Warlord's sand, the crown at thirty-nine and a half, and two Wall links standing over a Gentry who cannot pay for the other two.
+- (191) Year 12: The seventh year of Reina's second reign. A drought in the I Ching, an average harvest in the fields, and the Gentry's rent goes straight to his debt.
+- (194) The last two links go up over Province 3 at the crown's whole cost, and the strip beneath them turns out to have no room for a single field.
+- (201) Forty, seventy, fifty: Rob sells Clark his own Scroll back, and Clark sets it on G12, in the far corner of Province 2.
+- (206) A hundred and fifty from Rich, a hundred and fifty-nine from Silke, and Rob turns them both down. The last Scroll is the last rung of both their ladders.
+- (207) Year 12 ends with Silke's Customs House and Clark's Bowl in the sand, the Gentry a hundred and one in debt, and the Warlord's lad one step from Rich's shelf.
 
-- (193) Year 12: The seventh year of Reina's second reign, and perhaps the last of anyone's. A drought, an average harvest, and one eighty-grain Reservoir between the table and the end of the game.
-- (195) The Empress declares the last stone in China. The game would end in the works step, one march before the Warlord reaches the last name on his list.
-- (196) And with the tax barely counted, the Official calls a revolt on the Gentry's debt. The Empress pays the debt in the same breath; four players have already agreed.
-- (203) The count: the most grain to Rich, the most soldiers and the most friends to Rob. Twelve years after he stood two soldiers on the Wall road, the Warlord is acclaimed Emperor, and Reina goes west to the desert with his army.
-- (204) Rob lays the last stone himself. Every work the kingdom owes is standing, and the reign of the fifth Emperor of the game lasts exactly one afternoon.
+## Chapter 7
 
+- Title: **Chapter Seven: A Coronation on the Cheap.**
+
+- (214) Year 13: The eighth year of Reina's second reign. The canal gives way, the river does the raiding, and the Warlord's own booklet keeps his soldiers home.
+- (217) The Reservoir goes into Province 3 at the crown's whole cost, and the Gentry, a hundred and eighty-six in debt, chooses the corner it sits in.
+- (223) Twenty-five, forty-five, thirty-five: Clark buys his own Bowl back, and for the second year running pays the Warlord for something the Warlord took.
+- (229) Rich offers a hundred and seventy-five for the Scroll, Silke two hundred and sixty for the Scroll and her Customs House; Rob sells her the house for eighty and keeps the Scroll in the sand.
+- (230) Year 13 ends with nobody raided, two peasants a Scroll short and two hundred and ten grain in the Warlord's purse, one step from Rich's Bowl.
+- (231) Year 14: The ninth year of Reina's second reign. Steady weather, an average harvest, no disaster in anyone's booklet, and nothing at all to keep the Warlord's lads at home.
+- (235) The Marble Pagoda goes up on G23 between the two palaces. One work is left in the kingdom, thirty grain of Irrigation, and it sits in the province of the one man a Jar from the throne.
+- (238) Eleven and a half for the last piece of a crown: Clark names the price, and Rob calls it a coronation on the cheap.
+
+- (243) Two hundred and fifty from Rich, three hundred and twelve from Silke, and the Warlord turns down both. His lad is one step from the last shelf on his list.
+- (244) W2 crosses the south river, pays its toll, and walks Rich's Bowl home to M18. The Warlord's book is closed after fourteen years.
+- (247) Rich writes three hundred and thirty-three, Silke three hundred and twelve. After four lots lost by a single grain, Rich wins one by twenty-one, and is still a Bowl short.
+- (247) Rob takes the throne and seven hundred and eighty-five grain with it. The Empress of nine years goes to the desert with sixty grain, three soldiers, and the I Ching to read for ten a year.
+- (249) Year 14 ends with the Warlord on the throne, the woman who built every palace out in the sand with his three lads, and one stone of Irrigation left to lay.
+- (255) And so the chronicle closes its seventh chapter. Three players each one piece short, a Jar and a Bowl in the stock, seven hundred and sixty-five grain in the palace, and thirty grain of work between the table and the end of the game.
+
+## Chapter 8
+
+- Title: **Chapter Eight: It Can at Least Hold My Water.**
+
+- (256) Year 15: The first year of Rob's reign. The villages grow by half, the harvest is good, and six hundred million mouths eat it faster than it grows.
+- (256) Clark comes to the harvest a Jar short of the throne and leaves it with half a grain: the Scroll and the Bowl go back to the Pile at two apiece. The Warlord herself ends the morning ten in debt.
+- (259) Clark agrees, and chooses G12 and H12, the two squares where his Scroll and Bowl stood that morning. The crown pays thirty.
+- (259) The last stone goes in. Fifteen years and five reigns, and every work the kingdom owes is standing. The Warlord who never paid a grain of tax ends on the throne with eight hundred and three and a half.
+- (265) Six farewells. The Emperor thanks the Empress for warming his chair; the Gentry thanks everyone for paying their five. Two Bowls, a Jar and a Scroll sit unsold beside the board.
+- (271) And so the chronicle closes. Fifteen years, five reigns, one Warlord on the throne and one Rice Peasant at the upper table, three hundred and thirty-one in debt and counted once.

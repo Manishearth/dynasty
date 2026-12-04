@@ -1,6 +1,8 @@
-move:
-  5:DJ: ceiling 61
-say: "Three Jars I've lost by a single grain, friends, and I've been saving all year so it won't be four. Rich, Silke, I know you both need it and I'm sorry, but this time I'm bidding like a man who means it."
-aside: "Sixty-one is a grain more than Silke holds and well past Rich's purse, so neither of them can top it, and I still keep the twenty I need to climb. I've been a grain short three times and I won't be a fourth."
+move: Customs House on M9, Dragon Jar on M10.
+say: "Well. I'll be honest with you all, I'm not entirely sure how a rice farmer ended up under the Great Wall, but I'll count the Pile once and fairly. Silke, my paddies are good land and the canal's nearly done, so look after them. Rob, these two are tucked back on M9 and M10, so it's a long walk for your lads."
+aside: "I've put both pieces in the far corner of the province, out of every soldier's reach this year and next. Now I need a Wooden Bowl to finish a set for the throne, and Rich's sits on his shelf at G13, so I've a neighbour to talk to."
 whisper: none
-if I drop out: "Well, I'll be. Congratulations, and I'll be at the next one with a bigger purse."
+
+---
+
+Ruling: the swap's squares are set to M9 (Customs House) and M10 (Dragon Jar). Both Province 6 canal sections stand now (the second was dug this year): public note.

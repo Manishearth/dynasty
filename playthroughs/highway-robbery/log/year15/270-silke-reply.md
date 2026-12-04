@@ -1,0 +1,5 @@
+diary: Two years ago I said I'd count every grain twice until somebody laid the last stone of irrigation. Rob laid it himself, on the very soil where Clark's Scroll had sat that morning, and the game ended before that Scroll could ever come up for auction. I had the best harvest at the table, two hundred and twenty, and five hundred and three grain at the finish, with a Jar on S23 and a house on S25. That's the same hole in my set I've had since Year 8, and it was the price of the twenty-one grain I held back from Rich's sealed fold. Then the cards came out: I drew Rich's chair and lost, and Paddy, three hundred and thirty-one in debt, drew mine and won. The man who took my seat took my ending too, and I can't even call it unfair, because I spent the whole night counting other people's grain while the card that mattered sat face down. If there's a next table, I'll keep my twenty in the fold, I'll buy the Scroll first, and I'll count my own grain before anyone else's. I'll count it twice.
+
+---
+
+Ruling: filed word for word under ## Year 15 in diaries/silke.md.

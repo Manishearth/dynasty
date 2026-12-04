@@ -1,8 +1,8 @@
-move: collect as declared
-say: "A hundred and eighty-four from Rich and eighty-eight from Silke, two hundred and seventy-two to the crown, Your Majesty, checked to the half million. Rich, forty percent of four hundred and sixty is a hundred and eighty-four, so don't hand me a hundred and eighty and call it rounding; I learned that line from a very good teacher. And while I have the table's attention, I'm buying a Dragon Jar, a hundred grain, cash, to whoever sells. Rob, Paddy, that offer is in the book with today's date."
-aside: "I count it honestly because an honest count is the only thing an Official can sell, and Reina will need every grain of it if she means to hold the throne. A hundred for a Jar is a lot of grain, but one more Jar is all that stands between me and that throne, and I'd rather pay it than wait for Rob's walk."
+move: land E11, E13, E15; I pay 30, asking the crown for 30
+say: "Three squares under the new Wall, Your Majesty, ten from me and ten from the crown on each, as you declared. I've written you down under 'promises kept in full', and I'll add the three parts in four in the margin. The north has a strip to farm at last, and the crown will see it in next year's tax."
+aside: "Three squares halve my bleeding at half price and still leave me ninety-one and a half for a Dragon Jar plus the twenty the set needs to take the throne. Paddy has forty-seven grain sitting next to a Jar on M10, and I'd much rather be the one with money to spend."
 whisper: none
 
 ---
 
-Ruling: collected as declared, 272. His public offer of 100 for a Dragon Jar stands for Rob and Paddy to answer at their next turns.
+Ruling: E11, E13 and E15 bought for Province 2, 10 from Clark and 10 from the crown on each (30 and 30).

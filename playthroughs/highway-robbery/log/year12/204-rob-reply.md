@@ -1,8 +1,8 @@
-move: build the Province 3 Reservoir, the crown paying all 80; land: the crown pays the customary half of any square anyone asks for, and buys none for Province 1; salaries: Clark 20 (doubled, as promised), and no reader appointed.
-say: Twelve years I told you I'd have the chair, and I named every target before I rode. Paddy, here's your Reservoir, all eighty from the crown, and I'll lay the last stone in China myself. Clark, the Scroll went back to stock when I sat down, so I can't sell it to you, but your twenty a year stands, and you'll find nobody at this table kept his word to you better. Four Emperors in two years, and the fifth gets to keep it.
-aside: The Reservoir is the last work owed, so the moment it goes in the game ends, with me on the throne and Rich's nine hundred grain still in his sack. I said I came for the throne and meant to keep it, and the quickest way to keep a chair is to end the game while you're sitting in it.
+move: refuse
+say: A hundred and fifty, Rich? That's the handsomest offer anyone's made me in twelve years, and I'll treasure it. But that Scroll is the last rung of your ladder, and you'd be up it and off before my lads got to your shelf. Same answer I gave Clark: ask me again once they've been round to L25.
+aside: A Scroll gives Rich a full set, he climbs, his pieces go back into stock, and my objective dies with a fat new man on the chair I want. I'll take my house call over his hundred and fifty: W2 is two steps from his Bowl, and he can bid again once it's standing in my sand.
 whisper: none
 
 ---
 
-Ruling: the crown builds the Province 3 Reservoir alone (80), the last work owed, so the game ends at once, in the works step: survival. Every seat had its one turn to respond to the declared last work earlier this round (the revolt round, Director's precedent), so there's no second round. Nothing after the works step is reached: no land is bought, no auction, no march, and no salaries (Clark's 20 is never paid). "Four Emperors in two years" is a flourish, not a claim about the board (Rob is the fifth reign of the game: Reina, Rich, Silke, Reina, Rob).
+Ruling: Rich's offer refused. Storyteller's slip: the card in this prompt was sent typed by hand, with Clark's Scroll G12 at "W1 5, W3 12"; the engine says W1 4, W2 13, W3 10. A correction went to Rob at once; he kept his answer. The aside's "my objective dies": his own reading of a seat change, not a misstatement of the board; not corrected.

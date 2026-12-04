@@ -1,8 +1,8 @@
-move: collect as declared (Rich pays his own 6 first; Rob's share stays unpaid, since the Warlord refuses as usual)
-say: "Thirty percent, Your Majesty, and the most generous thirty I've ever collected. Here's my own six on top of the basket to start it. Silke, six, thank you kindly. Clark, thirty-six. Paddy, thirty-three, and you can watch me count it. That's eighty-one to the grain for the crown, and Rob, I'll write down that you were asked."
-aside: "At thirty percent I keep ninety-two, which is the most I've had all game, and a gentle crown means a quiet treasury and no reason to look at the man carrying the basket. Clark and Paddy have the fat purses this year, so they're the ones I'll be bidding a grain past at the auction."
+move: collect as declared
+say: "Thirty percent, Majesty, and a gentle thirty it is. Clark, thirty-six; Paddy, thirty-three; Silke, six; and my own six goes in first so nobody can say the collector skimmed his own pocket. Eighty-one to the crown, and Rob owes nothing this year, so he's got nothing to refuse. And Silke, I'll keep the lady's book honest too: the harvest is in the purses once, not twice."
+aside: "I pay first, I count every grain, and I correct the Gentry gently in front of everyone. That's how a man earns the right to be trusted with a throne. Ninety-two less six leaves me eighty-six, and Reina's three hundred and thirty-nine is the purse I'm watching."
 whisper: none
 
 ---
 
-Ruling: collected as declared, 81 to the crown. Figures right.
+Ruling: collected as declared, 81. Aside: his 92 is already after the tax (he holds 92, not 86); noted in the hover and in his next prompt.

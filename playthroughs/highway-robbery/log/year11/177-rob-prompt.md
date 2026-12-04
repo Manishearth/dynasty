@@ -12,11 +12,16 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 
 ## Where Rob stands (the game's record so far)
 
-- **Playing it** (the Director's note): A villain who has realised he's the villain and is enjoying it enormously: he names his next target to the table before he rides, and he means to have the throne itself, not some lesser seat. He has enjoyed watching the others knife each other for their chairs; now he means to collect, before the kingdom has nothing left worth ruling. He's no hoarder: grain and spoils are only tools to him, and the throne is the one thing he means to keep.
-- **Now:** 157 grain. Army 3 of 3: W1 J14, W2 M24 (a round from Rich's Customs House L25), W3 P22. On his desert: the Dragon Jar T17 and both Land Deed Scrolls, O18 and M15. Objective: raided Paddy and Clark; **still to raid Rich and Silke**. Has never paid tax or bought a piece.
-- **Reader:** under Reina at 20 a year, with her whisper that it stays 20 while the Scrolls stay in the desert. Refused Clark's 60 (Scroll) and 100 (Jar): "Pieces in my desert stay there."
-- **Best lines:** "Three Emperors in two years. I've never seen a chair so keen to be sat in." (096) "You'll get my tax the day you can come and collect it." (001) "Don't think of it as a raid. Think of it as a house call." (026)
-- Y4 took Paddy's Jar; Y5 his Scroll. Y6–8 raided for 5s while the targets climbed out from under him. Y9 heard the tip that raided pieces are his to sell. Y10 took Clark's Scroll. **Diary:** "Everyone wants to buy the man they swore they'd never pay."
+- **Playing it** (the Director's note): A villain who has realised he's the villain and is enjoying it enormously: he names his next target to the table before he rides, and he means to have the throne itself, not some lesser seat. He has enjoyed watching the others knife each other for their chairs; now he means to collect, before the kingdom has nothing left worth ruling, and he knows a crown can come from soldiers and friends as well as from a full desert. Grain and spoils are only tools to him; the throne is the one thing he means to keep.
+- **End of Year 6:** 172 grain, second only to the crown. Army 3 of 3: W1 J13, W2 M25 (3 rounds from Clark's Bowl P26, "next"), W3 R19. On his desert: Paddy's Dragon Jar T17 and Land Deed Scroll O18. Objective: raided Paddy; still to raid **Rich, Silke and Clark**. I Ching reader under Reina at 10.
+- Refused tax every year; bid on nothing ("I've never paid for a piece in my life"; "not a grain spent on crockery").
+- **Year 4:** took Paddy's Jar. **Year 5:** took Paddy's Land Deed Scroll ("without it he can't climb").
+- **Year 7:** read Careless Prosperity; his own disaster barred raids on 5–7. Passed every lot ("I'll pick it up for free later"). Marched W1 I14 (raid Rich 5), W2 N24, W3 Q20: W1 is 2 rounds from Rich's Jar G12 and Bowl G13; W2 2 from Clark's Customs House P23 and Bowl P26. 187 grain. Still to raid Rich, Silke (nothing on the board) and Clark.
+- **Year 8:** read the Bad Harvest ("My lads don't eat off the land, they eat off yours"). **Refused Clark's 60 for the O18 Scroll**: "Ask me again once my lads have been to P26." Marched W1 H13 (raid Rich 5), W2 O25, W3 P21 (raids Clark 10): W1 is 1 round from Rich's Bowl G13, W2 1 from Clark's Bowl P26, W3 2 from his Customs House P23. 192 grain, the most at the table, crown included. Still to raid Rich, Clark and Silke (now the Rice Peasant, holding nothing). Reader at 10. **Diary:** "A chair that poor won't be hard to tip over."
+- **Year 6:** raided Rich, Clark and Paddy for 5 each. **Diary:** "I've never been a man who stays bought... The throne's had three owners in two years, and I mean to be the fourth."
+- **Year 9:** read Population Doubles ("More families, more farms, more shelves full of bowls"). Passed the Scroll. Both Bowls he stood beside left the board in the seat change. Marched W1 H14 (raids Clark 5), W2 P26 and W3 O20 (raid Rich 10): "Next year he comes for I16." 177 grain; reader at 10. Still to raid Clark, Rich and Silke (Rich and Silke hold nothing).
+- **Year 10:** read Population Doubles ("and it can't, friends"). Passed both lots ("Ten years and I've never paid for a piece in my life"). Marched W1 I15 (raids Clark 5), W2 O26 and W3 P20 (raid Rich 10): W1 is 1 round from Clark's Bowl I16 and Scroll J16, W3 2 from Silke's Customs House R22, W2 3 from Rich's Bowl L25. 162 grain, the most at the table; reader at 10. Still to raid Clark, Rich and Silke, and all three now hold pieces. **Diary:** "An Empress with twenty grain and two unburned palaces can't hold a chair."
+- **Best lines:** "Three Emperors in two years. I've never seen a chair so keen to be sat in." (096) "You'll get my tax the day you can come and collect it." (001) "Don't think of it as a raid. Think of it as a house call." (026) "That makes it my chair, warming up for me." (042)
 
 ## Rob's diary so far, in his own words
 
@@ -34,33 +39,29 @@ Two more years, and two more Emperors. Silke took the chair from Rich, then Rein
 
 ## Years 7–8
 
-Two years, and the stars were rude to me twice. First a disaster that kept my men out of three provinces, then a rotten harvest that took twenty out of my own purse. I still came out at a hundred and ninety-two, the richest man at the table, the Empress included, and I still haven't paid a grain of tax or bought a single bowl. Reina keeps paying me ten a year to read cards for her, and I keep reading them aloud and riding anyway. Meanwhile the chairs went round again. Paddy finally got his Jar on the fourth try, climbed into Silke's seat and left her in his paddies, which is funny until you notice the problem. Silke's pieces are back in stock, so she's another name on my list with nothing on the board to take. Paddy, a man I've already finished with, is one Bowl from the throne. Still, look where my men are standing. W1 is one step from Rich's Bowl in his "far corner where nobody's boots go", and W2 is one step from Clark's new Customs House with W3 right behind. Next march I take both, and that leaves Silke as my last name. After that W1 goes north to Paddy's quiet corner, because I didn't spend eight years waiting to watch a rice farmer sit in my chair.
+Two more years, and the chairs moved again without my touching them. This time it was the humble rice farmer, Paddy, who's lost every lot by a single grain since the game began. Rich sold him the Jar for sixty, and now Paddy's under the Wall running the Pile, while Silke wades about in his paddies with nothing to her name. The bad harvest cost me twenty into the Pile, which is the first grain I've paid this table in eight years, and I still haven't paid a grain of tax or bought a bowl. I'm at a hundred and ninety-two, and since the Empress spent her purse down to fifty-four on canals and kindness, I'm now the richest soul at the table, crown included. Clark offered me sixty for Paddy's old Scroll, which is the one piece that would let him climb clear of my lads, so I told him to ask again after I've visited his Bowl. Every soldier I have is one step from someone's shelf. Next year W1 takes Rich's Bowl and W2 takes Clark's, two names off the list in a single march. Then all that's left is Silke, who has nothing yet, and the crown, which has fifty-four grain and two palaces I haven't burned. A chair that poor won't be hard to tip over.
 
 ## Years 9–10
 
-For two years the table played musical chairs around my men, and this time the music stopped in my favour. Clark finished his set and climbed back to Official just before I reached his Customs House, then walked his Bowl and Scroll north and set them down one step from W1, which I'm still laughing about. I took the Scroll. Now both Land Deeds in China are standing in my sand. Rich holds his Bowl and Customs House but can't climb without a Scroll, and Clark can't either. So the pieces I want are stuck on the board, and for once nobody can climb out from under my boots. It cost me a toll here and there and forty a year into Paddy's pile. I still haven't paid a grain of tax or bought a single bowl. Clark offered sixty for the Deed and then a hundred for the Jar, and Reina has doubled my reading money to twenty to keep both Scrolls in the desert. Everyone wants to buy the man they swore they'd never pay. I'm at a hundred and fifty-seven grain, and the crown has fifty-two and four hundred in works still owed. Every palace I burn from here comes out of a purse that's nearly empty. Two names left. W2 is one step from Rich's Customs House and W3 is closing on his Bowl. After that it's Silke, who still has nothing on the board, so I'll have to wait for her to buy something and then come and collect it. The game can end in Year 12 at the earliest, so I have two marches to finish this, and I mean to finish it.
+Two more years, and for once the chairs stayed where they were, but the shelves didn't. Both Bowls I'd marched three years to reach went back into stock when the seats changed in Year 9, and I'll admit that stung. This year it came good. The coast finally had money and spent it at auction like drunkards: Silke paid seventy-six for Clark's Customs House and Rich paid twenty-eight for a Bowl, and both of them put their prizes down where my lads can walk to them. I passed on everything again. In ten years I haven't paid a grain of tax or bought a single piece, and I'm on a hundred and sixty-two, the richest soul at the table. Meanwhile the crown is down to twenty and a half, and Reina still pays me ten a year to be "a polite neighbour" to her palaces. W1 is one step from Clark's Bowl, W3 is two from Silke's Customs House, and W2 is three from Rich's Bowl, so my whole list is within reach of one more march or two. Once those three pieces are standing in my sand, I'm done collecting crockery. An Empress with twenty grain and two unburned palaces can't hold a chair, and I mean to be the one who takes it from her.
 
 
 ## Your board card (Year 11, from the engine)
 
-- **Grain** 157. **Army** 3 of 3. **Objective:** raid one piece from each player in a realia-holding seat, not the Emperor. Raided so far: Paddy's Land Deed Scroll, Clark's Land Deed Scroll. Still to raid: Rich, Silke.
-- **Pieces on your desert:** Dragon Jar T17, Land Deed Scroll O18, Land Deed Scroll M15. (Only raided pieces count toward your objective; the line above names them. A piece won at auction counts nothing.)
-- **Your soldiers:** W1 J14, W2 M24, W3 P22.
-- **Each piece, rounds from each soldier:** Clark's Wooden Bowl J16: W1 2, W2 8, W3 6; Rich's Customs House L25: W1 11, W2 1, W3 4; Rich's Wooden Bowl P26: W1 12, W2 3, W3 4; Paddy's Customs House M9: W1 5, W2 15, W3 13; Paddy's Dragon Jar M10: W1 4, W2 14, W3 12.
-- **Unraided palaces, rounds from each soldier:** Summer Palace G26: W1 12, W2 6, W3 9; Winter Palace H21: W1 7, W2 5, W3 8; Marble Pagoda F17: W1 4, W2 7, W3 10. A raid on one costs the Emperor 20.
-
-## At the table since your last turn
-
-(Storyteller's note: The appointed reader's pay is the Empress's choice, not a debt she owes (an appointee is paid only if the Emperor chooses).)
+- **Grain** 162. **Army** 3 of 3. **Objective:** raid one piece from each player in a realia-holding seat, not the Emperor. Raided so far: Paddy's Land Deed Scroll. Still to raid: Clark, Rich, Silke.
+- **Pieces on your desert:** Dragon Jar T17, Land Deed Scroll O18. (Only raided pieces count toward your objective; the line above names them. A piece won at auction counts nothing.)
+- **Your soldiers:** W1 I15, W2 O26, W3 P20.
+- **Each piece, rounds from each soldier:** Clark's Wooden Bowl I16: W1 1, W2 10, W3 7; Clark's Land Deed Scroll J16: W1 1, W2 10, W3 6; Rich's Wooden Bowl L25: W1 10, W2 3, W3 5; Silke's Customs House R22: W1 9, W2 4, W3 2; Paddy's Customs House M9: W1 6, W2 17, W3 11; Paddy's Dragon Jar M10: W1 5, W2 16, W3 10.
+- **Unraided palaces, rounds from each soldier:** Summer Palace G26: W1 11, W2 8, W3 9; Winter Palace H21: W1 6, W2 7, W3 8. A raid on one costs the Emperor 20.
 
 ## The board now (after Year 11's steps so far)
 
-- **Grain:** Reina 52, Clark 191.5, Rich 121, Silke 164.5, Paddy 53.5, **you 157**. **Harvest Pile:** 1760.5.
-- **Realia on the board:** Rob's Dragon Jar on T17; Rob's Land Deed Scroll on O18; Paddy's Customs House on M9; Paddy's Dragon Jar on M10; Clark's Wooden Bowl on J16; Rich's Customs House on L25; Rich's Wooden Bowl on P26; Rob's Land Deed Scroll on M15.
+- **Grain:** Reina 20.5, Clark 115.5, Rich 109, Silke 115, Paddy 47, **you 162**. **Harvest Pile:** 1931.
+- **Realia on the board:** Rob's Dragon Jar on T17; Rob's Land Deed Scroll on O18; Paddy's Customs House on M9; Paddy's Dragon Jar on M10; Clark's Wooden Bowl on I16; Clark's Land Deed Scroll on J16; Silke's Customs House on R22; Rich's Wooden Bowl on L25.
 - **Still beside the board (unsold):** nothing.
-- **Soldiers:** W1 on J14, W2 on M24, W3 on P22.
+- **Soldiers:** W1 on I15, W2 on O26, W3 on P20.
 - **Provinces raided so far** (their bought soldiers may move): 2, 3, 5, 6.
-- **Population** x4. **Public works still owed:** 400.
+- **Population** x4. **Public works still owed:** 290.
 
 ## Your move: the I Ching
 
@@ -70,7 +71,7 @@ You turn this year's card and read it aloud to the table:
 
 The population stays at x4: the counter reads 400 million. Announce the figure and the multiple, so everyone reads the right row of their income table. If the card names provinces that play a personal disaster, each plays the next one in their booklet.
 
-The Emperor owes you a salary of at least 5 at the end of the year.
+You do this as the Emperor's appointee, not as the Scholar: you're paid only what the Emperor chooses to pay you, at the end of the year.
 
 ## Your reply
 

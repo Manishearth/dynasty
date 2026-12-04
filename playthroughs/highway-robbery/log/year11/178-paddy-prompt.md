@@ -13,11 +13,16 @@ Clark, the Official, collects the tax for the crown; the Emperor pays the Offici
 ## Where Paddy stands (the game's record so far)
 
 - **Playing it** (the Director's note): Earnest and careful with every grain, and quietly means to climb: he won't pay a grain more for a defence than his neighbours, and he'd rather spend it on the pieces that take him up the table.
-- **Now:** the Gentry since Year 8; runs the Harvest Pile and the rent. 53.5 grain. Holds the Customs House M9 and the Dragon Jar M10; needs only a **Wooden Bowl** (Clark's J16 and Rich's P26 are the two on the board), and his set can take the throne. His own fields lose 60 a year at x4.
-- **Standing offer:** to Rich (Y10), a light rent and his word not to take the Silk seat, for the Bowl. Refused Clark's 100 for his Jar ("It took me four tries").
-- **Running bit:** lost a lot by one grain five times ("a grain past careful").
-- **Best line:** "Four tries and a grain past careful." (131)
-- Y4 Rob took his Jar; Y5 his Scroll. Y6 bought the Scroll, land. Y8 won the Jar at 46 and took the Gentry's seat from Silke. Y9–10 asked the peasants for more than 5 rent; only Clark ever paid it. Y10 lost the Bowl 33 to 34. **Diary:** "I've stopped thinking it's bad luck."
+- **End of Year 6:** 8 grain. Holds the Customs House S25 and the Land Deed Scroll S24; needs only a **Dragon Jar** (one in Province 5's stock for Year 7) and 20 grain. Province 6's land: four harvest squares of sea, S26, S28, U26 and U28 (Year 6, half from the crown). One of two canal sections built.
+- **Rob took his Dragon Jar (Y4)** and his first Land Deed (Y5). Lost a Customs House to Reina by one grain (38 to 39) and the Jar to Silke by one (30 to 31).
+- **Year 5:** won Silke's Customs House at 25 ("this time the grain went my way").
+- **Year 6:** won the Land Deed at 23 over Rich ("for once the grain went my way"), on S24 beside his Customs House. Stood aside on the Jar for Reina. **Diary:** "next year I'll bid a grain past careful."
+- **Year 7:** two squares on the Warlord's land, T22 and T24 (paid 10). Ignored Silke's ask for 10 rent. Bid 46 for the Jar, "everything I can bid and still have the twenty", and **lost it to Rich at 47: a fourth loss by a single grain.** Sold the Bowl at 13. Holds 69, Customs House S25 and Scroll S24; needs only a **Dragon Jar** (none left in stock: Rich's G12, Rob's T17). His Scroll is the piece Rich and Clark both need. W3 on Q20 is 4 rounds from S24.
+- **Year 8:** bought U20 (half from the crown); ignored Silke's ask of 15 rent (5 paid). Refused Rich's tax-free promise for his Scroll ("not for any number of tax-free years"), then **bought Rich's Dragon Jar for 60 by whisper** and, with a full set and 64, **took Silke's seat as the Gentry** (128): "I'll take a turn at the Harvest Pile myself... and I promise to count it once." His Scroll went back to Province 3's stock (his own lot to sell in Year 9). Customs House M9, Dragon Jar M10. **Diary:** "A Wooden Bowl is all that stands between me and the throne."
+- **Year 9:** paid out the x4 harvest (paying 60 in himself) and asked 5 rent of each peasant: "the same five I paid when I sat where you are." Set the Scroll's minimum at 40 and kept 19 of Clark's 76.
+- **Year 10:** paid 60 into the Pile, down to 37; asked 5 rent of each peasant and invited 15 ("I'll remember it when I'm sitting somewhere warmer"); both paid 5. Asked Rich in public to let him have Silke's Bowl, promising "the Wall over Province 5" (table note: the coast has no Wall). Bid 27 for the Bowl, all he could and keep 20, and **lost it to Rich at 28: a fifth loss by a single grain.** **Diary:** "I have to stop making promises about Walls that don't exist."
+- **Now:** the Gentry, 47 grain; Customs House M9, Dragon Jar M10 (5 rounds from W1); needs a **Wooden Bowl** (Clark's I16, Rich's L25) and 20; with it he may take the throne. His Jar is the piece Clark needs. Province 3's strip is shut (0 of 4 links).
+- **Best line:** "I'll take a turn at the Harvest Pile myself, if it's all the same to you, and I promise to count it once." (128)
 
 ## Paddy's diary so far, in his own words
 
@@ -35,48 +40,48 @@ I finally won one. Silke's Customs House went to me at twenty-five, a grain past
 
 ## Years 7–8
 
-I got the Jar. Clark opened it at sixty-two the first year to keep it off me, nobody would pay that, and so it came round again at two. I'd saved all year by then, and I took it for forty-six with Silke a grain behind at forty-five. So it was one grain once more, only this time the grain went my way. The crown paid for my sea land, the whole of it the first year and half the next, and by the end my paddies ran right out into the water at the corner, earning nearly two hundred a year. I'd have liked to keep farming them, but I didn't sit down tonight to stay a peasant. So I traded seats with Silke. I'm the Gentry now, with her fifty-nine and my seventy-two, a hundred and thirty-one in all and the Harvest Pile to run, and I feel a bit sorry about it and a bit giddy too. The Scroll had to go back into Province 3's stock, and my Customs House and Jar sit side by side at M9 and M10, about as far from Rob's lads as the north-west goes. The trouble is that these new fields earn nothing on their own, minus five in an average year, so the rent and the pile will have to feed me now. I need a Wooden Bowl and twenty grain, and then any seat at the table is mine to ask for, even the throne. I've no idea how a rice farmer ends up talking about thrones, but I'll bid a grain past careful and find out.
+I'm the Gentry now, sitting under the Great Wall with a hundred and twenty-eight grain, and I keep looking at my seat as if somebody's going to ask for it back. Year 7 went the way they all used to. I bid forty-six for the Jar, everything I could and still keep the twenty, and Rich took it at forty-seven, the fourth time I've lost by a single grain. Then the rice rotted in Year 8, and the canal and a square of the Warlord's sand were all I could afford to put my hand to. In the end it was Rich who sold me the Jar, for sixty grain and a quiet word, when he could have had my Scroll off me for fifteen and a promise. I'll remember that he kept his word, and that I didn't hand over my set to get it. I took Silke's chair rather than his, because she'd spent the whole year trying to keep that pot away from me. It cost me the Scroll, which went back into Province 3's stock, and it cost me my good paddies on the coast, so now I'm the one paying into the Pile every lean year until the Wall above me is built. I've a Customs House and a Jar tucked away on M9 and M10, a long walk from Rob's lads. A Wooden Bowl is all that stands between me and the throne, and Rich has one on his shelf at G13, with W1 one step from his door. Next year I'll have to be careful with the Pile, fair with the rent, and quick about that Bowl, before Rob gets to it first.
 
 ## Years 9–10
 
-One grain again. Rich took the Bowl at thirty-four to my thirty-three, and I'd capped myself there on purpose so I'd still have the twenty grain the set needs, which means my own carefulness lost it as much as he did. That makes four Bowls, Customs Houses and Jars I've lost by a single grain, and I've stopped thinking it's bad luck. Being the Gentry is harder than it looked from the paddies. My new fields cost me sixty a year to the pile, and the peasants pay their five and not a grain more, just as I taught Silke, so I've gone from a hundred and thirty-one down to fifty-three and a half in two years. I did get twenty out of Clark and seven and a half for my old Scroll, and that Scroll finished his set and put him back in the Official's chair, so at least it did someone some good. Rich told me afterwards he'd set his limits before my offer reached him, and I believe him, he's not a liar, but he's one Scroll short now and Rob has both of them in the sand. That makes Rob the man I'll need to talk to if there's ever another Bowl. My Customs House and Jar are still sitting safe at M9 and M10, a long walk from any soldier, and if the game ends in Year 12 I've two more auctions to get it right. Next time I'll keep more than twenty in the purse beforehand, so a grain past careful doesn't have to come out of the twenty itself.
+Five times now. I bid twenty-seven for Silke's Bowl, the most I could and still keep the twenty for the throne, and Rich took it at twenty-eight. He even said sorry, and I believe he meant it. I'd also promised him a Wall over Province 5, and there's no Wall on the coast at all, so I can't really blame him for not taking it. Being the Gentry has been a colder seat than it looked from the coast. I sold my Scroll to Clark and kept nineteen of his seventy-six, and that put him back in the Official's chair. Then I paid sixty into the Pile out of my own purse, because there's no Wall above my province and no land I'm allowed to buy until it's built. So I've gone from a hundred and twenty-eight to forty-seven in two years, and I'm the poorest man at the table who isn't wearing the crown. The good news is that my Customs House and Jar are still sitting safe on M9 and M10, five rounds from any of Rob's lads. Three Bowls are on the board now, Clark's on I16 with Rob's lad one step away, Rich's on L25, and Silke still has a set of her own. Rob's going to knock at least one of them loose, and when he does, the Bowl goes back into somebody's stock. Next year I have to keep my twenty, keep the Pile honest, and have a purse ready on the day Rob sends that Bowl back. And I have to stop making promises about Walls that don't exist.
 
 
 ## Your board card (Year 11, from the engine)
 
-- **Grain** -29.5. **Hold:** nothing. **Still need:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Reina (Emperor), Clark (Official), Rich (Silk Peasant), Silke (Rice Peasant).
-- **Nearest unraided square of yours:** W1 1 (K13), W2 6 (J18), W3 4 (L18).
-- **Free squares for a new piece out of every Warlord soldier's reach this year:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K12, K16–K18, L9–L18, M9–M14. **This year and next:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K11, K17–K18, L9–L11, L17–L18, M9–M14.
+- **Grain** -36. **Hold:** nothing. **Still need:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Reina (Emperor), Clark (Official), Rich (Silk Peasant), Silke (Rice Peasant).
+- **Nearest unraided square of yours:** W1 2 (J17), W2 8 (J18), W3 4 (L16).
+- **Free squares for a new piece out of every Warlord soldier's reach this year:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K18, L9–L18, M9–M14. **This year and next:** H9, H11, I8–I10, J9–J11, J18, K9–K12, K18, L9–L18, M9–M14.
 - **Your province has been raided, so soldiers you buy can move.**
 - **New land is shut to you for now:** your strip opens once all four Wall links above you stand (0 of 4 built). Your average-year income now: -85; to break even you'd need 5 squares. If the next population card comes (x6), you'd need 9 squares more than you have.
 
 ## At the table since your last turn
 
-Rob: "Utility Tax. A new levy, for the upkeep of things you may or may not have." Average harvest for everyone. Population holds at 400 million, so it's the x4 row on your tables. Every province pays the crown 2, and any province with a Public Works pays 2 more. Don't look at me, I haven't got any works, and I'm not paying tax on the ones I'm about to burn. Rich, W2 is one step from your Customs House. You'll want to pay for its upkeep quickly, while you've still got it."
+Rob: "Utility Tax! A new levy, for the upkeep of things you may or may not have. Average harvest for every province. Every province pays the Empress 2 million, and any province with a Public Works pays 2 million more. Population holds at four hundred million, so read the x4 row, friends. Lovely card, Your Majesty. The coast gets to pay for the upkeep of your palaces, and I'll be round soon to take some of that upkeep off your hands."
 
-Rob reads the Utility Tax: an average harvest everywhere, x4 holds; Provinces 2, 3, 5 and 6 each pay the Empress 2, and 2 more where they have a work (2, 5 and 6).
+(Storyteller's note: Storyteller's tip: any player may call a revolt if two others agree that a cause exists. The causes include a reserve too low, works delayed too long, an Emperor who can't control the Warlord, an Emperor who won't subsidise new land, and any player in debt. Under Chaos no works are built until a new Emperor is acclaimed, and the acclamation counts grain in hand, soldiers commanded and friends; the Warlord's army counts for the Warlord.)
 
-(Storyteller's note: Storyteller's tip: there's no stock left, so every piece now changes hands by private trade. Both Land Deeds and one of the two Jars stand on Rob's desert, and he may sell them; Paddy holds the other Jar.)
+The harvest: an average year at x4, paid out by Paddy from the Harvest Pile. The utility levy: Clark 4, Rich 4, Silke 4, Paddy 2 and Rob 2 to the crown, 16 in all.
 
-Paddy's own harvest is -85 and he has 53.5, so he sells his Customs House (M9) and Dragon Jar (M10) back to the Harvest Pile at 2 each before it pays out (Note 7). He is 27.5 in debt, 29.5 after the Utility Tax: no bids, trades, gifts of grain or seat change while it stands, and grain he receives pays it first. Both pieces are in the pile's stock and will be auctioned this year after the provinces' lots.
+Before the harvest was paid, Paddy's Province 3 came to -85 against his 47, so he sold his Customs House (M9) and Dragon Jar (M10) back to the Harvest Pile at 2 each. Both go into the pile's own stock for this year's auction. With the levy, Paddy is 36 in debt: he can't bid, buy, trade, give grain, pay toward a work or change seats, and every grain he receives pays the debt first. Debt is a cause for revolt.
 
 ## The board now (after Year 11's steps so far)
 
-- **Grain:** Reina 201, Clark 112.5, Rich 752, Silke 495.5, **you -29.5**, Rob 107. **Harvest Pile:** 861.5.
-- **Realia on the board:** Rob's Dragon Jar on T17; Rob's Land Deed Scroll on O18; Clark's Wooden Bowl on J16; Rich's Customs House on L25; Rich's Wooden Bowl on P26; Rob's Land Deed Scroll on M15.
+- **Grain:** Reina 91.5, Clark 86.5, Rich 260, Silke 226, **you -36**, Rob 110. **Harvest Pile:** 1762.
+- **Realia on the board:** Rob's Dragon Jar on T17; Rob's Land Deed Scroll on O18; Clark's Wooden Bowl on I16; Clark's Land Deed Scroll on J16; Silke's Customs House on R22; Rich's Wooden Bowl on L25.
 - **Still beside the board (unsold):** the Harvest Pile (sold back): 1 Customs House, 1 Dragon Jar.
-- **Soldiers:** W1 on J14, W2 on M24, W3 on P22.
+- **Soldiers:** W1 on I15, W2 on O26, W3 on P20.
 - **Provinces raided so far** (their bought soldiers may move): 2, 3, 5, 6.
-- **Population** x4. **Public works still owed:** 400.
+- **Population** x4. **Public works still owed:** 290.
 - **You hold:** no realia. **Still needed:** Customs House, Dragon Jar, Wooden Bowl, and 20 grain.
 
 ## Your move: the harvest and the rent
 
-**You pay out the harvest** from the pile (the engine's figures; negative incomes are paid into it): Reina +135, Clark -75, Paddy -85, Rich +635, Silke +335, Rob -50.
+**You pay out the harvest** from the pile (the engine's figures; negative incomes are paid into it): Reina +55, Clark -25, Paddy -85, Rich +155, Silke +115, Rob -50.
 
 **Rent.** You may ask each peasant (Rich, Silke) for a rental of at least 5 this year. If you don't ask, it isn't paid. Raising it above 5 is a negotiation with the peasants, at any time. Rent isn't taxable income.
 
-Peasants' grain now: Rich 752, Silke 495.5.
+Peasants' grain now: Rich 260, Silke 226.
 
 ## Your reply
 

@@ -1,8 +1,8 @@
-move: 2:CH L25; land J25, J26, J27; I pay 30, asking the crown for 30
-say: "My apologies, Storyteller, the far tip of the sea isn't the province's own soil yet, so the Customs House goes on proper old ground. And three more squares of sea, Your Majesty, sixty to the pile, thirty from me and thirty from the crown, half to the grain as always."
-aside: "That's three pieces of the set, and the only Scroll left in China is Rob's, sitting in his sand, so I'm keeping most of my purse for the day he finally names a price. Three more squares at ten apiece is the cheapest harvest anyone's offered me."
+move: 6:WB L25
+say: "Thank you, Silke, twenty-eight it is, and three quarters of it goes to the Pile where you'll all get it back at harvest. Paddy, I'm sorry, truly, but the coast has no Wall to offer me, and a man shouldn't sell the same pot twice. The Bowl goes on L25, Rob, well inland, so your lads will need to bring a lunch."
+aside: "L25 is out of reach of both the riders in my province for two rounds, and now I'm a Customs House and a Scroll short with a hundred and nineteen in hand. Paddy offered me a Wall the coast doesn't have, and a calculator checks the map before he shakes on a promise."
 whisper: none
 
 ---
 
-Ruling: the Customs House on L25; three more squares, 30 from Rich and 30 from the crown (the crown's half-share stands for the year). Aside slips: he holds two pieces of three, not three; and Clark's Scroll on J14 is a second Land Deed on the board. Stated in the hover and in his next prompt.
+Ruling: the Wooden Bowl goes on L25.

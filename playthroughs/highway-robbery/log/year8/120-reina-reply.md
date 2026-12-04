@@ -1,0 +1,8 @@
+move: tax 30%; build Grand Canal in Province 6, second section (split: the crown pays all 40); salaries Official 10 (and Rob's 10 for the I Ching as before); land: I pay 10 of every 20 on Clark's and Paddy's squares, 15 of every 20 on Rich's and Silke's; Province 1 buys two squares, D21 and C23 (40, from the reserve)
+say: "Thirty percent again, friends. A bad harvest is no year to squeeze anyone, and the gentlemen on the coast can afford it better than anyone under the Wall. Paddy, I'm finishing your canal, so that's another ten on every harvest from next year, and it's on the crown. Rich, Silke, you've had a lean year paying the Pile, so I'll pay three quarters of any land you buy. Clark, Paddy, you've got the grain this time, so it's half and half. Rich, ten for the collecting, and Rob, ten as usual for reading the cards so kindly."
+aside: "The coast is fat and the Wall is starving, and starving neighbours are the ones who talk revolt, so the crown's money goes north and the canal goes to the man who wanted my Jar. Two more squares for Province 1 means that if the population card comes, my palaces still feed themselves."
+whisper: none
+
+---
+
+Ruling: tax 30% (75: Clark 45, Paddy 30; Rich, Silke and Rob have negative incomes and owe nothing). The second Grand Canal section in Province 6, 40 from the crown (the Winter Palace stands). The crown buys D21 and C23 for Province 1 (40). The crown pays 10 of every 20 on Clark's and Paddy's squares. Her offer of 15 in 20 to Rich and Silke stands but can't be used this year: Provinces 2 and 3 may buy land only once all four Wall links above them stand, and none does (public note). Salaries at the year's end: Rich 10, Rob 10.

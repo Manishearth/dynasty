@@ -13,12 +13,11 @@ Rich, the Official, collects the tax for the crown; the Emperor pays the Officia
 ## Where Rich stands (the game's record so far)
 
 - **Playing it** (the Director's note): Fawns on the crown, paternal to the peasants, and quietly after the throne himself, with Clark the rival in his way. He'd much prefer that someone else's soldier stood between his fields and the desert.
-- **Emperor since Y3.** Year 4: tax 50% ("asking half this once"), meant to keep Silke under 20; one Grand Canal section in Province 6 (+10 to Paddy from Year 5). Reserve 200. Palaces untouched.
-- **Promised** Province 5 the next canal: "a promise to a province outlasts whoever's living in it." (058)
-- **Salaries:** the Official 10 both years (Clark, then Silke); Rob 5 as reader. No soldier bought.
-- **Diary:** whoever buys the Dragon Jar "decides whether I keep this chair", so he'll make the bidding on it cost Silke everything.
-- **Lost the throne to Silke (Y5, 077)** the year he kept his canal promise to Province 5 (tax 40%). The Jar cost her only 31. Now the Official in Province 2, holding nothing, 65 grain; Silke pays him 10.
-- **Year 6:** collected Silke's 40% "to the grain" and corrected her figure (40, not 24). Runner-up on all three lots, each by one grain: LD 22 (Paddy 23), DJ 40 to keep it from Reina (41), WB 15 (Clark 16). 82 grain, nothing on the board. **Diary:** "next year I bid a grain past careful myself."
+- **Now:** the Official since Year 5, 82 grain, nothing on the board. Reina pays him 10. His Customs House is in Province 2's stock for Year 7's auction.
+- **Emperor Y3–5.** Year 4: tax 50% ("asking half this once"); one Grand Canal section in Province 6. **Promised** Province 5 the next canal: "a promise to a province outlasts whoever's living in it." (058) Kept it in Year 5.
+- **Lost the throne to Silke (Y5, 077)**; the Jar cost her only 31.
+- **Year 6:** collected Silke's 40% "to the grain" and corrected her figure (40, not 24). Runner-up on all three lots, each by one grain: LD 22 (Paddy 23), DJ 40 to keep it from Reina (41), WB 15 (Clark 16). **Diary:** "next year I bid a grain past careful myself."
+- **Best line:** "a promise to a province outlasts whoever's living in it." (058)
 
 ## Rich's diary so far, in his own words
 
@@ -37,7 +36,7 @@ I wrote that whoever bought the Dragon Jar would decide whether I kept the chair
 
 ## Your board card (Year 7, from the engine)
 
-- **Grain** 98. **Hold:** nothing. **Still need:** Land Deed Scroll, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Reina (Emperor), Silke (Gentry), Clark (Silk Peasant), Paddy (Rice Peasant).
+- **Grain** 92. **Hold:** nothing. **Still need:** Land Deed Scroll, Dragon Jar, Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Reina (Emperor), Silke (Gentry), Clark (Silk Peasant), Paddy (Rice Peasant).
 - **Nearest unraided square of yours:** W1 1 (I14), W2 9 (G16), W3 8 (J14).
 - **Free squares for a new piece out of every Warlord soldier's reach this year:** G12–G16, H12–H16, I15–I16, J15–J16. **This year and next:** G12–G16, H16, I16, J16.
 - **Your province has been raided, so soldiers you buy can move.**
@@ -45,23 +44,17 @@ I wrote that whoever bought the Dragon Jar would decide whether I kept the chair
 
 ## At the table since your last turn
 
-Rob: "Careless Prosperity. Good times make careless people." All provinces collect a good harvest, and every one of you plays a Personal Disaster, so turn to the next one in your booklet. The counter reads two hundred million, population times two, so read the x2 row. Do enjoy the harvest, friends. Careless people leave their bowls lying about, and Clark, yours is three steps from my man."
+Rob: "Careless Prosperity. Good times make careless people." The counter reads 200 million, so that's times two, everyone. Read your x2 row. Good harvest in every province, and every one of you plays a Personal Disaster, so turn to the next page in your booklets. And Clark, while you're getting careless, keep an eye on that Bowl at P26. W2 is three steps from it, and it's next."
 
-Rob reads Careless Prosperity: a good harvest everywhere at x2, and every seat plays its first Personal Disaster. Harvest: Reina +80, Clark +120, Paddy +110 (their canals and new land), Rich +20, Silke +20, Rob +0. Disasters: Reina, Rich, Clark and Paddy pay 4 each, Silke 5; Rob's men may raid nothing in Provinces 5, 6 and 7 this year.
+Silke: "Harvest's out of the pile: Reina eighty, Clark a hundred and twenty, Paddy a hundred and ten, Rich and I twenty apiece, Rob nothing. Let me count it for you: Reina three-thirty-eight and a half, Clark two-seventy-three and a half, Paddy two-twenty-four, Rob one-seventy-two, Rich one-eighteen, and me ninety-five. Clark, five rent, a bargain for the man with the Bowl. Paddy, ten, and before you start, you've just had a hundred and ten handed to you out of my pile. That's under ten percent of it."
 
-Silke: "Paying out: Reina eighty, Rich twenty, me twenty, Clark a hundred and twenty, Paddy a hundred and ten, Rob nothing, my condolences. Now, rent. Clark, that's a hundred and fifty-three and a half in your pocket and a hundred and twenty more out of my pile, so ten is cheap. Paddy, a hundred and fourteen plus a hundred and ten, and you're one Jar short of a set. Twenty, please. My pile fed those canals, and the landlord eats too."
+(Storyteller's note: Silke's count adds the harvest twice: the purses already include it. After the harvest and the disasters: Reina 258.5, Clark 153.5, Rob 172, Paddy 114, Rich 98, Silke 75 (before rent).)
 
-Rent: Clark and Paddy each pay Silke the 5 she may ask. She also asks Clark for 5 more and Paddy for 15 more; above 5, rent is a negotiation, so each answers at his next turn, and unagreed it isn't paid.
-
-(Storyteller's note: Clark's 153.5 and Paddy's 114 already include this year's harvest; there's nothing more to add on top. After the rent they hold 148.5 and 109.)
-
-Reina: "Thirty percent, friends. A good harvest should be shared, not skinned. Paddy, your second canal section goes in this year at the crown's expense, and any of you who wants new land gets it free: I'll pay for every square. Rich, ten again for the collecting, and Rob, ten for the reading and the quiet road. Prosperity is only careless if nobody spends it on anything that lasts."
-
-Reina declares 30%: 6 each from Rich and Silke, 36 from Clark, 33 from Paddy, 81 in all (Rob's income is nothing). She'll dig Paddy's second canal section at the crown's expense, pay Rich 10 and Rob 10 at the year's end, and pay the whole of every square of new land bought this year.
+Reina: "Thirty percent, and nobody grumbles. A careless year should still be a cheap one. This year the crown builds the whole Wall over Province 1, all four links, and pays for every stone itself. And whoever buys new land, I'll cover fifteen of every twenty. Silke, I'll count my own harvest, thank you; I'm told it's only in the purse once."
 
 ## The board now (after Year 7's steps so far)
 
-- **Grain:** Reina 258.5, Clark 148.5, **you 98**, Silke 85, Paddy 109, Rob 172. **Harvest Pile:** 1629.
+- **Grain:** Reina 339.5, Clark 112.5, **you 92**, Silke 79, Paddy 76, Rob 172. **Harvest Pile:** 1629.
 - **Realia on the board:** Rob's Dragon Jar on T17; Paddy's Customs House on S25; Rob's Land Deed Scroll on O18; Paddy's Land Deed Scroll on S24; Clark's Wooden Bowl on P26.
 - **Still beside the board (unsold):** Rich: 1 Customs House; Clark: 1 Dragon Jar; Paddy: 1 Wooden Bowl.
 - **Soldiers:** W1 on J13, W2 on M25, W3 on R19.
@@ -71,7 +64,7 @@ Reina declares 30%: 6 each from Rich and Silke, 36 from Clark, 33 from Paddy, 81
 
 ## Your move: collecting the tax
 
-The Emperor has declared **30%**. Owed on this year's harvest income, rounded down to the half million: Rich 6, Silke 6, Clark 36, Paddy 33; 81 in all. The Warlord may refuse to pay (and usually does). You collect it and deliver it to the crown, and you make certain nobody cheats.
+The Emperor has declared **30%**. Owed on this year's harvest income, rounded down to the half million: Rich 6, Silke 6, Clark 36, Paddy 33, Rob 0; 81 in all. The Warlord may refuse to pay their part. You collect it and deliver it to the crown, and you make certain nobody cheats.
 
 The Emperor owes you a salary of at least 5 at the end of the year.
 

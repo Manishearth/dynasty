@@ -1,35 +1,39 @@
 ## Your board card (Year 10, from the engine)
 
-- **Grain** 53.5. **Hold:** Customs House M9, Dragon Jar M10. **Still need:** Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Reina (Emperor), Clark (Official), Rich (Silk Peasant), Silke (Rice Peasant).
-- **Warlord soldiers to your pieces** (rounds): Customs House M9: W1 6, W2 14, W3 12; Dragon Jar M10: W1 5, W2 13, W3 11.
-- **Nearest unraided square of yours:** W1 2 (J17), W2 5 (J18), W3 3 (L18).
-- **Free squares for a new piece out of every Warlord soldier's reach this year:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K18, L9–L18, M11–M14. **This year and next:** H9, H11, I8–I10, J9–J11, J18, K9–K12, K18, L9–L18, M11–M14.
+- **Grain** 47. **Hold:** Customs House M9, Dragon Jar M10. **Still need:** Wooden Bowl, and 20 grain. **With the set you may replace:** the Emperor (the throne) or any other player: Reina (Emperor), Clark (Official), Rich (Silk Peasant), Silke (Rice Peasant).
+- **Warlord soldiers to your pieces** (rounds): Customs House M9: W1 5, W2 17, W3 11; Dragon Jar M10: W1 5, W2 16, W3 10.
+- **Nearest unraided square of yours:** W1 3 (H11), W2 8 (J18), W3 3 (L17).
+- **Free squares for a new piece out of every Warlord soldier's reach this year:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K18, L9–L18, M11–M14. **This year and next:** H9, H11, I8–I10, J9–J11, J17–J18, K9–K18, L9–L18, M11–M14.
 - **Your province has been raided, so soldiers you buy can move.**
 - **New land is shut to you for now:** your strip opens once all four Wall links above you stand (0 of 4 built). Your average-year income now: -85; to break even you'd need 5 squares. If the next population card comes (x6), you'd need 9 squares more than you have.
 
 ## At the table since your last turn
 
-Paddy pays out the harvest: Reina +80, Rich +460, Silke +220; Clark -50, Paddy -60 and Rob -40 pay into the pile. Rent: he asks Rich for 40 and Silke for 15; the 5 each is paid now, and the extra is a request each answers at their next turn.
+(Storyteller's note: Paddy paid 60 into the Harvest Pile from his 97, which left him 37 before the rent; with 10 in rent he holds 47.)
 
-(Storyteller's note: Province 6's Wooden Bowl and Province 2's Customs House are both in stock for this year's auction, Year 10.)
+Reina: "Thirty percent again, and Clark, welcome back to the ledger. I promised Province 2 the last two links of its Wall this year, and I keep my promises whoever is sitting in the chair, so it's forty from the crown and forty from the Official, and the north can start buying land again. Half of every new square, as always. Rich, Silke, the coast carries the crown this year, and the crown sends it back in fields."
 
-Reina: "Forty percent again, and it falls only on the harvests that grew. Rich, a hundred and eighty-four out of four hundred and sixty still leaves you the richest farmer in China, and Silke, eighty-eight out of two hundred and twenty. This year the crown puts up the Marble Pagoda, so there'll be something beautiful in the north-east as well as a Wall. Clark, your full ten this time, and the half grain I owed you is paid with interest. And the half-share on new land stands, the sum is half, for every square anyone buys."
+Clark: "Thirty percent, counted to the half million: Rich forty-eight, Silke thirty-six, and the rest of us owe nothing, so that's eighty-four for the crown, Your Majesty, every grain of it on the table where you can watch. Rich, you'll remember counting mine in Year 8, so now you get to watch me count yours. Rob, you owe nothing this year, so there's nothing for you to refuse, and I'm noting that in the book with today's date."
 
-Reina declares 40%: 184 from Rich, 88 from Silke, 272 in all; Clark, Paddy and Rob had negative incomes and owe nothing. She'll build the Marble Pagoda (20, the crown), buy D21 and D22 for Province 1 (40, the crown), pay Clark 10 at the year's end, and pay half of every square of new land another province buys this year.
+Clark: "Your Majesty, you promised Province 2 its Wall, and I've written it down under 'promises', so I'm glad to see you keeping it. But a promise the Official pays half of is only half a promise. I'll put in twenty and the crown can put in sixty. It's the north's Wall, but it keeps the whole kingdom out of the desert, and that includes the throne."
 
-Clark: "A hundred and eighty-four from Rich and eighty-eight from Silke, two hundred and seventy-two to the crown, Your Majesty, checked to the half million. Rich, forty percent of four hundred and sixty is a hundred and eighty-four, so don't hand me a hundred and eighty and call it rounding; I learned that line from a very good teacher. And while I have the table's attention, I'm buying a Dragon Jar, a hundred grain, cash, to whoever sells. Rob, Paddy, that offer is in the book with today's date."
+Reina: "Twenty from the Official and sixty from the crown, then. I'd rather finish a wall than win an argument about it. Write it in your book under 'promises kept in full', Clark, and while you're at it write down who paid three parts in four of it."
 
-Clark collects 272 for the crown (Rich 184, Silke 88), and offers 100 for a Dragon Jar to anyone who sells. Reina builds the Marble Pagoda on F17 (20) and buys D21 and D22 for Province 1 (40). Works owed: 400.
+Clark: "Three squares under the new Wall, Your Majesty, ten from me and ten from the crown on each, as you declared. I've written you down under 'promises kept in full', and I'll add the three parts in four in the margin. The north has a strip to farm at last, and the crown will see it in next year's tax."
 
-(Storyteller's note: The endgame line in this year's land prompts is a year early: this year's one project, the Pagoda, is already built, so the Great Wall and the Province 3 Reservoir can go up in Years 11 and 12 at the soonest, and the game can end in Year 12 at the earliest.)
+Rich: "Ten from the coast and ten from the crown, Your Majesty, and gladly. One more field on the far end of Province 5, as far from the Warlord's boots as the province goes. You said the crown sends it back in fields, and I'll take that as written. Clark, write it in the book under 'peasants doing as they're told'."
 
-Rich: "Seven squares, Your Majesty, K25 and K26 and L26 through L30, a hundred and forty to the pile. Seventy from me and seventy from the crown, which is half to the grain, and I have it in writing that the sum is half. Paddy, you'll have your five, as owed, with my warmest regards, but a man who came to the coast with nine grain will be forgiven for remembering how it felt."
+Silke: "U16, Your Majesty, ten from me and ten from the crown, as offered. And since we're counting: I paid thirty-six in tax, five in rent, and now ten for a field, so the coast has sent the kingdom fifty-one grain this year. Paddy, you'll get your rent at five, and you can remember that when you're sitting somewhere warmer."
 
-Silke: "Seven more squares down the coast, Your Majesty: a hundred and forty to the pile, seventy from me and seventy from the crown, and the sum is half, just as you said. Paddy, you'll have your five and that's all, and no, I'm not cross either. Rich, five hundred and ten less a hundred and eighty-four is three hundred and twenty-six, so I'd keep a close eye on those two soldiers walking across your farm."
+## The board now (after Year 10's steps so far)
 
-New land: Rich buys seven squares for Province 5 (K25, K26, L26 to L30) and Silke seven for Province 6 (T25, T26, U26 to U30), each paying 70 with 70 from the crown. Both decline Paddy's extra rent.
-
-(Storyteller's note: Rich holds 251 after his rent and land, not 326.)
+- **Grain:** Reina 40.5, Clark 91.5, Rich 147, Silke 184, **you 47**, Rob 137. **Harvest Pile:** 1853.
+- **Realia on the board:** Rob's Dragon Jar on T17; Rob's Land Deed Scroll on O18; Paddy's Customs House on M9; Paddy's Dragon Jar on M10; Clark's Wooden Bowl on I16; Clark's Land Deed Scroll on J16.
+- **Still beside the board (unsold):** Clark: 1 Customs House; Silke: 1 Wooden Bowl.
+- **Soldiers:** W1 on H14, W2 on P26, W3 on O20.
+- **Provinces raided so far** (their bought soldiers may move): 2, 3, 5, 6.
+- **Population** x4. **Public works still owed:** 290.
+- **You hold:** Customs House, Dragon Jar. **Still needed:** Wooden Bowl, and 20 grain.
 
 ## Your move: this year's auctions, all at once
 
@@ -38,7 +42,7 @@ There are 2 lots this year, sold in this order. Give your limits for every lot n
 1. **`2:CH` Clark's Customs House** (1 in stock). Still needed by: Rich, Silke. Minimum 2 unless Clark sets it higher; a ceiling under the minimum counts as a pass.
 2. **`6:WB` Silke's Wooden Bowl** (1 in stock). Still needed by: Paddy, Rich. Minimum 2 unless Silke sets it higher; a ceiling under the minimum counts as a pass.
 
-**You still need:** Wooden Bowl. **Your grain:** 53.5. **Everyone's:** Reina 152, Clark 166.5, Rich 251, Silke 156, Paddy 53.5, Rob 132.
+**You still need:** Wooden Bowl. **Your grain:** 47. **Everyone's:** Reina 40.5, Clark 91.5, Rich 147, Silke 184, Paddy 47, Rob 137.
 
 - **pass** on a lot, or a **ceiling**: the most you'll pay for it.
 - **keep from:** optional, `<name> up to <n>`: a higher limit you'd pay only to stop that player getting it.
